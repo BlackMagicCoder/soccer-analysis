@@ -68,3 +68,4 @@ export const getModels = (f: Filter) =>
 export const getUnderstat = () => get<import("./types").UnderstatResponse>("/api/source/understat");
 export const getWikidata = () => get<import("./types").WikidataResponse>("/api/source/wikidata");
 export const getOpenMeteo = () => get<import("./types").OpenMeteoResponse>("/api/source/open-meteo");
+export const getQuality = () => get<import("./types").QualityResponse>("/api/quality");

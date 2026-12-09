@@ -21,7 +21,7 @@ def clear_source_caches():
 
 def test_understat(client):
     payload = client.get("/api/source/understat").json()
-    allowed = {"game_id", "date", "league", "season"}
+    allowed = {"game_id", "date", "league", "season", "kickoff_utc", "kickoff_class"}
     allowed.update(f"{side}_{name}" for side in ("home", "away")
                    for name in ("team", "goals", "points", "xg", "xpts", "ppda", "deep"))
     cols = payload["columns"]
@@ -89,7 +89,8 @@ def test_weather_missing_values_and_coordinates(seed_file):
     assert b"NaN" not in response.content
     payload = response.json()
     cols = payload["columns"]
-    assert set(cols) == {"time", "lat", "lon", "w_temp", "w_wind", "w_precip_2h"}
+    assert set(cols) == {"time", "lat", "lon", "w_temp", "w_wind", "w_precip_2h", "league", "season", "kickoff_class"}
+    assert payload["datenstand"] == "v1" and payload["n_without_kickoff"] is None
     assert all(not any(word in key for word in ("team", "game", "goal")) for key in cols)
     assert payload["n"] == 798
     assert all(len(values) == payload["n"] for values in cols.values())

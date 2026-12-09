@@ -20,9 +20,17 @@ describe("filters", () => {
       seasonFrom: 2016,
       seasonTo: 2022,
       ghost: "exclude" as const,
+      weather: "all" as const,
     };
     expect(serializeFilter(f, m)).toBe("?l=1,3&von=2016&bis=2022&geister=ohne");
     expect(parseFilter(serializeFilter(f, m), m)).toEqual(f);
+  });
+  it("round trips the weather basis", () => {
+    const f = { ...defaults(m), weather: "verified" as const };
+    expect(serializeFilter(f, m)).toBe("?wetter=belegt");
+    expect(parseFilter("?wetter=belegt", m)).toEqual(f);
+    expect(parseFilter("?wetter=irgendwas", m).weather).toBe("all");
+    expect(filterKey(f)).not.toBe(filterKey(defaults(m)));
   });
   it("falls back on invalid values", () => {
     for (const search of [
@@ -62,5 +70,21 @@ it("preserves the ignored ghost URL parameter on source pages", () => {
   expect(getFilter().ghost).toBe("include");
   setFilter(defaults(m));
   expect(new URLSearchParams(loc.search).get("geister")).toBe("nur");
+ } finally { vi.unstubAllGlobals(); }
+});
+
+it("keeps but ignores the weather basis on pages without the switch", () => {
+ const loc={pathname:"/spieldaten.html",search:"?wetter=belegt",hash:""};
+ vi.stubGlobal("location",loc);
+ vi.stubGlobal("history",{replaceState:(_a:unknown,_b:unknown,url:string)=>{loc.search=new URL(url,"http://localhost").search;}});
+ try {
+  initializeFilters(m,{ghost:false,weather:false});
+  expect(getFilter().weather).toBe("all");
+  setFilter({leagues:[2]});
+  expect(new URLSearchParams(loc.search).get("wetter")).toBe("belegt");
+  initializeFilters(m,{weather:true});
+  expect(getFilter().weather).toBe("verified");
+  setFilter({weather:"all"});
+  expect(new URLSearchParams(loc.search).get("wetter")).toBeNull();
  } finally { vi.unstubAllGlobals(); }
 });

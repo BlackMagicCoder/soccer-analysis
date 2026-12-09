@@ -1,22 +1,27 @@
 # Fußballanalyse – lokale Webseite und API
 
-FastAPI mit SQLite-Speicher und eine lokale Webseite, die den Datenbestand der Fußballanalyse nach Quellen getrennt zeigt. Die fachlichen Auswertungsseiten und Antworttexte zu den zwölf Fragen folgen frühestens Mitte Dezember 2026 nach Freigabe. Der [lokale Umsetzungsplan](docs/umsetzungsplan.md) hält Umfang und Entscheidungen fest, [docs/quellen.md](docs/quellen.md) die Herkunft der Daten.
+FastAPI mit SQLite-Speicher und eine lokale Webseite, die den Datenbestand der Fußballanalyse nach Quellen getrennt zeigt. Die fachlichen Auswertungsseiten und Antworttexte zu den zwölf Fragen folgen frühestens Mitte Dezember 2026 nach Freigabe. Der [lokale Umsetzungsplan](docs/umsetzungsplan.md) hält Umfang und Entscheidungen fest, [docs/quellen.md](docs/quellen.md) die Herkunft der Daten. Eine Übersicht, was davon geklärt und was offen ist, steht in [docs/datenherkunft.md](docs/datenherkunft.md).
 
 ## Woher die Daten kommen
 
-Alle angezeigten Werte stammen aus einer Datei: `Match_statistics_enriched.parquet` (21.589 Spiele, 41 Spalten, Top-5-Ligen 2014/15 bis 2025/26). Es ist dieselbe Datei, die das Notebook lädt. Sie liegt nicht im Repository.
+Alle Spielwerte stammen aus einer Datei: `Match_statistics_enriched.parquet` (21.589 Spiele, 41 Spalten, Top-5-Ligen 2014/15 bis 2025/26). Es ist dieselbe Datei, die das Notebook lädt. Die Webseite zeigt seit Datenversion 4 den **Datenstand v2** (`Match_statistics_v2.parquet`, siehe [docs/datenstand-v2.md](docs/datenstand-v2.md)): dieselben 41 Spalten unverändert plus zwölf neue, vor allem die Anstoßzeit in UTC mit ihrer Herkunft und das dazu neu abgerufene Wetter. Beide Dateien liegen nicht im Repository.
+
+Geprüft heißt hier: mit bestimmten Ergebnissen und Grenzen, nicht „alles verifiziert“. Die Anstoßzeit ist bei 12.278 Spielen je Spiel durch football-data.co.uk belegt, bei 8.626 Spielen (2014/15 bis 2018/19) nur abgeleitet (Versatz je Liga und Woche aus festen Anstoßterminen, nicht je Spiel geprüft), bei 685 Spielen nicht belegbar; diese haben kein Wetter. Die Seite Datenqualität zeigt diese Zahlen aus der Datenbank.
 
 | Daten | Ursprüngliche Quelle | Stand |
 | --- | --- | --- |
-| Spieldaten (Tore, xG, xPTS, PPDA, Deep Completions) | Understat | Nur aus der Datei. Der eigene Abruf bei Understat liefert eine Fehlerseite (zuletzt geprüft am 16.11.2026); der ursprüngliche Downloadweg ist nicht dokumentiert. |
+| Spieldaten (Tore, xG, xPTS, PPDA, Deep Completions) | Understat, abgerufen mit dem Python-Paket `soccerdata` | Nur aus der Datei. Abrufweg laut Kommilitone und Schema-Abgleich belegt; Version und Abrufdatum unbekannt. Ein Neuabruf liefert derzeit eine Fehlerseite, auch über `soccerdata` (zuletzt geprüft am 28.11.2026). |
 | Stadion, Ort, Koordinaten | Wikidata | Aus der Datei. Koordinaten aller 168 Teams per Abgleich vom 13.11.2026 belegt; Zuordnung in `docs/stadien-wikidata.csv`. |
-| Temperatur, Wind, Niederschlag | Open-Meteo | Aus der Datei. Methode per Stichprobe vom 13.11.2026 belegt. |
+| Anstoßzeit in UTC | Understat, geprüft mit football-data.co.uk | Datenstand v2: je Spiel belegt (ab 2019/20), abgeleitet (2014/15 bis 2018/19) oder ohne belegbare Uhrzeit. |
+| Temperatur, Wind, Niederschlag | Open-Meteo | Datenstand v2: für alle 20.904 Spiele mit Anstoßzeit in UTC am 06.–08.12.2026 neu abgerufen. Die v1-Werte der Datei bleiben nur zum Vergleich. |
 | Reisedistanz, Derby | berechnet | Aus der Datei, aus den Koordinaten exakt nachrechenbar. |
-| Temperaturdifferenz zum Gastort | berechnet | 21.561 Werte aus der Datei, Rechenweg ungeklärt. 28 dort fehlende Werte wurden am 13.11.2026 aus Open-Meteo berechnet; das ist der einzige Unterschied zwischen Datenbank und Datei. |
+| Temperaturdifferenz zum Gastort | berechnet | v1: 21.561 Werte aus der Datei, Rechenweg ungeklärt; 28 dort fehlende Werte wurden am 13.11.2026 aus Open-Meteo berechnet, das ist der einzige Unterschied der v1-Spalten zwischen Datenbank und Datei. v2: eigene Definition (Heim minus Gast, gleiche UTC-Stunde). |
+| Gegenprüfung Datum, Tore, Anstoßzeit | football-data.co.uk | Einmaliger Abruf am 06.12.2026, nur zum Abgleich ([docs/gegenpruefung-football-data.md](docs/gegenpruefung-football-data.md)). Rohdateien werden weder ausgeliefert noch eingecheckt. xG, PPDA und die übrigen Understat-Werte sind nicht gegenprüfbar. |
 
 ## Seiten
 
-- Datenbasis: Übersicht, Spieldaten (Understat), Stadien (Wikidata), Wetter (Open-Meteo). Jede dieser Seiten zeigt nur Felder ihrer Quelle und nennt oben, was aus der Datei stammt und was selbst abgerufen wurde.
+- Datenbasis: Übersicht, Spieldaten (Understat), Stadien (Wikidata), Wetter (Open-Meteo), Datenqualität. Die Quellenseiten zeigen nur Felder ihrer Quelle und nennen oben, was aus der Datei stammt und was selbst abgerufen wurde. Wo eine Anstoßzeit steht, ist sie UTC und mit ihrer Herkunft gekennzeichnet. Datenqualität zeigt je Bereich, was womit geprüft wurde, Ergebnis und Grenze, die Herkunftsklassen je Saison und Liga, Wetter v1 gegen v2, die 685 ausgeschlossenen Spiele und die zwei Tor-Abweichungen.
+- Wetter und Verknüpfte Daten haben im Filterbereich den Schalter „Wetterbasis“: alle Spiele mit Wetter oder nur die mit je Spiel belegter Uhrzeit.
 - Auswertung: Verknüpfte Daten (zusammengeführte Spieltabelle und berechnete Felder), Fragen, Zusammenfassung.
 - [Diagramm-Bausteine](http://127.0.0.1:8010/charts.html) als technische Vorschau.
 
@@ -25,6 +30,8 @@ Einzelheiten zur Webseite stehen in [web/README.md](web/README.md).
 ### Screenshots
 
 Stand 16.11.2026, Datenversion 3.
+
+Hinweis: Die Screenshots zeigen noch den Stand vom 16.11.2026 (Datenstand v1, ohne Seite Datenqualität) und wurden für Datenstand v2 nicht erneuert.
 
 **Übersicht** – Herkunft der Daten und Steckbrief je Quelle
 
@@ -68,7 +75,7 @@ uv run python -m soccer_api.seed
 uv run uvicorn soccer_api.main:app --host 127.0.0.1 --port 8010
 ```
 
-Die private Datei `data/seed/Match_statistics_enriched.parquet` ist der Startbestand, aus dem `soccer_api.seed` die Datenbank erzeugt. Alternativ kann der Seed-Befehl einen Dateipfad erhalten. Der Quellenabgleich funktioniert auch ohne Seed; Wetter benötigt bekannte Stadionkoordinaten. `SOCCER_DATA_DIR` überschreibt das Datenverzeichnis einschließlich `soccer.db`. Rohdaten und Datenbank dürfen nicht eingecheckt werden.
+Die private Datei `data/seed/Match_statistics_enriched.parquet` ist der Startbestand, aus dem `soccer_api.seed` die Datenbank erzeugt; ohne Pfadangabe spielt derselbe Befehl danach `data/seed/Match_statistics_v2.parquet` ein. `uv run python -m soccer_api.seed --v2 [PFAD]` lädt nur den Datenstand v2. Dabei werden nur die zwölf v2-Spalten ergänzt; v1-Spalten bleiben unverändert. Vorher legt der Befehl eine Sicherung unter `data/backups/` an und prüft die Datei (gleiche Spiele, gleiche Tore, kein Wetter ohne Anstoßzeit). Fehlt die v2-Datei, meldet der Befehl das, die API liefert `datenstand: "v1"`, `/api/quality` antwortet mit 503 und die Webseite zeigt einen Hinweis statt Herkunftsangaben. Alternativ kann der Seed-Befehl einen Dateipfad erhalten (dann nur v1). Der Quellenabgleich funktioniert auch ohne Seed; Wetter benötigt bekannte Stadionkoordinaten. `SOCCER_DATA_DIR` überschreibt das Datenverzeichnis einschließlich `soccer.db`. Rohdaten und Datenbank dürfen nicht eingecheckt werden.
 
 ## Neue Daten aus den Quellen
 
@@ -87,7 +94,7 @@ Wetter kommt aus dem Open-Meteo-Archiv (Standardmodell ohne `models`-Parameter, 
 
 SQLite speichert den letzten Stand dauerhaft. HTTP-Quellantworten liegen unter `data/source-cache/`; Ligadaten werden zeitlich begrenzt, historische Wetterantworten dauerhaft wiederverwendet. API-Antworten und Modelle werden nach Datenversion gepuffert; ETags und GZip reduzieren Downloads. Der Browser prüft übereinstimmende Versionen von Metadaten und Spielen. Nach einem Aktualisierungslauf die Seite neu laden. Es ist kein Windows-Systemdienst eingerichtet: Ein täglicher Lauf funktioniert nur bei eingeschaltetem Rechner und laufendem `--watch`-Prozess. Der Datenstichtag rückt beim Saisonwechsel nicht automatisch weiter.
 
-Die Dokumentation steht unter `/docs`, die GET-Endpunkte unter `/api/meta`, `/api/matches`, `/api/stadiums`, `/api/models` und `/api/status` sowie je Quelle unter `/api/source/understat`, `/api/source/wikidata` und `/api/source/open-meteo`. Der Status ist auch ohne eingespielte Spiele verfügbar. Ein vorhandenes `web/dist/` wird automatisch ausgeliefert.
+Die Dokumentation steht unter `/docs`, die GET-Endpunkte unter `/api/meta`, `/api/matches`, `/api/stadiums`, `/api/models`, `/api/quality` und `/api/status` sowie je Quelle unter `/api/source/understat`, `/api/source/wikidata` und `/api/source/open-meteo`. `/api/meta` nennt `datenstand` und die Zahl der Spiele mit Wetter; `/api/matches` enthält zusätzlich `kickoff_utc`, `kickoff_class`, die v2-Wetterspalten (`w_*_v2`) und `goals_mismatch`. `/api/quality` berechnet die Qualitätskennzahlen (Herkunftsklassen, Stufen, Klassen je Saison und Liga, Herkunft des Versatzes, Wetter v1 gegen v2, ausgeschlossene Spiele, Tor-Abweichungen) aus der Datenbank. `/api/models` rechnet weiterhin mit dem v1-Wetter, damit die Notebook-Parität erhalten bleibt. Der Status ist auch ohne eingespielte Spiele verfügbar. Ein vorhandenes `web/dist/` wird automatisch ausgeliefert.
 
 ## Lokale Betriebsskripte
 
@@ -107,4 +114,4 @@ uv run ruff check .
 uv run pytest -q
 ```
 
-Die Tests verwenden synthetische Daten. Notebook-Parität wird ohne reale Seed-Datei übersprungen. Stadiondaten stammen pro Team aus dem letzten Heimspiel; die Liga aus allen Heim- und Auswärtsspielen. Modelle benötigen mindestens 200 tatsächlich verwendbare Beobachtungen, auch auf Team-Saison-Ebene. Nicht schätzbare Teilmodelle werden als Fehler gemeldet.
+Die Tests verwenden synthetische Daten. Notebook-Parität und der Abgleich der v2-Kennzahlen mit `docs/datenstand-v2.md` werden ohne reale Datendateien übersprungen. Stadiondaten stammen pro Team aus dem letzten Heimspiel; die Liga aus allen Heim- und Auswärtsspielen. Modelle benötigen mindestens 200 tatsächlich verwendbare Beobachtungen, auch auf Team-Saison-Ebene. Nicht schätzbare Teilmodelle werden als Fehler gemeldet.

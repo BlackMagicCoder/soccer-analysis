@@ -1,8 +1,12 @@
 """Transactional, checksum-based parquet import."""
 
+import argparse
 import hashlib
+import sqlite3
 import sys
+from contextlib import closing
 from datetime import datetime, timezone
+from pathlib import Path
 
 import pandas as pd
 
@@ -17,10 +21,7 @@ REQUIRED.update(f"{s}_{c}" for s in ("home", "away") for c in ("City", "Venue"))
 
 
 def seed(path=None):
-    path = data_dir() / "seed/Match_statistics_enriched.parquet" if path is None else path
-    from pathlib import Path
-
-    path = Path(path)
+    path = Path(data_dir() / "seed/Match_statistics_enriched.parquet" if path is None else path)
     checksum = hashlib.sha256(path.read_bytes()).hexdigest()
     with connect(False) as con:
         con.execute("BEGIN IMMEDIATE")
@@ -95,8 +96,145 @@ def seed(path=None):
         return version
 
 
-if __name__ == "__main__":
+
+
+# Datenstand v2 (docs/datenstand-v2.md): twelve additional columns, the 41 v1 columns stay untouched.
+V2_FILE = "seed/Match_statistics_v2.parquet"
+V2_COLUMNS = {
+    "kickoff_utc": "TEXT",
+    "kickoff_quelle": "TEXT",
+    "kickoff_grund": "TEXT",
+    "versatz_stunden": "INTEGER",
+    "versatz_beleg": "TEXT",
+    "wetter_gueltig": "INTEGER",
+    "wetter_verifiziert": "INTEGER",
+    "tore_abweichung_football_data": "INTEGER",
+    "w_temp_v2": "REAL",
+    "w_wind_v2": "REAL",
+    "w_precip_2h_v2": "REAL",
+    "w_temp_diff_away_v2": "REAL",
+}
+V2_WEATHER = ["w_temp_v2", "w_wind_v2", "w_precip_2h_v2", "w_temp_diff_away_v2"]
+KICKOFF_CLASSES = ("bestaetigt", "football-data", "versatz-korrigiert", "unsicher", "widerspruechlich", "fehlend")
+VERIFIED_CLASSES = ("bestaetigt", "football-data")
+WITH_KICKOFF = (*VERIFIED_CLASSES, "versatz-korrigiert")
+# v2 must describe the very matches stored in the database; these columns identify a match.
+V2_KEYS = ["league_id", "season_id", "home_team", "away_team", "home_goals", "away_goals"]
+
+
+def v2_frame(path):
+    """Read and validate the v2 file; raise instead of importing anything inconsistent."""
+    frame = pd.read_parquet(path)
+    missing = ({"game_id", *V2_KEYS} | set(V2_COLUMNS)) - set(frame.columns)
+    if missing:
+        raise ValueError("Fehlende v2-Spalten: " + ", ".join(sorted(missing)))
+    if frame.game_id.isna().any() or frame.game_id.duplicated().any():
+        raise ValueError("game_id muss eindeutig und vollständig sein.")
+    unknown = set(frame.kickoff_quelle.dropna()) - set(KICKOFF_CLASSES)
+    if unknown or frame.kickoff_quelle.isna().any():
+        raise ValueError("Unbekannte oder fehlende Herkunftsklasse: " + ", ".join(sorted(map(str, unknown))))
+    valid = frame.wetter_gueltig.astype(bool)
+    if (valid != frame.kickoff_utc.notna()).any() or (valid != frame.kickoff_quelle.isin(WITH_KICKOFF)).any():
+        raise ValueError("wetter_gueltig passt nicht zu kickoff_utc und kickoff_quelle.")
+    if (frame.wetter_verifiziert.astype(bool) != frame.kickoff_quelle.isin(VERIFIED_CLASSES)).any():
+        raise ValueError("wetter_verifiziert passt nicht zu kickoff_quelle.")
+    if frame.loc[~valid, V2_WEATHER].notna().any().any():
+        raise ValueError("Spiele ohne belegte Anstoßzeit dürfen keine v2-Wetterwerte haben.")
+    out = pd.DataFrame({"game_id": frame.game_id.astype(int)})
+    out["kickoff_utc"] = pd.to_datetime(frame.kickoff_utc).map(lambda t: None if pd.isna(t) else t.isoformat())
+    for col in ("kickoff_quelle", "kickoff_grund", "versatz_beleg"):
+        out[col] = frame[col].astype(object).where(frame[col].notna(), None)
+    out["versatz_stunden"] = frame.versatz_stunden.astype(object).where(frame.versatz_stunden.notna(), None)
+    for col in ("wetter_gueltig", "wetter_verifiziert", "tore_abweichung_football_data"):
+        out[col] = frame[col].astype(bool).astype(int)
+    for col in V2_WEATHER:
+        out[col] = pd.to_numeric(frame[col]).astype(object).where(frame[col].notna(), None)
+    return frame, out
+
+
+def backup_database():
+    """Consistent copy to data/backups before the database is changed (same naming as scripts/backup_db.py)."""
+    source = (data_dir() / "soccer.db").resolve()
+    folder = data_dir() / "backups"
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / f"soccer-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')}.db"
+    with target.open("xb"):
+        pass
     try:
-        seed(sys.argv[1] if len(sys.argv) > 1 else None)
-    except (ValueError, OSError) as exc:
-        sys.exit(f"Startbestand konnte nicht geladen werden: {exc}")
+        with closing(sqlite3.connect(source.as_uri() + "?mode=ro", uri=True)) as reader:
+            with closing(sqlite3.connect(target)) as writer:
+                reader.backup(writer)
+                if writer.execute("PRAGMA quick_check").fetchone() != ("ok",):
+                    raise ValueError("Die Sicherung hat die SQLite-Prüfung nicht bestanden.")
+    except Exception:
+        target.unlink(missing_ok=True)
+        raise
+    return target
+
+
+def seed_v2(path=None):
+    """Add the v2 columns to the already seeded matches; never touches v1 columns."""
+    path = Path(data_dir() / V2_FILE if path is None else path)
+    if not path.is_file():
+        raise FileNotFoundError(f"Datenstand v2 fehlt: {path}")
+    if not (data_dir() / "soccer.db").is_file():
+        raise ValueError("Keine Datenbank vorhanden. Zuerst den Startbestand v1 einspielen.")
+    checksum = hashlib.sha256(path.read_bytes()).hexdigest()
+    with connect() as con:
+        meta = dict(con.execute("SELECT key, value FROM meta"))
+        if meta.get("seed_v2_sha256") == checksum:
+            print("Keine Änderungen: Datenstand v2 ist bereits geladen.")
+            return int(meta["data_version"])
+        stored = pd.read_sql_query("SELECT game_id, " + ", ".join(map(quote, V2_KEYS)) + " FROM matches", con)
+    frame, values = v2_frame(path)
+    if set(frame.game_id) != set(stored.game_id):
+        raise ValueError("Die Spiele der v2-Datei stimmen nicht mit der Datenbank überein.")
+    joined = stored.merge(frame[["game_id", *V2_KEYS]], on="game_id", suffixes=("", "_v2"))
+    for key in V2_KEYS:
+        if (joined[key].astype(str) != joined[key + "_v2"].astype(str)).any():
+            raise ValueError(f"Spalte {key} der v2-Datei weicht von der Datenbank ab.")
+    saved = backup_database()
+    print(f"Sicherung vor dem Einspielen: {saved}")
+    with connect(False) as con:
+        con.execute("BEGIN IMMEDIATE")
+        existing = {r[1] for r in con.execute("PRAGMA table_info(matches)")}
+        for column, kind in V2_COLUMNS.items():
+            if column not in existing:
+                con.execute(f"ALTER TABLE matches ADD COLUMN {quote(column)} {kind}")
+        columns = list(V2_COLUMNS)
+        sql = "UPDATE matches SET " + ", ".join(f"{quote(c)}=?" for c in columns) + " WHERE game_id=?"
+        rows = values[columns + ["game_id"]].itertuples(index=False, name=None)
+        con.executemany(sql, [tuple(None if pd.isna(v) else v for v in row) for row in rows])
+        meta = dict(con.execute("SELECT key, value FROM meta"))
+        version = int(meta.get("data_version", 0)) + 1
+        meta.update(
+            data_version=str(version),
+            seed_v2_sha256=checksum,
+            updated_at=datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        )
+        con.executemany("INSERT OR REPLACE INTO meta VALUES (?,?)", meta.items())
+    counts = values.wetter_gueltig.sum(), values.wetter_verifiziert.sum()
+    print(f"Datenstand v2 eingespielt: {len(values)} Spiele, {counts[0]} mit Anstoßzeit und Wetter, "
+          f"davon {counts[1]} je Spiel belegt; Datenversion {version}.")
+    return version
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Startbestand (v1) und Datenstand v2 in die Datenbank laden.")
+    parser.add_argument("path", nargs="?", help="v1-Datei; ohne Angabe data/seed/Match_statistics_enriched.parquet")
+    parser.add_argument("--v2", nargs="?", const="", metavar="PFAD",
+                        help="nur Datenstand v2 einspielen (Standard: data/seed/Match_statistics_v2.parquet)")
+    args = parser.parse_args()
+    try:
+        if args.v2 is not None:
+            seed_v2(args.v2 or None)
+        else:
+            seed(args.path)
+            if args.path is None:
+                try:
+                    seed_v2()
+                except FileNotFoundError as exc:
+                    print(f"ACHTUNG: {exc}. Die Webseite zeigt dann keine Anstoßzeit-Herkunft und kein "
+                          "v2-Wetter und weist darauf hin.", file=sys.stderr)
+    except (ValueError, OSError, sqlite3.Error) as exc:
+        sys.exit(f"Daten konnten nicht geladen werden: {exc}")

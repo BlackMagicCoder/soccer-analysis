@@ -4,9 +4,9 @@ import "@fontsource/ibm-plex-sans/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "../styles/app.css";
-import { getDatasetSnapshot, getStadiums, getMeta, getUnderstat, getWikidata, getOpenMeteo } from "../api/client";
-import type { MetaResponse, StadiumsResponse } from "../api/types";
-import { decodeUnderstat, selectUnderstat, type UnderstatDataset } from "../data/sources";
+import { getDatasetSnapshot, getStadiums, getMeta, getUnderstat, getWikidata, getOpenMeteo, getQuality } from "../api/client";
+import type { MetaResponse, QualityResponse, StadiumsResponse } from "../api/types";
+import { decodeOpenMeteo, decodeUnderstat, selectUnderstat, selectWeather, type UnderstatDataset, type WeatherRow } from "../data/sources";
 import type { UnderstatResponse, WikidataResponse, OpenMeteoResponse } from "../api/types";
 import { decodeMatches, selectRows, type Dataset } from "../data/dataset";
 import { applySelection, MONTHS } from "../data/explore";
@@ -15,10 +15,13 @@ import { clearSelection, getSelection, initializeSelection, setSelection, subscr
 import { filterbar } from "./filterbar";
 import { date, number } from "./format";
 
-export const pages = [["index", "Übersicht"], ["spieldaten", "Spieldaten"], ["stadien", "Stadien"], ["wetter", "Wetter"], ["verknuepft", "Verknüpfte Daten"], ["fragen", "Fragen"], ["zusammenfassung", "Zusammenfassung"]] as const;
-const intros: Record<string,string> = {index:"Die drei Datenquellen und ihre Inhalte.",spieldaten:"Spielstatistiken aus Understat.",stadien:"Stadion-Stammdaten aus Wikidata.",wetter:"Wetterabfragen nach Ort und Zeit.",verknuepft:"Verknüpfte Quellen und berechnete Felder.",fragen:"Zwölf Fragen für die spätere Auswertung.",zusammenfassung:"Stand der Datenbasis und Auswertung.",charts:"Technische Diagramm-Bausteine."};
-export const pageConfig: Record<string, {data: "sources" | "understat" | "wikidata" | "weather" | "linked" | "none"; filters: boolean; ghost?: boolean; badge?: string; badgeClass?: string}> = {
- index:{data:"sources",filters:false},spieldaten:{data:"understat",filters:true,ghost:false,badge:"Quelle: Understat",badgeClass:"understat"},stadien:{data:"wikidata",filters:false,badge:"Quelle: Wikidata",badgeClass:"wikidata"},wetter:{data:"weather",filters:false,badge:"Quelle: Open-Meteo",badgeClass:"openmeteo"},verknuepft:{data:"linked",filters:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"},fragen:{data:"none",filters:false},zusammenfassung:{data:"none",filters:false},charts:{data:"linked",filters:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"}
+export const pages = [["index", "Übersicht"], ["spieldaten", "Spieldaten"], ["stadien", "Stadien"], ["wetter", "Wetter"], ["datenqualitaet", "Datenqualität"], ["verknuepft", "Verknüpfte Daten"], ["fragen", "Fragen"], ["zusammenfassung", "Zusammenfassung"]] as const;
+// Die Auswertungsseiten bleiben gebaut und per Adresse erreichbar, erscheinen aber nicht in der Navigation,
+// bis die Gruppe sie freigibt. Der statische Export (scripts/export_static.py) lässt sie ganz weg.
+export const hiddenPages: ReadonlySet<string> = new Set(["verknuepft", "fragen", "zusammenfassung"]);
+const intros: Record<string,string> = {index:"Die drei Datenquellen und ihre Inhalte.",spieldaten:"Spielstatistiken aus Understat.",stadien:"Stadion-Stammdaten aus Wikidata.",wetter:"Wetterabfragen nach Ort und belegter Anstoßzeit (Datenstand v2).",datenqualitaet:"Was geprüft wurde, womit, mit welchem Ergebnis und mit welchen Grenzen.",verknuepft:"Verknüpfte Quellen und berechnete Felder.",fragen:"Zwölf Fragen für die spätere Auswertung.",zusammenfassung:"Stand der Datenbasis und Auswertung.",charts:"Technische Diagramm-Bausteine."};
+export const pageConfig: Record<string, {data: "sources" | "understat" | "wikidata" | "weather" | "linked" | "quality" | "none"; filters: boolean; ghost?: boolean; weather?: boolean; badge?: string; badgeClass?: string}> = {
+ index:{data:"sources",filters:false},spieldaten:{data:"understat",filters:true,ghost:false,badge:"Quelle: Understat",badgeClass:"understat"},stadien:{data:"wikidata",filters:false,badge:"Quelle: Wikidata",badgeClass:"wikidata"},wetter:{data:"weather",filters:true,ghost:false,weather:true,badge:"Quelle: Open-Meteo",badgeClass:"openmeteo"},datenqualitaet:{data:"quality",filters:false,badge:"Gegenprüfung: football-data.co.uk, Open-Meteo",badgeClass:"berechnet"},verknuepft:{data:"linked",filters:true,weather:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"},fragen:{data:"none",filters:false},zusammenfassung:{data:"none",filters:false},charts:{data:"linked",filters:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"}
 };
 
 export interface Ctx {
@@ -27,6 +30,8 @@ export interface Ctx {
   wikidataSource?: WikidataResponse;
   openmeteo?: OpenMeteoResponse;
   understatDataset?: UnderstatDataset;
+  weatherRows?: WeatherRow[];
+  quality?: QualityResponse;
   meta: MetaResponse;
   dataset: Dataset;
   stadiums: StadiumsResponse["stadiums"];
@@ -41,6 +46,7 @@ const views: Record<string, () => Promise<{ default: View }>> = {
   spieldaten: () => import("../views/understat"),
   stadien: () => import("../views/wikidata"),
   wetter: () => import("../views/openmeteo"),
+  datenqualitaet: () => import("../views/quality"),
   verknuepft: () => import("../views/linked"),
   fragen: () => import("../views/questions"),
   zusammenfassung: () => import("../views/summary"),
@@ -60,6 +66,12 @@ export async function mountPage(page: string) {
   app.className = "app";
   const title = page === "charts" ? "Diagramm-Bausteine" : pages.find((p) => p[0] === page)![1];
   document.title = `${title} · Fußball-Analyse`;
+  // Tab-Symbol für alle Seiten an einer Stelle; die Datei liegt in web/public.
+  const icon = document.createElement("link");
+  icon.rel = "icon";
+  icon.type = "image/svg+xml";
+  icon.href = "/favicon.svg";
+  document.head.append(icon);
 
   const skip = el("a", "skip", "Zum Inhalt");
   skip.href = "#inhalt";
@@ -110,7 +122,7 @@ export async function mountPage(page: string) {
   tabs.setAttribute("aria-label", "Seiten");
   const links: HTMLAnchorElement[] = [brand];
   for (const [id, label] of pages) {
-    if (id === "index" || id === "verknuepft") tabs.append(el("span", "tab-group", id === "index" ? "Datenbasis" : "Auswertung"));
+    if (hiddenPages.has(id) && id !== page) continue;
     const a = el("a", "pagetab", label);
     a.href = id + ".html";
     if (id === page) a.setAttribute("aria-current", "page");
@@ -136,9 +148,12 @@ export async function mountPage(page: string) {
     let meta = {} as MetaResponse, dataset = {} as Dataset;
     let stadiums: StadiumsResponse | undefined;
     let understat: UnderstatResponse | undefined, wikidataSource: WikidataResponse | undefined, openmeteo: OpenMeteoResponse | undefined, understatDataset: UnderstatDataset | undefined;
-    if (config.data === "sources") [understat,wikidataSource,openmeteo] = await Promise.all([getUnderstat(),getWikidata(),getOpenMeteo()]);
+    let weatherRows: WeatherRow[] | undefined, quality: QualityResponse | undefined;
+    // Die Qualitätskennzahlen sind auf der Übersicht optional: ohne Datenstand v2 erscheint dort der Hinweis statt Zahlen.
+    if (config.data === "sources") [understat,wikidataSource,openmeteo,quality] = await Promise.all([getUnderstat(),getWikidata(),getOpenMeteo(),getQuality().catch(() => undefined)]);
     if (config.data === "wikidata") wikidataSource = await getWikidata();
-    if (config.data === "weather") openmeteo = await getOpenMeteo();
+    if (config.data === "weather") { [meta, openmeteo] = await Promise.all([getMeta(), getOpenMeteo()]); weatherRows = decodeOpenMeteo(openmeteo); }
+    if (config.data === "quality") [meta, quality] = await Promise.all([getMeta(), getQuality()]);
     if (config.data === "understat") {
       [meta,understat] = await Promise.all([getMeta(),getUnderstat()]);
       understatDataset = decodeUnderstat(understat);
@@ -149,8 +164,15 @@ export async function mountPage(page: string) {
       const [snapshot, places] = await Promise.all([getDatasetSnapshot(), getStadiums()]);
       meta = snapshot.meta; dataset = decodeMatches(snapshot.matches); stadiums = places;
     }
-    if (config.filters) { initializeFilters(meta, {ghost: config.ghost}); initializeSelection(dataset.teams); pane.append(filterbar(meta, {ghost:config.ghost}).bar); }
-    stamp.textContent = config.filters ? `Datenstand ${date(meta.updated_at)} · Version ${meta.data_version}` : "Datenbasis nach Quellen";
+    if (config.filters) { initializeFilters(meta, {ghost: config.ghost, weather: config.weather}); initializeSelection(dataset.teams ?? []); pane.append(filterbar(meta, {ghost:config.ghost, weather:config.weather}).bar); }
+    stamp.textContent = meta.updated_at ? `Datenstand ${meta.datenstand ?? "v1"} vom ${date(meta.updated_at)} · Version ${meta.data_version}` : "Datenbasis nach Quellen";
+    // Ohne Datenstand v2 nichts vortäuschen: sichtbarer Hinweis auf jeder Seite, die Anstoßzeit oder Wetter zeigt.
+    const v1 = meta.datenstand === "v1" || openmeteo?.datenstand === "v1" || (config.data === "understat" && !understatDataset?.columns.kclass.some((k) => k > 0));
+    if (v1 && config.data !== "wikidata") {
+      const warn = el("div", "error", "Datenstand v2 ist nicht geladen: Die Anstoßzeiten sind nicht eingeordnet und es gibt kein geprüftes v2-Wetter. Einspielen mit: uv run python -m soccer_api.seed --v2");
+      warn.setAttribute("role", "alert");
+      grid.prepend(warn);
+    }
 
     const cross = el("section", "crossfilter");
     cross.append(el("h3", "", "Kreuzfilter"));
@@ -163,13 +185,15 @@ export async function mountPage(page: string) {
     const countValue = el("strong", "counter-value");
     const countLabel = el("span", "counter-label");
     counter.append(countValue, countLabel);
-    const about = el("p", "pane-meta", config.filters ? `Zeitraum ${date(meta.date_min)} – ${date(meta.date_max)}. Quelle: ${understatDataset ? "Understat" : "Understat, Wikidata, Open-Meteo"}.` : "");
-    pane.append(counter, cross, about);
+    const about = el("p", "pane-meta", config.filters ? `Zeitraum ${date(meta.date_min)} – ${date(meta.date_max)}. Quelle: ${understatDataset ? "Understat" : weatherRows ? "Open-Meteo (Datenstand v2)" : "Understat, Wikidata, Open-Meteo"}.` : "");
+    pane.append(counter);
+    if (!weatherRows) pane.append(cross);
+    pane.append(about);
 
     const listeners: ((rows: Uint32Array) => void)[] = [];
     const ctx: Ctx = {
       grid,
-      understat, wikidataSource, openmeteo, understatDataset,
+      understat, wikidataSource, openmeteo, understatDataset, weatherRows, quality,
       meta,
       dataset,
       stadiums: stadiums?.stadiums ?? [],
@@ -199,10 +223,10 @@ export async function mountPage(page: string) {
     };
     if (!config.filters) { for (const fn of listeners) fn(new Uint32Array()); return; }
     const update = () => {
-      const base = understatDataset ? selectUnderstat(understatDataset, getFilter()) : selectRows(dataset, getFilter());
-      const rows = applySelection(dataset, base, getSelection());
+      const base = weatherRows ? selectWeather(weatherRows, getFilter()) : understatDataset ? selectUnderstat(understatDataset, getFilter()) : selectRows(dataset, getFilter());
+      const rows = weatherRows ? base : applySelection(dataset, base, getSelection());
       countValue.textContent = number(rows.length);
-      countLabel.textContent = rows.length === base.length ? "Spiele in der Auswahl" : `von ${number(base.length)} Spielen nach Filter`;
+      countLabel.textContent = weatherRows ? "Wetterabfragen in der Auswahl" : rows.length === base.length ? "Spiele in der Auswahl" : `von ${number(base.length)} Spielen nach Filter`;
       renderChips(getSelection());
       paneToggle.textContent = `Filter · ${number(rows.length)}`;
       for (const a of links) a.href = new URL(a.href).pathname + location.search;

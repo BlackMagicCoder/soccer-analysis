@@ -1,0 +1,761 @@
+art,liga,saison,game_id,heim_understat,gast_understat,heim_football_data,gast_football_data,datum_parquet,datum_football_data,uhrzeit_football_data_uk,anstoss_utc_football_data,tore_parquet,tore_football_data,abweichung_tage,abweichung_minuten,einordnung
+Anstoßzeit,Bundesliga,2019/20,12466,Augsburg,Bayern Munich,Augsburg,Bayern Munich,2019-10-19 14:30,2019-10-19,14:30,2019-10-19 13:30,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12417,Augsburg,Union Berlin,Augsburg,Union Berlin,2019-08-24 14:30,2019-08-24,14:30,2019-08-24 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12403,Bayern Munich,Hertha Berlin,Bayern Munich,Hertha,2019-08-16 19:30,2019-08-16,19:30,2019-08-16 18:30,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12461,Bayern Munich,Hoffenheim,Bayern Munich,Hoffenheim,2019-10-05 14:30,2019-10-05,14:30,2019-10-05 13:30,1:2,1:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12425,Bayern Munich,Mainz 05,Bayern Munich,Mainz,2019-08-31 14:30,2019-08-31,14:30,2019-08-31 13:30,6:1,6:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12476,Bayern Munich,Union Berlin,Bayern Munich,Union Berlin,2019-10-26 14:30,2019-10-26,14:30,2019-10-26 13:30,2:1,2:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12406,Borussia Dortmund,Augsburg,Dortmund,Augsburg,2019-08-17 14:30,2019-08-17,14:30,2019-08-17 13:30,5:1,5:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12469,Borussia Dortmund,Borussia M.Gladbach,Dortmund,M'gladbach,2019-10-19 17:30,2019-10-19,17:30,2019-10-19 16:30,1:0,1:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12429,Eintracht Frankfurt,Fortuna Duesseldorf,Ein Frankfurt,Fortuna Dusseldorf,2019-09-01 17:00,2019-09-01,17:00,2019-09-01 16:00,2:1,2:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12410,Eintracht Frankfurt,Hoffenheim,Ein Frankfurt,Hoffenheim,2019-08-18 14:30,2019-08-18,14:30,2019-08-18 13:30,1:0,1:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12471,Eintracht Frankfurt,Bayer Leverkusen,Ein Frankfurt,Leverkusen,2019-10-18 19:30,2019-10-18,19:30,2019-10-18 18:30,3:0,3:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12464,Eintracht Frankfurt,Werder Bremen,Ein Frankfurt,Werder Bremen,2019-10-06 17:00,2019-10-06,17:00,2019-10-06 16:00,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12412,FC Cologne,Borussia Dortmund,FC Koln,Dortmund,2019-08-23 19:30,2019-08-23,19:30,2019-08-23 18:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12467,FC Cologne,Paderborn,FC Koln,Paderborn,2019-10-20 14:30,2019-10-20,14:30,2019-10-20 13:30,3:0,3:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12415,Fortuna Duesseldorf,Bayer Leverkusen,Fortuna Dusseldorf,Leverkusen,2019-08-24 14:30,2019-08-24,14:30,2019-08-24 13:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12474,Fortuna Duesseldorf,Mainz 05,Fortuna Dusseldorf,Mainz,2019-10-19 14:30,2019-10-19,14:30,2019-10-19 13:30,1:0,1:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12460,Freiburg,Borussia Dortmund,Freiburg,Dortmund,2019-10-05 14:30,2019-10-05,14:30,2019-10-05 13:30,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12423,Freiburg,FC Cologne,Freiburg,FC Koln,2019-08-31 14:30,2019-08-31,14:30,2019-08-31 13:30,1:2,1:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12405,Freiburg,Mainz 05,Freiburg,Mainz,2019-08-17 14:30,2019-08-17,14:30,2019-08-17 13:30,3:0,3:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12481,Freiburg,RasenBallsport Leipzig,Freiburg,RB Leipzig,2019-10-26 14:30,2019-10-26,14:30,2019-10-26 13:30,2:1,2:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12459,Hertha Berlin,Fortuna Duesseldorf,Hertha,Fortuna Dusseldorf,2019-10-04 19:30,2019-10-04,19:30,2019-10-04 18:30,3:1,3:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12482,Hertha Berlin,Hoffenheim,Hertha,Hoffenheim,2019-10-26 14:30,2019-10-26,14:30,2019-10-26 13:30,2:3,2:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12420,Hertha Berlin,Wolfsburg,Hertha,Wolfsburg,2019-08-25 17:00,2019-08-25,17:00,2019-08-25 16:00,0:3,0:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12473,Hoffenheim,Schalke 04,Hoffenheim,Schalke 04,2019-10-20 17:00,2019-10-20,17:00,2019-10-20 16:00,2:0,2:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12414,Hoffenheim,Werder Bremen,Hoffenheim,Werder Bremen,2019-08-24 14:30,2019-08-24,14:30,2019-08-24 13:30,3:2,3:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12426,Bayer Leverkusen,Hoffenheim,Leverkusen,Hoffenheim,2019-08-31 14:30,2019-08-31,14:30,2019-08-31 13:30,0:0,0:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12407,Bayer Leverkusen,Paderborn,Leverkusen,Paderborn,2019-08-17 14:30,2019-08-17,14:30,2019-08-17 13:30,3:2,3:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12462,Bayer Leverkusen,RasenBallsport Leipzig,Leverkusen,RB Leipzig,2019-10-05 14:30,2019-10-05,14:30,2019-10-05 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12475,Bayer Leverkusen,Werder Bremen,Leverkusen,Werder Bremen,2019-10-26 17:30,2019-10-26,17:30,2019-10-26 16:30,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12465,Borussia M.Gladbach,Augsburg,M'gladbach,Augsburg,2019-10-06 12:30,2019-10-06,12:30,2019-10-06 11:30,5:1,5:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12421,Borussia M.Gladbach,RasenBallsport Leipzig,M'gladbach,RB Leipzig,2019-08-30 19:30,2019-08-30,19:30,2019-08-30 18:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12409,Borussia M.Gladbach,Schalke 04,M'gladbach,Schalke 04,2019-08-17 17:30,2019-08-17,17:30,2019-08-17 16:30,0:0,0:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12483,Mainz 05,FC Cologne,Mainz,FC Koln,2019-10-25 19:30,2019-10-25,19:30,2019-10-25 18:30,3:1,3:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12416,Mainz 05,Borussia M.Gladbach,Mainz,M'gladbach,2019-08-24 14:30,2019-08-24,14:30,2019-08-24 13:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12477,Paderborn,Fortuna Duesseldorf,Paderborn,Fortuna Dusseldorf,2019-10-26 14:30,2019-10-26,14:30,2019-10-26 13:30,2:0,2:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12413,Paderborn,Freiburg,Paderborn,Freiburg,2019-08-24 14:30,2019-08-24,14:30,2019-08-24 13:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12458,Paderborn,Mainz 05,Paderborn,Mainz,2019-10-05 14:30,2019-10-05,14:30,2019-10-05 13:30,1:2,1:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12419,RasenBallsport Leipzig,Eintracht Frankfurt,RB Leipzig,Ein Frankfurt,2019-08-25 14:30,2019-08-25,14:30,2019-08-25 13:30,2:1,2:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12470,RasenBallsport Leipzig,Wolfsburg,RB Leipzig,Wolfsburg,2019-10-19 14:30,2019-10-19,14:30,2019-10-19 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12418,Schalke 04,Bayern Munich,Schalke 04,Bayern Munich,2019-08-24 17:30,2019-08-24,17:30,2019-08-24 16:30,0:3,0:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12478,Schalke 04,Borussia Dortmund,Schalke 04,Dortmund,2019-10-26 14:30,2019-10-26,14:30,2019-10-26 13:30,0:0,0:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12457,Schalke 04,FC Cologne,Schalke 04,FC Koln,2019-10-05 17:30,2019-10-05,17:30,2019-10-05 16:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12424,Schalke 04,Hertha Berlin,Schalke 04,Hertha,2019-08-31 14:30,2019-08-31,14:30,2019-08-31 13:30,3:0,3:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12427,Union Berlin,Borussia Dortmund,Union Berlin,Dortmund,2019-08-31 17:30,2019-08-31,17:30,2019-08-31 16:30,3:1,3:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12468,Union Berlin,Freiburg,Union Berlin,Freiburg,2019-10-19 14:30,2019-10-19,14:30,2019-10-19 13:30,2:0,2:0,0,60,
+Anstoßzeit,Bundesliga,2019/20,12411,Union Berlin,RasenBallsport Leipzig,Union Berlin,RB Leipzig,2019-08-18 17:00,2019-08-18,17:00,2019-08-18 16:00,0:4,0:4,0,60,
+Anstoßzeit,Bundesliga,2019/20,12428,Werder Bremen,Augsburg,Werder Bremen,Augsburg,2019-09-01 14:30,2019-09-01,14:30,2019-09-01 13:30,3:2,3:2,0,60,
+Anstoßzeit,Bundesliga,2019/20,12404,Werder Bremen,Fortuna Duesseldorf,Werder Bremen,Fortuna Dusseldorf,2019-08-17 14:30,2019-08-17,14:30,2019-08-17 13:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2019/20,12472,Werder Bremen,Hertha Berlin,Werder Bremen,Hertha,2019-10-19 14:30,2019-10-19,14:30,2019-10-19 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12408,Wolfsburg,FC Cologne,Wolfsburg,FC Koln,2019-08-17 14:30,2019-08-17,14:30,2019-08-17 13:30,2:1,2:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12422,Wolfsburg,Paderborn,Wolfsburg,Paderborn,2019-08-31 14:30,2019-08-31,14:30,2019-08-31 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2019/20,12463,Wolfsburg,Union Berlin,Wolfsburg,Union Berlin,2019-10-06 14:30,2019-10-06,14:30,2019-10-06 13:30,1:0,1:0,0,60,
+Anstoßzeit,Bundesliga,2020/21,15319,Arminia Bielefeld,Werder Bremen,Bielefeld,Werder Bremen,2021-03-10 19:30,2021-03-10,17:30,2021-03-10 17:30,0:2,0:2,0,120,
+Anstoßzeit,Bundesliga,2020/21,15315,Hertha Berlin,Bayern Munich,Hertha,Bayern Munich,2021-02-05 19:30,2021-02-05,19:00,2021-02-05 19:00,0:1,0:1,0,30,
+Anstoßzeit,Bundesliga,2020/21,15399,Mainz 05,Hertha Berlin,Mainz,Hertha,2021-05-03 18:00,2021-05-03,17:00,2021-05-03 16:00,1:1,1:1,0,120,
+Anstoßzeit,Bundesliga,2020/21,15310,VfB Stuttgart,Mainz 05,Stuttgart,Mainz,2021-01-29 18:30,2021-01-29,19:30,2021-01-29 19:30,2:0,2:0,0,-60,
+Anstoßzeit,Bundesliga,2021/22,17751,Bochum,Borussia M.Gladbach,Bochum,M'gladbach,2022-03-18 17:30,2022-03-18,19:30,2022-03-18 19:30,0:2,0:2,0,-120,
+Anstoßzeit,Bundesliga,2022/23,19570,Eintracht Frankfurt,Bochum,Ein Frankfurt,Bochum,2023-03-31 19:30,2023-03-31,19:30,2023-03-31 18:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2022/23,19453,Borussia M.Gladbach,VfB Stuttgart,M'gladbach,Stuttgart,2022-11-04 18:30,2022-11-04,19:30,2022-11-04 19:30,3:1,3:1,0,-60,
+Anstoßzeit,Bundesliga,2023/24,23306,Augsburg,FC Cologne,Augsburg,FC Koln,2024-03-31 14:30,2024-03-31,14:30,2024-03-31 13:30,1:1,1:1,0,60,
+Anstoßzeit,Bundesliga,2023/24,23173,Bayern Munich,Union Berlin,Bayern Munich,Union Berlin,2024-01-24 18:30,2024-01-24,19:30,2024-01-24 19:30,1:0,1:0,0,-60,
+Anstoßzeit,Bundesliga,2023/24,23305,Bochum,Darmstadt,Bochum,Darmstadt,2024-03-31 18:30,2024-03-31,18:30,2024-03-31 17:30,2:2,2:2,0,60,
+Anstoßzeit,Bundesliga,2023/24,23181,Darmstadt,FC Cologne,Darmstadt,FC Koln,2023-12-01 18:30,2023-12-01,19:30,2023-12-01 19:30,0:1,0:1,0,-60,
+Anstoßzeit,Bundesliga,2023/24,23156,RasenBallsport Leipzig,Freiburg,RB Leipzig,Freiburg,2023-11-12 19:30,2023-11-12,18:30,2023-11-12 18:30,3:1,3:1,0,60,
+Anstoßzeit,Bundesliga,2023/24,23307,VfB Stuttgart,FC Heidenheim,Stuttgart,Heidenheim,2024-03-31 16:30,2024-03-31,16:30,2024-03-31 15:30,3:3,3:3,0,60,
+Anstoßzeit,Bundesliga,2024/25,27974,Bochum,Eintracht Frankfurt,Bochum,Ein Frankfurt,2025-03-16 15:30,2025-03-16,14:30,2025-03-16 14:30,1:3,1:3,0,60,
+Anstoßzeit,Bundesliga,2024/25,27979,Borussia Dortmund,Mainz 05,Dortmund,Mainz,2025-03-30 16:30,2025-03-30,16:30,2025-03-30 15:30,3:1,3:1,0,60,
+Anstoßzeit,Bundesliga,2024/25,27982,Freiburg,Union Berlin,Freiburg,Union Berlin,2025-03-30 14:30,2025-03-30,14:30,2025-03-30 13:30,1:2,1:2,0,60,
+Anstoßzeit,Bundesliga,2024/25,27930,Holstein Kiel,Bochum,Holstein Kiel,Bochum,2025-02-09 13:30,2025-02-09,14:30,2025-02-09 14:30,2:2,2:2,0,-60,
+Anstoßzeit,Bundesliga,2024/25,27847,Mainz 05,Hoffenheim,Mainz,Hoffenheim,2024-12-01 16:30,2024-12-01,14:30,2024-12-01 14:30,2:0,2:0,0,120,
+Datum,Bundesliga,2024/25,27849,St. Pauli,Holstein Kiel,St Pauli,Holstein Kiel,2024-11-30 14:30,2024-11-29,19:30,2024-11-29 19:30,3:1,3:1,1,1140,ungeklärt
+Anstoßzeit,Bundesliga,2024/25,27849,St. Pauli,Holstein Kiel,St Pauli,Holstein Kiel,2024-11-30 14:30,2024-11-29,19:30,2024-11-29 19:30,3:1,3:1,1,1140,
+Tore,Bundesliga,2024/25,27866,Union Berlin,Bochum,Union Berlin,Bochum,2024-12-14 14:30,2024-12-14,14:30,2024-12-14 14:30,1:1,0:2,0,0,Punkte im Parquet passen zu den Parquet-Toren
+Anstoßzeit,Bundesliga,2025/26,30288,Bayer Leverkusen,Freiburg,Leverkusen,Freiburg,2025-10-26 13:30,2025-10-26,14:30,2025-10-26 14:30,2:0,2:0,0,-60,
+Anstoßzeit,Bundesliga,2025/26,30294,VfB Stuttgart,Mainz 05,Stuttgart,Mainz,2025-10-26 15:30,2025-10-26,16:30,2025-10-26 16:30,2:1,2:1,0,-60,
+Datum,Premier League,2015/16,250,Arsenal,Manchester City,Arsenal,Man City,2015-12-22 00:00,2015-12-21,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,316,Crystal Palace,Bournemouth,Crystal Palace,Bournemouth,2016-02-03 00:00,2016-02-02,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,210,Crystal Palace,Sunderland,Crystal Palace,Sunderland,2015-11-24 00:00,2015-11-23,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,230,Everton,Crystal Palace,Everton,Crystal Palace,2015-12-08 00:00,2015-12-07,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,240,Leicester,Chelsea,Leicester,Chelsea,2015-12-15 00:00,2015-12-14,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,289,Liverpool,Arsenal,Liverpool,Arsenal,2016-01-14 00:00,2016-01-13,,,3:3,3:3,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,357,Liverpool,Manchester City,Liverpool,Man City,2016-03-03 00:00,2016-03-02,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,317,Manchester United,Stoke,Man United,Stoke,2016-02-03 00:00,2016-02-02,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,358,Manchester United,Watford,Man United,Watford,2016-03-03 00:00,2016-03-02,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,300,Swansea,Watford,Swansea,Watford,2016-01-19 00:00,2016-01-18,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,190,Tottenham,Aston Villa,Tottenham,Aston Villa,2015-11-03 00:00,2015-11-02,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,290,Tottenham,Leicester,Tottenham,Leicester,2016-01-14 00:00,2016-01-13,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2015/16,318,West Bromwich Albion,Swansea,West Brom,Swansea,2016-02-03 00:00,2016-02-02,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3130,Crystal Palace,Manchester United,Crystal Palace,Man United,2016-12-15 00:00,2016-12-14,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3337,Crystal Palace,Swansea,Crystal Palace,Swansea,2017-01-04 00:00,2017-01-03,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3144,Everton,Liverpool,Everton,Liverpool,2016-12-20 00:00,2016-12-19,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3155,Hull,Everton,Hull,Everton,2016-12-31 00:00,2016-12-30,,,2:2,2:2,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3132,Manchester City,Watford,Man City,Watford,2016-12-15 00:00,2016-12-14,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3114,Middlesbrough,Hull,Middlesbrough,Hull,2016-12-06 00:00,2016-12-05,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3133,Stoke,Southampton,Stoke,Southampton,2016-12-15 00:00,2016-12-14,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,2686,Stoke,Swansea,Stoke,Swansea,2016-11-01 00:00,2016-10-31,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3338,Stoke,Watford,Stoke,Watford,2017-01-04 00:00,2017-01-03,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3339,Tottenham,Chelsea,Tottenham,Chelsea,2017-01-05 00:00,2017-01-04,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3134,Tottenham,Hull,Tottenham,Hull,2016-12-15 00:00,2016-12-14,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,2706,West Bromwich Albion,Burnley,West Brom,Burnley,2016-11-22 00:00,2016-11-21,,,4:0,4:0,1,,erklärbar durch vermuteten Versatz
+Datum,Premier League,2016/17,3131,West Bromwich Albion,Swansea,West Brom,Swansea,2016-12-15 00:00,2016-12-14,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Anstoßzeit,Premier League,2019/20,11722,Arsenal,Bournemouth,Arsenal,Bournemouth,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11653,Arsenal,Burnley,Arsenal,Burnley,2019-08-17 12:30,2019-08-17,12:30,2019-08-17 11:30,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2019/20,11682,Arsenal,Tottenham,Arsenal,Tottenham,2019-09-01 16:30,2019-09-01,16:30,2019-09-01 15:30,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2019/20,11654,Aston Villa,Bournemouth,Aston Villa,Bournemouth,2019-08-17 15:00,2019-08-17,15:00,2019-08-17 14:00,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2019/20,11723,Aston Villa,Brighton,Aston Villa,Brighton,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2019/20,11663,Aston Villa,Everton,Aston Villa,Everton,2019-08-23 20:00,2019-08-23,20:00,2019-08-23 19:00,2:0,2:0,0,60,
+Anstoßzeit,Premier League,2019/20,11671,Bournemouth,Manchester City,Bournemouth,Man City,2019-08-25 14:00,2019-08-25,14:00,2019-08-25 13:00,1:3,1:3,0,60,
+Anstoßzeit,Premier League,2019/20,11724,Bournemouth,Norwich,Bournemouth,Norwich,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2019/20,11645,Bournemouth,Sheffield United,Bournemouth,Sheffield United,2019-08-10 15:00,2019-08-10,15:00,2019-08-10 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11734,Brighton,Everton,Brighton,Everton,2019-10-26 15:00,2019-10-26,15:00,2019-10-26 14:00,3:2,3:2,0,60,
+Anstoßzeit,Premier League,2019/20,11666,Brighton,Southampton,Brighton,Southampton,2019-08-24 15:00,2019-08-24,15:00,2019-08-24 14:00,0:2,0:2,0,60,
+Anstoßzeit,Premier League,2019/20,11713,Brighton,Tottenham,Brighton,Tottenham,2019-10-05 12:30,2019-10-05,12:30,2019-10-05 11:30,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2019/20,11655,Brighton,West Ham,Brighton,West Ham,2019-08-17 15:00,2019-08-17,15:00,2019-08-17 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11735,Burnley,Chelsea,Burnley,Chelsea,2019-10-26 17:30,2019-10-26,17:30,2019-10-26 16:30,2:4,2:4,0,60,
+Anstoßzeit,Premier League,2019/20,11714,Burnley,Everton,Burnley,Everton,2019-10-05 15:00,2019-10-05,15:00,2019-10-05 14:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11680,Burnley,Liverpool,Burnley,Liverpool,2019-08-31 17:30,2019-08-31,17:30,2019-08-31 16:30,0:3,0:3,0,60,
+Anstoßzeit,Premier League,2019/20,11646,Burnley,Southampton,Burnley,Southampton,2019-08-10 15:00,2019-08-10,15:00,2019-08-10 14:00,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2019/20,11661,Chelsea,Leicester,Chelsea,Leicester,2019-08-18 16:30,2019-08-18,16:30,2019-08-18 15:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11725,Chelsea,Newcastle United,Chelsea,Newcastle,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11675,Chelsea,Sheffield United,Chelsea,Sheffield United,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2019/20,11676,Crystal Palace,Aston Villa,Crystal Palace,Aston Villa,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11647,Crystal Palace,Everton,Crystal Palace,Everton,2019-08-10 15:00,2019-08-10,15:00,2019-08-10 14:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2019/20,11726,Crystal Palace,Manchester City,Crystal Palace,Man City,2019-10-19 17:30,2019-10-19,17:30,2019-10-19 16:30,0:2,0:2,0,60,
+Anstoßzeit,Premier League,2019/20,11656,Everton,Watford,Everton,Watford,2019-08-17 15:00,2019-08-17,15:00,2019-08-17 14:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11727,Everton,West Ham,Everton,West Ham,2019-10-19 12:30,2019-10-19,12:30,2019-10-19 11:30,2:0,2:0,0,60,
+Anstoßzeit,Premier League,2019/20,11681,Everton,Wolverhampton Wanderers,Everton,Wolves,2019-09-01 14:00,2019-09-01,14:00,2019-09-01 13:00,3:2,3:2,0,60,
+Anstoßzeit,Premier League,2019/20,11677,Leicester,Bournemouth,Leicester,Bournemouth,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2019/20,11728,Leicester,Burnley,Leicester,Burnley,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2019/20,11651,Leicester,Wolverhampton Wanderers,Leicester,Wolves,2019-08-11 14:00,2019-08-11,14:00,2019-08-11 13:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2019/20,11670,Liverpool,Arsenal,Liverpool,Arsenal,2019-08-24 17:30,2019-08-24,17:30,2019-08-24 16:30,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2019/20,11715,Liverpool,Leicester,Liverpool,Leicester,2019-10-05 15:00,2019-10-05,15:00,2019-10-05 14:00,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2019/20,11643,Liverpool,Norwich,Liverpool,Norwich,2019-08-09 20:00,2019-08-09,20:00,2019-08-09 19:00,4:1,4:1,0,60,
+Anstoßzeit,Premier League,2019/20,11737,Manchester City,Aston Villa,Man City,Aston Villa,2019-10-26 12:30,2019-10-26,12:30,2019-10-26 11:30,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2019/20,11678,Manchester City,Brighton,Man City,Brighton,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,4:0,4:0,0,60,
+Anstoßzeit,Premier League,2019/20,11659,Manchester City,Tottenham,Man City,Tottenham,2019-08-17 17:30,2019-08-17,17:30,2019-08-17 16:30,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2019/20,11716,Manchester City,Wolverhampton Wanderers,Man City,Wolves,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,0:2,0:2,0,60,
+Anstoßzeit,Premier League,2019/20,11652,Manchester United,Chelsea,Man United,Chelsea,2019-08-11 16:30,2019-08-11,16:30,2019-08-11 15:30,4:0,4:0,0,60,
+Anstoßzeit,Premier League,2019/20,11669,Manchester United,Crystal Palace,Man United,Crystal Palace,2019-08-24 15:00,2019-08-24,15:00,2019-08-24 14:00,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2019/20,11729,Manchester United,Liverpool,Man United,Liverpool,2019-10-20 16:30,2019-10-20,16:30,2019-10-20 15:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11650,Newcastle United,Arsenal,Newcastle,Arsenal,2019-08-11 14:00,2019-08-11,14:00,2019-08-11 13:00,0:1,0:1,0,60,
+Anstoßzeit,Premier League,2019/20,11721,Newcastle United,Manchester United,Newcastle,Man United,2019-10-06 16:30,2019-10-06,16:30,2019-10-06 15:30,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11679,Newcastle United,Watford,Newcastle,Watford,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11717,Norwich,Aston Villa,Norwich,Aston Villa,2019-10-05 15:00,2019-10-05,15:00,2019-10-05 14:00,1:5,1:5,0,60,
+Anstoßzeit,Premier League,2019/20,11664,Norwich,Chelsea,Norwich,Chelsea,2019-08-24 12:30,2019-08-24,12:30,2019-08-24 11:30,2:3,2:3,0,60,
+Anstoßzeit,Premier League,2019/20,11657,Norwich,Newcastle United,Norwich,Newcastle,2019-08-17 15:00,2019-08-17,15:00,2019-08-17 14:00,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2019/20,11730,Sheffield United,Arsenal,Sheffield United,Arsenal,2019-10-21 20:00,2019-10-21,20:00,2019-10-21 19:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11660,Sheffield United,Crystal Palace,Sheffield United,Crystal Palace,2019-08-18 14:00,2019-08-18,14:00,2019-08-18 13:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2019/20,11665,Sheffield United,Leicester,Sheffield United,Leicester,2019-08-24 15:00,2019-08-24,15:00,2019-08-24 14:00,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2019/20,11718,Southampton,Chelsea,Southampton,Chelsea,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,1:4,1:4,0,60,
+Anstoßzeit,Premier League,2019/20,11740,Southampton,Leicester,Southampton,Leicester,2019-10-25 20:00,2019-10-25,20:00,2019-10-25 19:00,0:9,0:9,0,60,
+Anstoßzeit,Premier League,2019/20,11658,Southampton,Liverpool,Southampton,Liverpool,2019-08-17 15:00,2019-08-17,15:00,2019-08-17 14:00,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2019/20,11673,Southampton,Manchester United,Southampton,Man United,2019-08-31 12:30,2019-08-31,12:30,2019-08-31 11:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11649,Tottenham,Aston Villa,Tottenham,Aston Villa,2019-08-10 17:30,2019-08-10,17:30,2019-08-10 16:30,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2019/20,11672,Tottenham,Newcastle United,Tottenham,Newcastle,2019-08-25 16:30,2019-08-25,16:30,2019-08-25 15:30,0:1,0:1,0,60,
+Anstoßzeit,Premier League,2019/20,11731,Tottenham,Watford,Tottenham,Watford,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11741,Watford,Bournemouth,Watford,Bournemouth,2019-10-26 15:00,2019-10-26,15:00,2019-10-26 14:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2019/20,11648,Watford,Brighton,Watford,Brighton,2019-08-10 15:00,2019-08-10,15:00,2019-08-10 14:00,0:3,0:3,0,60,
+Anstoßzeit,Premier League,2019/20,11719,Watford,Sheffield United,Watford,Sheffield United,2019-10-05 15:00,2019-10-05,15:00,2019-10-05 14:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2019/20,11667,Watford,West Ham,Watford,West Ham,2019-08-24 15:00,2019-08-24,15:00,2019-08-24 14:00,1:3,1:3,0,60,
+Anstoßzeit,Premier League,2019/20,11720,West Ham,Crystal Palace,West Ham,Crystal Palace,2019-10-05 17:30,2019-10-05,17:30,2019-10-05 16:30,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2019/20,11644,West Ham,Manchester City,West Ham,Man City,2019-08-10 12:30,2019-08-10,12:30,2019-08-10 11:30,0:5,0:5,0,60,
+Anstoßzeit,Premier League,2019/20,11674,West Ham,Norwich,West Ham,Norwich,2019-08-31 15:00,2019-08-31,15:00,2019-08-31 14:00,2:0,2:0,0,60,
+Anstoßzeit,Premier League,2019/20,11742,West Ham,Sheffield United,West Ham,Sheffield United,2019-10-26 15:00,2019-10-26,15:00,2019-10-26 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11668,Wolverhampton Wanderers,Burnley,Wolves,Burnley,2019-08-25 16:30,2019-08-25,16:30,2019-08-25 15:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11662,Wolverhampton Wanderers,Manchester United,Wolves,Man United,2019-08-19 20:00,2019-08-19,20:00,2019-08-19 19:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2019/20,11732,Wolverhampton Wanderers,Southampton,Wolves,Southampton,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2020/21,14616,Aston Villa,Everton,Aston Villa,Everton,2021-05-13 21:00,2021-05-13,18:00,2021-05-13 17:00,0:0,0:0,0,240,
+Anstoßzeit,Premier League,2020/21,14676,Aston Villa,Leicester,Aston Villa,Leicester,2021-02-21 14:00,2021-02-21,14:05,2021-02-21 14:05,1:2,1:2,0,-5,
+Anstoßzeit,Premier League,2020/21,14088,Burnley,Manchester United,Burnley,Man United,2021-01-12 22:15,2021-01-12,20:15,2021-01-12 20:15,0:1,0:1,0,120,
+Anstoßzeit,Premier League,2020/21,14114,Fulham,Aston Villa,Fulham,Aston Villa,2020-09-28 17:00,2020-09-28,17:45,2020-09-28 16:45,0:3,0:3,0,15,
+Anstoßzeit,Premier League,2020/21,14608,Leeds,Southampton,Leeds,Southampton,2021-02-23 20:00,2021-02-23,18:00,2021-02-23 18:00,3:0,3:0,0,120,
+Anstoßzeit,Premier League,2020/21,14115,Liverpool,Arsenal,Liverpool,Arsenal,2020-09-28 19:15,2020-09-28,20:00,2020-09-28 19:00,3:1,3:1,0,15,
+Anstoßzeit,Premier League,2020/21,14089,Manchester City,Aston Villa,Man City,Aston Villa,2021-01-20 20:00,2021-01-20,18:00,2021-01-20 18:00,2:0,2:0,0,120,
+Anstoßzeit,Premier League,2020/21,14753,Southampton,Crystal Palace,Southampton,Crystal Palace,2021-05-11 21:00,2021-05-11,20:15,2021-05-11 19:15,3:1,3:1,0,105,
+Anstoßzeit,Premier League,2020/21,14589,Tottenham,Fulham,Tottenham,Fulham,2021-01-13 20:00,2021-01-13,20:15,2021-01-13 20:15,1:1,1:1,0,-15,
+Anstoßzeit,Premier League,2020/21,14722,Tottenham,Southampton,Tottenham,Southampton,2021-04-21 19:00,2021-04-21,18:00,2021-04-21 17:00,2:1,2:1,0,120,
+Anstoßzeit,Premier League,2021/22,16607,Brighton,Chelsea,Brighton,Chelsea,2022-01-18 09:45,2022-01-18,20:00,2022-01-18 20:00,1:1,1:1,0,-615,
+Anstoßzeit,Premier League,2021/22,16550,Newcastle United,Manchester City,Newcastle,Man City,2021-12-19 14:15,2021-12-19,14:00,2021-12-19 14:00,0:4,0:4,0,15,
+Anstoßzeit,Premier League,2021/22,16551,Southampton,Brentford,Southampton,Brentford,2022-01-11 21:45,2022-01-11,19:45,2022-01-11 19:45,4:1,4:1,0,120,
+Anstoßzeit,Premier League,2021/22,16554,West Ham,Norwich,West Ham,Norwich,2022-01-12 21:45,2022-01-12,19:45,2022-01-12 19:45,2:0,2:0,0,120,
+Anstoßzeit,Premier League,2022/23,18269,Arsenal,Everton,Arsenal,Everton,2023-03-01 20:00,2023-03-01,19:45,2023-03-01 19:45,4:0,4:0,0,15,
+Anstoßzeit,Premier League,2022/23,18312,Arsenal,Manchester City,Arsenal,Man City,2023-02-15 18:30,2023-02-15,19:30,2023-02-15 19:30,1:3,1:3,0,-60,
+Anstoßzeit,Premier League,2022/23,18323,Chelsea,Manchester United,Chelsea,Man United,2022-10-22 15:30,2022-10-22,17:30,2022-10-22 16:30,1:1,1:1,0,-60,
+Anstoßzeit,Premier League,2022/23,18270,Crystal Palace,Manchester United,Crystal Palace,Man United,2023-01-18 15:30,2023-01-18,20:00,2023-01-18 20:00,1:1,1:1,0,-270,
+Anstoßzeit,Premier League,2022/23,18262,Fulham,Chelsea,Fulham,Chelsea,2023-01-12 19:00,2023-01-12,20:00,2023-01-12 20:00,2:1,2:1,0,-60,
+Anstoßzeit,Premier League,2022/23,18267,Manchester City,Tottenham,Man City,Tottenham,2023-01-19 19:00,2023-01-19,20:00,2023-01-19 20:00,4:2,4:2,0,-60,
+Anstoßzeit,Premier League,2022/23,18279,Manchester United,Leeds,Man United,Leeds,2023-02-08 19:00,2023-02-08,20:00,2023-02-08 20:00,2:2,2:2,0,-60,
+Anstoßzeit,Premier League,2023/24,22189,Liverpool,Brighton,Liverpool,Brighton,2024-03-31 14:00,2024-03-31,14:00,2024-03-31 13:00,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2023/24,22151,Liverpool,Luton,Liverpool,Luton,2024-02-21 15:00,2024-02-21,19:30,2024-02-21 19:30,4:1,4:1,0,-270,
+Anstoßzeit,Premier League,2023/24,22088,Liverpool,Newcastle United,Liverpool,Newcastle,2024-01-01 19:00,2024-01-01,20:00,2024-01-01 20:00,4:2,4:2,0,-60,
+Anstoßzeit,Premier League,2023/24,22190,Manchester City,Arsenal,Man City,Arsenal,2024-03-31 16:30,2024-03-31,16:30,2024-03-31 15:30,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2023/24,22074,Manchester City,Brentford,Man City,Brentford,2024-02-20 18:30,2024-02-20,19:30,2024-02-20 19:30,1:0,1:0,0,-60,
+Anstoßzeit,Premier League,2023/24,22213,Tottenham,Nottingham Forest,Tottenham,Nott'm Forest,2024-04-07 19:00,2024-04-07,18:00,2024-04-07 17:00,3:1,3:1,0,120,
+Anstoßzeit,Premier League,2023/24,22093,West Ham,Brighton,West Ham,Brighton,2024-01-02 18:30,2024-01-02,19:30,2024-01-02 19:30,0:0,0:0,0,-60,
+Anstoßzeit,Premier League,2024/25,26892,Arsenal,Fulham,Arsenal,Fulham,2025-04-01 19:45,2025-04-01,19:45,2025-04-01 18:45,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2024/25,26884,Aston Villa,Liverpool,Aston Villa,Liverpool,2025-02-19 15:00,2025-02-19,19:30,2025-02-19 19:30,2:2,2:2,0,-270,
+Anstoßzeit,Premier League,2024/25,26896,Bournemouth,Ipswich,Bournemouth,Ipswich,2025-04-02 19:45,2025-04-02,19:45,2025-04-02 18:45,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2024/25,26893,Brighton,Aston Villa,Brighton,Aston Villa,2025-04-02 19:45,2025-04-02,19:45,2025-04-02 18:45,0:3,0:3,0,60,
+Anstoßzeit,Premier League,2024/25,26901,Liverpool,Everton,Liverpool,Everton,2025-04-02 20:00,2025-04-02,20:00,2025-04-02 19:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2024/25,26898,Manchester City,Leicester,Man City,Leicester,2025-04-02 19:45,2025-04-02,19:45,2025-04-02 18:45,2:0,2:0,0,60,
+Anstoßzeit,Premier League,2024/25,26899,Newcastle United,Brentford,Newcastle,Brentford,2025-04-02 19:45,2025-04-02,19:45,2025-04-02 18:45,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2024/25,26894,Nottingham Forest,Manchester United,Nott'm Forest,Man United,2025-04-01 20:00,2025-04-01,20:00,2025-04-01 19:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2024/25,26900,Southampton,Crystal Palace,Southampton,Crystal Palace,2025-04-02 19:45,2025-04-02,19:45,2025-04-02 18:45,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2024/25,26895,Wolverhampton Wanderers,West Ham,Wolves,West Ham,2025-04-01 19:45,2025-04-01,19:45,2025-04-01 18:45,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2025/26,29139,Arsenal,Burnley,Arsenal,Burnley,2026-05-18 20:00,2026-05-18,20:00,2026-05-18 19:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2025/26,28859,Arsenal,Crystal Palace,Arsenal,Crystal Palace,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,1:0,1:0,0,-60,
+Anstoßzeit,Premier League,2025/26,29119,Arsenal,Fulham,Arsenal,Fulham,2026-05-02 17:30,2026-05-02,17:30,2026-05-02 16:30,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29140,Aston Villa,Liverpool,Aston Villa,Liverpool,2026-05-15 20:00,2026-05-15,20:00,2026-05-15 19:00,4:2,4:2,0,60,
+Anstoßzeit,Premier League,2025/26,28860,Aston Villa,Manchester City,Aston Villa,Man City,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,1:0,1:0,0,-60,
+Anstoßzeit,Premier League,2025/26,29120,Aston Villa,Tottenham,Aston Villa,Tottenham,2026-05-03 19:00,2026-05-03,19:00,2026-05-03 18:00,1:2,1:2,0,60,
+Anstoßzeit,Premier League,2025/26,29118,Bournemouth,Crystal Palace,Bournemouth,Crystal Palace,2026-05-03 14:00,2026-05-03,14:00,2026-05-03 13:00,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29138,Bournemouth,Manchester City,Bournemouth,Man City,2026-05-19 19:30,2026-05-19,19:30,2026-05-19 18:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2025/26,28858,Bournemouth,Nottingham Forest,Bournemouth,Nott'm Forest,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,2:0,2:0,0,-60,
+Anstoßzeit,Premier League,2025/26,29141,Brentford,Crystal Palace,Brentford,Crystal Palace,2026-05-17 15:00,2026-05-17,15:00,2026-05-17 14:00,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2025/26,29121,Brentford,West Ham,Brentford,West Ham,2026-05-02 15:00,2026-05-02,15:00,2026-05-02 14:00,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29128,Brighton,Wolverhampton Wanderers,Brighton,Wolves,2026-05-09 15:00,2026-05-09,15:00,2026-05-09 14:00,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29129,Burnley,Aston Villa,Burnley,Aston Villa,2026-05-10 14:00,2026-05-10,14:00,2026-05-10 13:00,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2025/26,29122,Chelsea,Nottingham Forest,Chelsea,Nott'm Forest,2026-05-04 15:00,2026-05-04,15:00,2026-05-04 14:00,1:3,1:3,0,60,
+Anstoßzeit,Premier League,2025/26,29142,Chelsea,Tottenham,Chelsea,Tottenham,2026-05-19 20:15,2026-05-19,20:15,2026-05-19 19:15,2:1,2:1,0,60,
+Anstoßzeit,Premier League,2025/26,29130,Crystal Palace,Everton,Crystal Palace,Everton,2026-05-10 14:00,2026-05-10,14:00,2026-05-10 13:00,2:2,2:2,0,60,
+Anstoßzeit,Premier League,2025/26,29123,Everton,Manchester City,Everton,Man City,2026-05-04 20:00,2026-05-04,20:00,2026-05-04 19:00,3:3,3:3,0,60,
+Anstoßzeit,Premier League,2025/26,29143,Everton,Sunderland,Everton,Sunderland,2026-05-17 15:00,2026-05-17,15:00,2026-05-17 14:00,1:3,1:3,0,60,
+Anstoßzeit,Premier League,2025/26,28863,Everton,Tottenham,Everton,Tottenham,2025-10-26 15:30,2025-10-26,16:30,2025-10-26 16:30,0:3,0:3,0,-60,
+Anstoßzeit,Premier League,2025/26,29131,Fulham,Bournemouth,Fulham,Bournemouth,2026-05-09 15:00,2026-05-09,15:00,2026-05-09 14:00,0:1,0:1,0,60,
+Anstoßzeit,Premier League,2025/26,28975,Fulham,Liverpool,Fulham,Liverpool,2026-01-04 15:00,2026-01-04,15:15,2026-01-04 15:15,2:2,2:2,0,-15,
+Anstoßzeit,Premier League,2025/26,29144,Leeds,Brighton,Leeds,Brighton,2026-05-17 15:00,2026-05-17,15:00,2026-05-17 14:00,1:0,1:0,0,60,
+Anstoßzeit,Premier League,2025/26,29124,Leeds,Burnley,Leeds,Burnley,2026-05-01 20:00,2026-05-01,20:00,2026-05-01 19:00,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2025/26,29132,Liverpool,Chelsea,Liverpool,Chelsea,2026-05-09 12:30,2026-05-09,12:30,2026-05-09 11:30,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2025/26,29133,Manchester City,Brentford,Man City,Brentford,2026-05-09 17:30,2026-05-09,17:30,2026-05-09 16:30,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29084,Manchester City,Crystal Palace,Man City,Crystal Palace,2026-05-13 20:00,2026-05-13,20:00,2026-05-13 19:00,3:0,3:0,0,60,
+Anstoßzeit,Premier League,2025/26,29125,Manchester United,Liverpool,Man United,Liverpool,2026-05-03 15:30,2026-05-03,15:30,2026-05-03 14:30,3:2,3:2,0,60,
+Anstoßzeit,Premier League,2025/26,29145,Manchester United,Nottingham Forest,Man United,Nott'm Forest,2026-05-17 12:30,2026-05-17,12:30,2026-05-17 11:30,3:2,3:2,0,60,
+Anstoßzeit,Premier League,2025/26,29126,Newcastle United,Brighton,Newcastle,Brighton,2026-05-02 15:00,2026-05-02,15:00,2026-05-02 14:00,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2025/26,29146,Newcastle United,West Ham,Newcastle,West Ham,2026-05-17 17:30,2026-05-17,17:30,2026-05-17 16:30,3:1,3:1,0,60,
+Anstoßzeit,Premier League,2025/26,29134,Nottingham Forest,Newcastle United,Nott'm Forest,Newcastle,2026-05-10 14:00,2026-05-10,14:00,2026-05-10 13:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2025/26,29135,Sunderland,Manchester United,Sunderland,Man United,2026-05-09 15:00,2026-05-09,15:00,2026-05-09 14:00,0:0,0:0,0,60,
+Anstoßzeit,Premier League,2025/26,29136,Tottenham,Leeds,Tottenham,Leeds,2026-05-11 20:00,2026-05-11,20:00,2026-05-11 19:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2025/26,29137,West Ham,Arsenal,West Ham,Arsenal,2026-05-10 16:30,2026-05-10,16:30,2026-05-10 15:30,0:1,0:1,0,60,
+Anstoßzeit,Premier League,2025/26,28867,Wolverhampton Wanderers,Burnley,Wolves,Burnley,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,2:3,2:3,0,-60,
+Anstoßzeit,Premier League,2025/26,29147,Wolverhampton Wanderers,Fulham,Wolves,Fulham,2026-05-17 15:00,2026-05-17,15:00,2026-05-17 14:00,1:1,1:1,0,60,
+Anstoßzeit,Premier League,2025/26,29127,Wolverhampton Wanderers,Sunderland,Wolves,Sunderland,2026-05-02 15:00,2026-05-02,15:00,2026-05-02 14:00,1:1,1:1,0,60,
+Datum,Ligue 1,2015/16,2058,Bordeaux,Marseille,Bordeaux,Marseille,2015-12-21 00:00,2015-12-20,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,1998,Bordeaux,Monaco,Bordeaux,Monaco,2015-11-09 00:00,2015-11-08,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2137,Lille,Lyon,Lille,Lyon,2016-02-22 00:00,2016-02-21,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2027,Lille,Saint-Etienne,Lille,St Etienne,2015-12-03 00:00,2015-12-02,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2156,Lyon,Guingamp,Lyon,Guingamp,2016-03-07 00:00,2016-03-06,,,5:1,5:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2088,Lyon,Marseille,Lyon,Marseille,2016-01-25 00:00,2016-01-24,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2175,Lyon,Nantes,Lyon,Nantes,2016-03-20 00:00,2016-03-19,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2146,Lyon,Paris Saint Germain,Lyon,Paris SG,2016-02-29 00:00,2016-02-28,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,1997,Lyon,Saint-Etienne,Lyon,St Etienne,2015-11-09 00:00,2015-11-08,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2068,Marseille,Guingamp,Marseille,Guingamp,2016-01-11 00:00,2016-01-10,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2018,Marseille,Monaco,Marseille,Monaco,2015-11-30 00:00,2015-11-29,,,3:3,3:3,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2118,Marseille,Paris Saint Germain,Marseille,Paris SG,2016-02-08 00:00,2016-02-07,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2100,Montpellier,Marseille,Montpellier,Marseille,2016-02-03 00:00,2016-02-02,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2021,Nantes,Lyon,Nantes,Lyon,2015-12-02 00:00,2015-12-01,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,1987,Nantes,Marseille,Nantes,Marseille,2015-11-02 00:00,2015-11-01,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2128,Nice,Marseille,Nice,Marseille,2016-02-15 00:00,2016-02-14,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2107,Paris Saint Germain,Lorient,Paris SG,Lorient,2016-02-04 00:00,2016-02-03,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2048,Paris Saint Germain,Lyon,Paris SG,Lyon,2015-12-14 00:00,2015-12-13,,,5:1,5:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2178,Paris Saint Germain,Monaco,Paris SG,Monaco,2016-03-21 00:00,2016-03-20,,,0:2,0:2,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,1977,Paris Saint Germain,Saint-Etienne,Paris SG,St Etienne,2015-10-26 00:00,2015-10-25,,,4:1,4:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2168,Rennes,Lyon,Rennes,Lyon,2016-03-14 00:00,2016-03-13,,,2:2,2:2,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2028,Rennes,Marseille,Rennes,Marseille,2015-12-04 00:00,2015-12-03,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2108,Rennes,Saint-Etienne,Rennes,St Etienne,2016-02-05 00:00,2016-02-04,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2078,Saint-Etienne,Lyon,St Etienne,Lyon,2016-01-18 00:00,2016-01-17,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2008,Saint-Etienne,Marseille,St Etienne,Marseille,2015-11-23 00:00,2015-11-22,,,0:2,0:2,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2098,Saint-Etienne,Paris Saint Germain,St Etienne,Paris SG,2016-02-01 00:00,2016-01-31,,,0:2,0:2,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2015/16,2038,Saint-Etienne,Rennes,St Etienne,Rennes,2015-12-07 00:00,2015-12-06,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2016/17,2865,Dijon,Monaco,Dijon,Monaco,2016-11-30 00:00,2016-11-29,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2016/17,4114,Marseille,Monaco,Marseille,Monaco,2017-01-16 00:00,2017-01-15,,,1:4,1:4,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2016/17,3228,Paris Saint Germain,Angers,Paris SG,Angers,2016-12-01 00:00,2016-11-30,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,Ligue 1,2017/18,8886,Caen,Toulouse,Caen,Toulouse,2018-04-14 18:00,2018-04-25,,,0:0,0:0,-11,,ungeklärt
+Datum,Ligue 1,2017/18,8928,Guingamp,Marseille,Guingamp,Marseille,2018-05-12 20:00,2018-05-11,,,3:3,3:3,1,,ungeklärt
+Anstoßzeit,Ligue 1,2019/20,12721,Amiens,Lille,Amiens,Lille,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12791,Amiens,Marseille,Amiens,Marseille,2019-10-04 19:45,2019-10-04,19:45,2019-10-04 18:45,3:1,3:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12730,Amiens,Nantes,Amiens,Nantes,2019-08-24 19:00,2019-08-24,19:00,2019-08-24 18:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12714,Angers,Bordeaux,Angers,Bordeaux,2019-08-10 19:00,2019-08-10,19:00,2019-08-10 18:00,3:1,3:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12800,Angers,Brest,Angers,Brest,2019-10-19 19:00,2019-10-19,19:00,2019-10-19 18:00,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12732,Angers,Metz,Angers,Metz,2019-08-24 19:00,2019-08-24,19:00,2019-08-24 18:00,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12984,Angers,Nantes,Angers,Nantes,2020-03-07 18:00,2020-03-07,19:00,2020-03-07 19:00,2:0,2:0,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12722,Bordeaux,Montpellier,Bordeaux,Montpellier,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12972,Bordeaux,Nice,Bordeaux,Nice,2020-03-01 15:05,2020-03-01,16:00,2020-03-01 16:00,1:1,1:1,0,-55,
+Anstoßzeit,Ligue 1,2019/20,12804,Bordeaux,Saint-Etienne,Bordeaux,St Etienne,2019-10-20 14:00,2019-10-20,14:00,2019-10-20 13:00,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12812,Brest,Dijon,Brest,Dijon,2019-10-26 19:00,2019-10-26,19:00,2019-10-26 18:00,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12796,Brest,Metz,Brest,Metz,2019-10-05 19:00,2019-10-05,19:00,2019-10-05 18:00,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12738,Brest,Reims,Brest,Reims,2019-08-24 19:00,2019-08-24,19:00,2019-08-24 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12711,Brest,Toulouse,Brest,Toulouse,2019-08-10 19:00,2019-08-10,19:00,2019-08-10 18:00,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12731,Dijon,Bordeaux,Dijon,Bordeaux,2019-08-24 19:00,2019-08-24,19:00,2019-08-24 18:00,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12715,Dijon,Saint-Etienne,Dijon,St Etienne,2019-08-10 19:00,2019-08-10,19:00,2019-08-10 18:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12790,Dijon,Strasbourg,Dijon,Strasbourg,2019-10-05 19:00,2019-10-05,19:00,2019-10-05 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12981,Dijon,Toulouse,Dijon,Toulouse,2020-03-07 18:00,2020-03-07,19:00,2020-03-07 19:00,2:1,2:1,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12818,Lille,Bordeaux,Lille,Bordeaux,2019-10-26 16:30,2019-10-26,16:30,2019-10-26 15:30,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12982,Lille,Lyon,Lille,Lyon,2020-03-08 19:00,2020-03-08,20:00,2020-03-08 20:00,1:0,1:0,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12716,Lille,Nantes,Lille,Nantes,2019-08-11 14:00,2019-08-11,14:00,2019-08-11 13:00,2:1,2:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12793,Lille,Nimes,Lille,Nimes,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,2:2,2:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12735,Lille,Saint-Etienne,Lille,St Etienne,2019-08-28 18:00,2019-08-28,18:00,2019-08-28 17:00,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12719,Lyon,Angers,Lyon,Angers,2019-08-16 19:45,2019-08-16,19:45,2019-08-16 18:45,6:0,6:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12744,Lyon,Bordeaux,Lyon,Bordeaux,2019-08-31 16:30,2019-08-31,16:30,2019-08-31 15:30,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12807,Lyon,Dijon,Lyon,Dijon,2019-10-19 16:30,2019-10-19,16:30,2019-10-19 15:30,0:0,0:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12813,Lyon,Metz,Lyon,Metz,2019-10-26 19:00,2019-10-26,19:00,2019-10-26 18:00,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12969,Lyon,Saint-Etienne,Lyon,St Etienne,2020-03-01 19:00,2020-03-01,20:00,2020-03-01 20:00,2:0,2:0,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12985,Marseille,Amiens,Marseille,Amiens,2020-03-06 19:00,2020-03-06,20:00,2020-03-06 20:00,2:2,2:2,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12855,Marseille,Brest,Marseille,Brest,2019-11-29 19:00,2019-11-29,19:45,2019-11-29 19:45,2:1,2:1,0,-45,
+Anstoßzeit,Ligue 1,2019/20,12710,Marseille,Reims,Marseille,Reims,2019-08-10 16:30,2019-08-10,16:30,2019-08-10 15:30,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12745,Marseille,Saint-Etienne,Marseille,St Etienne,2019-09-01 20:00,2019-09-01,20:00,2019-09-01 19:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12806,Marseille,Strasbourg,Marseille,Strasbourg,2019-10-20 20:00,2019-10-20,20:00,2019-10-20 19:00,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12724,Metz,Monaco,Metz,Monaco,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12801,Metz,Nantes,Metz,Nantes,2019-10-19 19:00,2019-10-19,19:00,2019-10-19 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12986,Metz,Nimes,Metz,Nimes,2020-03-07 18:00,2020-03-07,19:00,2020-03-07 19:00,2:1,2:1,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12747,Metz,Paris Saint Germain,Metz,Paris SG,2019-08-30 19:45,2019-08-30,19:45,2019-08-30 18:45,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12709,Monaco,Lyon,Monaco,Lyon,2019-08-09 19:45,2019-08-09,19:45,2019-08-09 18:45,0:3,0:3,0,60,
+Anstoßzeit,Ligue 1,2019/20,12733,Monaco,Nimes,Monaco,Nimes,2019-08-25 14:00,2019-08-25,14:00,2019-08-25 13:00,2:2,2:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12808,Monaco,Rennes,Monaco,Rennes,2019-10-20 16:00,2019-10-20,16:00,2019-10-20 15:00,3:2,3:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12817,Montpellier,Angers,Montpellier,Angers,2019-10-26 19:00,2019-10-26,19:00,2019-10-26 18:00,0:0,0:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12736,Montpellier,Lyon,Montpellier,Lyon,2019-08-27 18:00,2019-08-27,18:00,2019-08-27 17:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12792,Montpellier,Monaco,Montpellier,Monaco,2019-10-05 19:00,2019-10-05,19:00,2019-10-05 18:00,3:1,3:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12712,Montpellier,Rennes,Montpellier,Rennes,2019-08-10 19:00,2019-08-10,19:00,2019-08-10 18:00,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12978,Nantes,Lille,Nantes,Lille,2020-03-01 13:00,2020-03-01,14:00,2020-03-01 14:00,0:1,0:1,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12720,Nantes,Marseille,Nantes,Marseille,2019-08-17 16:30,2019-08-17,16:30,2019-08-17 15:30,0:0,0:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12815,Nantes,Monaco,Nantes,Monaco,2019-10-25 19:45,2019-10-25,19:45,2019-10-25 18:45,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12798,Nantes,Nice,Nantes,Nice,2019-10-05 19:00,2019-10-05,19:00,2019-10-05 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12713,Nice,Amiens,Nice,Amiens,2019-08-10 19:00,2019-08-10,19:00,2019-08-10 18:00,2:1,2:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12734,Nice,Marseille,Nice,Marseille,2019-08-28 20:00,2019-08-28,20:00,2019-08-28 19:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12979,Nice,Monaco,Nice,Monaco,2020-03-07 18:00,2020-03-07,19:00,2020-03-07 19:00,2:1,2:1,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12803,Nice,Paris Saint Germain,Nice,Paris SG,2019-10-18 19:45,2019-10-18,19:45,2019-10-18 18:45,1:4,1:4,0,60,
+Anstoßzeit,Ligue 1,2019/20,12915,Nice,Rennes,Nice,Rennes,2020-01-24 19:00,2020-01-24,19:45,2020-01-24 19:45,1:1,1:1,0,-45,
+Anstoßzeit,Ligue 1,2019/20,12805,Nimes,Amiens,Nimes,Amiens,2019-10-19 19:00,2019-10-19,19:00,2019-10-19 18:00,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12723,Nimes,Nice,Nimes,Nice,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12794,Paris Saint Germain,Angers,Paris SG,Angers,2019-10-05 16:30,2019-10-05,16:30,2019-10-05 15:30,4:0,4:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12940,Paris Saint Germain,Lyon,Paris SG,Lyon,2020-02-09 20:05,2020-02-09,20:00,2020-02-09 20:00,4:2,4:2,0,5,
+Anstoßzeit,Ligue 1,2019/20,12718,Paris Saint Germain,Nimes,Paris SG,Nimes,2019-08-11 20:00,2019-08-11,20:00,2019-08-11 19:00,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12729,Paris Saint Germain,Toulouse,Paris SG,Toulouse,2019-08-25 20:00,2019-08-25,20:00,2019-08-25 19:00,4:0,4:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12988,Reims,Brest,Reims,Brest,2020-03-07 18:00,2020-03-07,19:00,2020-03-07 19:00,1:0,1:0,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12741,Reims,Lille,Reims,Lille,2019-09-01 14:00,2019-09-01,14:00,2019-09-01 13:00,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12799,Reims,Montpellier,Reims,Montpellier,2019-10-19 19:00,2019-10-19,19:00,2019-10-19 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12816,Reims,Nimes,Reims,Nimes,2019-10-26 19:00,2019-10-26,19:00,2019-10-26 18:00,0:0,0:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12727,Reims,Strasbourg,Reims,Strasbourg,2019-08-18 16:00,2019-08-18,16:00,2019-08-18 15:00,0:0,0:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12987,Rennes,Montpellier,Rennes,Montpellier,2020-03-08 15:00,2020-03-08,16:00,2020-03-08 16:00,5:0,5:0,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12919,Rennes,Nantes,Rennes,Nantes,2020-01-31 18:00,2020-01-31,19:45,2020-01-31 19:45,3:2,3:2,0,-105,
+Anstoßzeit,Ligue 1,2019/20,12742,Rennes,Nice,Rennes,Nice,2019-09-01 14:00,2019-09-01,14:00,2019-09-01 13:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12728,Rennes,Paris Saint Germain,Rennes,Paris SG,2019-08-18 20:00,2019-08-18,20:00,2019-08-18 19:00,2:1,2:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12789,Rennes,Reims,Rennes,Reims,2019-10-06 16:00,2019-10-06,16:00,2019-10-06 15:00,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12983,Saint-Etienne,Bordeaux,St Etienne,Bordeaux,2020-03-08 13:00,2020-03-08,14:00,2020-03-08 14:00,1:1,1:1,0,-60,
+Anstoßzeit,Ligue 1,2019/20,12726,Saint-Etienne,Brest,St Etienne,Brest,2019-08-18 14:00,2019-08-18,14:00,2019-08-18 13:00,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12797,Saint-Etienne,Lyon,St Etienne,Lyon,2019-10-06 20:00,2019-10-06,20:00,2019-10-06 19:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12931,Saint-Etienne,Marseille,St Etienne,Marseille,2020-02-05 20:15,2020-02-05,20:00,2020-02-05 20:00,0:2,0:2,0,15,
+Anstoßzeit,Ligue 1,2019/20,12849,Strasbourg,Lyon,Strasbourg,Lyon,2019-11-30 17:00,2019-11-30,16:30,2019-11-30 16:30,1:2,1:2,0,30,
+Anstoßzeit,Ligue 1,2019/20,12717,Strasbourg,Metz,Strasbourg,Metz,2019-08-11 16:00,2019-08-11,16:00,2019-08-11 15:00,1:1,1:1,0,60,
+Anstoßzeit,Ligue 1,2019/20,12748,Strasbourg,Monaco,Strasbourg,Monaco,2019-09-01 16:00,2019-09-01,16:00,2019-09-01 15:00,2:2,2:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12809,Strasbourg,Nice,Strasbourg,Nice,2019-10-26 19:00,2019-10-26,19:00,2019-10-26 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12737,Strasbourg,Rennes,Strasbourg,Rennes,2019-08-25 16:00,2019-08-25,16:00,2019-08-25 15:00,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2019/20,12795,Toulouse,Bordeaux,Toulouse,Bordeaux,2019-10-05 19:00,2019-10-05,19:00,2019-10-05 18:00,1:3,1:3,0,60,
+Anstoßzeit,Ligue 1,2019/20,12725,Toulouse,Dijon,Toulouse,Dijon,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2019/20,12802,Toulouse,Lille,Toulouse,Lille,2019-10-19 19:00,2019-10-19,19:00,2019-10-19 18:00,2:1,2:1,0,60,
+Anstoßzeit,Ligue 1,2020/21,16080,Angers,Rennes,Angers,Rennes,2021-04-17 11:00,2021-04-17,11:45,2021-04-17 10:45,0:3,0:3,0,15,
+Anstoßzeit,Ligue 1,2020/21,15834,Lens,Nantes,Lens,Nantes,2020-11-25 12:00,2020-11-25,18:00,2020-11-25 18:00,1:1,1:1,0,-360,
+Anstoßzeit,Ligue 1,2020/21,13989,Lens,Paris Saint Germain,Lens,Paris SG,2020-09-10 21:00,2020-09-10,20:00,2020-09-10 19:00,1:0,1:0,0,120,
+Anstoßzeit,Ligue 1,2020/21,16050,Lille,Nimes,Lille,Nimes,2021-03-21 16:00,2021-03-21,16:05,2021-03-21 16:05,1:2,1:2,0,-5,
+Anstoßzeit,Ligue 1,2020/21,15845,Marseille,Lens,Marseille,Lens,2021-01-20 22:00,2021-01-20,20:00,2021-01-20 20:00,0:1,0:1,0,120,
+Anstoßzeit,Ligue 1,2020/21,15971,Marseille,Rennes,Marseille,Rennes,2021-03-10 20:00,2021-03-10,18:00,2021-03-10 18:00,1:0,1:0,0,120,
+Anstoßzeit,Ligue 1,2020/21,16046,Nice,Marseille,Nice,Marseille,2021-03-20 20:00,2021-03-20,16:00,2021-03-20 16:00,3:0,3:0,0,240,
+Anstoßzeit,Ligue 1,2020/21,15961,Nimes,Lorient,Nimes,Lorient,2021-02-24 20:00,2021-02-24,18:00,2021-02-24 18:00,1:0,1:0,0,120,
+Anstoßzeit,Ligue 1,2020/21,16054,Saint-Etienne,Monaco,St Etienne,Monaco,2021-03-19 16:05,2021-03-19,20:00,2021-03-19 20:00,0:4,0:4,0,-235,
+Anstoßzeit,Ligue 1,2021/22,18002,Bordeaux,Lille,Bordeaux,Lille,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,2:3,2:3,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18003,Clermont Foot,Strasbourg,Clermont,Strasbourg,2022-01-19 20:00,2022-01-19,18:00,2022-01-19 18:00,0:2,0:2,0,120,
+Anstoßzeit,Ligue 1,2021/22,18020,Lille,Lorient,Lille,Lorient,2022-01-19 20:00,2022-01-19,18:00,2022-01-19 18:00,3:1,3:1,0,120,
+Anstoßzeit,Ligue 1,2021/22,18004,Lorient,Paris Saint Germain,Lorient,Paris SG,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,1:1,1:1,0,-15,
+Datum,Ligue 1,2021/22,17955,Lyon,Marseille,Lyon,Marseille,2022-02-02 21:00,2022-02-01,20:00,2022-02-01 20:00,2:1,2:1,1,1500,ungeklärt
+Anstoßzeit,Ligue 1,2021/22,17955,Lyon,Marseille,Lyon,Marseille,2022-02-02 21:00,2022-02-01,20:00,2022-02-01 20:00,2:1,2:1,1,1500,
+Anstoßzeit,Ligue 1,2021/22,18005,Lyon,Metz,Lyon,Metz,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,1:1,1:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18006,Marseille,Reims,Marseille,Reims,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,1:1,1:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18007,Monaco,Rennes,Monaco,Rennes,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,2:1,2:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18008,Montpellier,Angers,Montpellier,Angers,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,4:1,4:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18013,Montpellier,Troyes,Montpellier,Troyes,2022-01-19 20:00,2022-01-19,18:00,2022-01-19 18:00,0:1,0:1,0,120,
+Anstoßzeit,Ligue 1,2021/22,18009,Nice,Lens,Nice,Lens,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,2:1,2:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,17851,Nice,Marseille,Nice,Marseille,2021-10-27 21:00,2021-10-27,20:00,2021-10-27 19:00,1:1,1:1,0,120,
+Anstoßzeit,Ligue 1,2021/22,18119,Saint-Etienne,Marseille,St Etienne,Marseille,2022-04-03 19:00,2022-04-03,14:00,2022-04-03 13:00,2:4,2:4,0,360,
+Anstoßzeit,Ligue 1,2021/22,18010,Saint-Etienne,Nantes,St Etienne,Nantes,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,0:1,0:1,0,-15,
+Anstoßzeit,Ligue 1,2021/22,18076,Strasbourg,Nice,Strasbourg,Nice,2022-02-26 13:00,2022-02-26,16:00,2022-02-26 16:00,0:0,0:0,0,-180,
+Anstoßzeit,Ligue 1,2021/22,18011,Troyes,Brest,Troyes,Brest,2021-12-22 19:45,2021-12-22,20:00,2021-12-22 20:00,1:1,1:1,0,-15,
+Anstoßzeit,Ligue 1,2022/23,20018,Ajaccio,Marseille,Ajaccio,Marseille,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:0,1:0,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20019,Auxerre,Lens,Auxerre,Lens,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:3,1:3,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20025,Brest,Rennes,Brest,Rennes,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:2,1:2,0,-120,
+Anstoßzeit,Ligue 1,2022/23,19970,Lille,Ajaccio,Lille,Ajaccio,2023-04-29 14:00,2023-04-29,16:00,2023-04-29 15:00,3:0,3:0,0,-60,
+Anstoßzeit,Ligue 1,2022/23,19661,Lorient,Lyon,Lorient,Lyon,2022-09-07 19:00,2022-09-07,18:00,2022-09-07 17:00,3:1,3:1,0,120,
+Anstoßzeit,Ligue 1,2022/23,20022,Lorient,Strasbourg,Lorient,Strasbourg,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,2:1,2:1,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20020,Monaco,Toulouse,Monaco,Toulouse,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:2,1:2,0,-120,
+Anstoßzeit,Ligue 1,2022/23,19963,Montpellier,Rennes,Montpellier,Rennes,2023-04-23 15:00,2023-04-23,16:05,2023-04-23 15:05,1:0,1:0,0,-5,
+Anstoßzeit,Ligue 1,2022/23,20021,Nantes,Angers,Nantes,Angers,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:0,1:0,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20023,Nice,Lyon,Nice,Lyon,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,3:1,3:1,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20024,Paris Saint Germain,Clermont Foot,Paris SG,Clermont,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,2:3,2:3,0,-120,
+Anstoßzeit,Ligue 1,2022/23,20026,Reims,Montpellier,Reims,Montpellier,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:3,1:3,0,-120,
+Datum,Ligue 1,2022/23,19973,Strasbourg,Lyon,Strasbourg,Lyon,2023-04-30 19:00,2023-04-28,20:00,2023-04-28 19:00,1:2,1:2,2,2880,ungeklärt
+Anstoßzeit,Ligue 1,2022/23,19973,Strasbourg,Lyon,Strasbourg,Lyon,2023-04-30 19:00,2023-04-28,20:00,2023-04-28 19:00,1:2,1:2,2,2880,
+Anstoßzeit,Ligue 1,2022/23,20027,Troyes,Lille,Troyes,Lille,2023-06-03 17:00,2023-06-03,20:00,2023-06-03 19:00,1:1,1:1,0,-120,
+Datum,Ligue 1,2023/24,23378,Brest,Lens,Brest,Lens,2023-08-12 18:00,2023-08-13,12:00,2023-08-13 11:00,3:2,3:2,-1,-1020,ungeklärt
+Anstoßzeit,Ligue 1,2023/24,23378,Brest,Lens,Brest,Lens,2023-08-12 18:00,2023-08-13,12:00,2023-08-13 11:00,3:2,3:2,-1,-1020,
+Anstoßzeit,Ligue 1,2023/24,23611,Clermont Foot,Toulouse,Clermont,Toulouse,2024-03-31 14:00,2024-03-31,14:00,2024-03-31 13:00,0:3,0:3,0,60,
+Anstoßzeit,Ligue 1,2023/24,23612,Le Havre,Montpellier,Le Havre,Montpellier,2024-03-31 14:00,2024-03-31,14:00,2024-03-31 13:00,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2023/24,23474,Lens,Marseille,Lens,Marseille,2023-11-12 20:45,2023-11-12,19:45,2023-11-12 19:45,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2023/24,23591,Lille,Rennes,Lille,Rennes,2024-03-10 16:00,2024-03-10,16:05,2024-03-10 16:05,2:2,2:2,0,-5,
+Anstoßzeit,Ligue 1,2023/24,23607,Lorient,Brest,Lorient,Brest,2024-03-31 12:00,2024-03-31,12:00,2024-03-31 11:00,0:1,0:1,0,60,
+Anstoßzeit,Ligue 1,2023/24,23384,Lyon,Montpellier,Lyon,Montpellier,2023-08-19 15:00,2023-08-19,18:00,2023-08-19 17:00,1:4,1:4,0,-120,
+Anstoßzeit,Ligue 1,2023/24,23453,Marseille,Lyon,Marseille,Lyon,2023-12-06 19:00,2023-12-06,20:00,2023-12-06 20:00,3:0,3:0,0,-60,
+Anstoßzeit,Ligue 1,2023/24,23606,Marseille,Paris Saint Germain,Marseille,Paris SG,2024-03-31 19:45,2024-03-31,19:45,2024-03-31 18:45,0:2,0:2,0,60,
+Anstoßzeit,Ligue 1,2023/24,23372,Marseille,Reims,Marseille,Reims,2023-08-12 18:00,2023-08-12,16:00,2023-08-12 15:00,2:1,2:1,0,180,
+Anstoßzeit,Ligue 1,2023/24,23441,Montpellier,Clermont Foot,Montpellier,Clermont,2023-11-29 17:00,2023-11-29,18:00,2023-11-29 18:00,1:1,1:1,0,-60,
+Datum,Ligue 1,2023/24,23377,Nice,Lille,Nice,Lille,2023-08-12 18:00,2023-08-11,20:00,2023-08-11 19:00,1:1,1:1,1,1380,ungeklärt
+Anstoßzeit,Ligue 1,2023/24,23377,Nice,Lille,Nice,Lille,2023-08-12 18:00,2023-08-11,20:00,2023-08-11 19:00,1:1,1:1,1,1380,
+Anstoßzeit,Ligue 1,2023/24,23610,Nice,Nantes,Nice,Nantes,2024-03-31 14:00,2024-03-31,14:00,2024-03-31 13:00,1:2,1:2,0,60,
+Anstoßzeit,Ligue 1,2023/24,23379,Paris Saint Germain,Lorient,Paris SG,Lorient,2023-08-12 18:00,2023-08-12,20:00,2023-08-12 19:00,0:0,0:0,0,-60,
+Anstoßzeit,Ligue 1,2023/24,23492,Reims,Strasbourg,Reims,Strasbourg,2023-12-01 19:00,2023-12-01,20:00,2023-12-01 20:00,2:1,2:1,0,-60,
+Anstoßzeit,Ligue 1,2023/24,23605,Strasbourg,Rennes,Strasbourg,Rennes,2024-03-31 16:05,2024-03-31,16:05,2024-03-31 15:05,2:0,2:0,0,60,
+Anstoßzeit,Ligue 1,2024/25,28282,Angers,Rennes,Angers,Rennes,2025-03-30 16:15,2025-03-30,16:15,2025-03-30 15:15,0:3,0:3,0,60,
+Anstoßzeit,Ligue 1,2024/25,28194,Auxerre,Lille,Auxerre,Lille,2025-01-10 20:00,2025-01-10,20:05,2025-01-10 20:05,0:0,0:0,0,-5,
+Anstoßzeit,Ligue 1,2024/25,28283,Auxerre,Montpellier,Auxerre,Montpellier,2025-03-30 16:15,2025-03-30,16:15,2025-03-30 15:15,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2024/25,28284,Le Havre,Nantes,Le Havre,Nantes,2025-03-30 16:15,2025-03-30,16:15,2025-03-30 15:15,3:2,3:2,0,60,
+Anstoßzeit,Ligue 1,2024/25,28231,Lille,Le Havre,Lille,Le Havre,2025-02-08 16:00,2025-02-08,18:00,2025-02-08 18:00,1:2,1:2,0,-120,
+Anstoßzeit,Ligue 1,2024/25,28289,Lille,Lens,Lille,Lens,2025-03-30 19:45,2025-03-30,19:45,2025-03-30 18:45,1:0,1:0,0,60,
+Anstoßzeit,Ligue 1,2024/25,28229,Nantes,Brest,Nantes,Brest,2025-02-07 16:00,2025-02-07,18:00,2025-02-07 18:00,0:2,0:2,0,-120,
+Anstoßzeit,Ligue 1,2024/25,28200,Rennes,Marseille,Rennes,Marseille,2025-01-11 20:00,2025-01-11,20:05,2025-01-11 20:05,1:2,1:2,0,-5,
+Anstoßzeit,Ligue 1,2024/25,28075,Saint-Etienne,Lille,St Etienne,Lille,2024-09-13 18:30,2024-09-13,19:45,2024-09-13 18:45,1:0,1:0,0,-15,
+Anstoßzeit,Ligue 1,2024/25,28286,Toulouse,Brest,Toulouse,Brest,2025-03-30 14:00,2025-03-30,14:00,2025-03-30 13:00,2:4,2:4,0,60,
+Anstoßzeit,Ligue 1,2025/26,29610,Angers,Lorient,Angers,Lorient,2025-10-26 15:15,2025-10-26,16:15,2025-10-26 16:15,2:0,2:0,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29611,Auxerre,Le Havre,Auxerre,Le Havre,2025-10-26 15:15,2025-10-26,16:15,2025-10-26 16:15,0:1,0:1,0,-60,
+Datum,Ligue 1,2025/26,29720,Brest,Lorient,Brest,Lorient,2026-02-08 14:00,2026-02-07,18:00,2026-02-07 18:00,2:0,2:0,1,1200,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29720,Brest,Lorient,Brest,Lorient,2026-02-08 14:00,2026-02-07,18:00,2026-02-07 18:00,2:0,2:0,1,1200,
+Anstoßzeit,Ligue 1,2025/26,29619,Le Havre,Brest,Le Havre,Brest,2025-10-29 17:00,2025-10-29,18:00,2025-10-29 18:00,1:0,1:0,0,-60,
+Datum,Ligue 1,2025/26,29722,Lens,Rennes,Lens,Rennes,2026-02-08 14:00,2026-02-07,16:00,2026-02-07 16:00,3:1,3:1,1,1320,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29722,Lens,Rennes,Lens,Rennes,2026-02-08 14:00,2026-02-07,16:00,2026-02-07 16:00,3:1,3:1,1,1320,
+Anstoßzeit,Ligue 1,2025/26,29617,Lille,Metz,Lille,Metz,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,6:1,6:1,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29621,Lorient,Paris Saint Germain,Lorient,Paris SG,2025-10-29 17:00,2025-10-29,18:00,2025-10-29 18:00,1:1,1:1,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29616,Lyon,Strasbourg,Lyon,Strasbourg,2025-10-26 18:45,2025-10-26,19:45,2025-10-26 19:45,2:1,2:1,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29620,Marseille,Angers,Marseille,Angers,2025-10-29 19:05,2025-10-29,20:05,2025-10-29 20:05,2:2,2:2,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29579,Marseille,Paris Saint Germain,Marseille,Paris SG,2025-09-22 18:45,2025-09-22,22:00,2025-09-22 21:00,1:0,1:0,0,-135,
+Anstoßzeit,Ligue 1,2025/26,29625,Metz,Lens,Metz,Lens,2025-10-29 17:00,2025-10-29,18:00,2025-10-29 18:00,2:0,2:0,0,-60,
+Datum,Ligue 1,2025/26,29723,Metz,Lille,Metz,Lille,2026-02-08 14:00,2026-02-06,19:45,2026-02-06 19:45,0:0,0:0,2,2535,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29723,Metz,Lille,Metz,Lille,2026-02-08 14:00,2026-02-06,19:45,2026-02-06 19:45,0:0,0:0,2,2535,
+Datum,Ligue 1,2025/26,29820,Metz,Monaco,Metz,Monaco,2026-05-03 13:00,2026-05-02,18:00,2026-05-02 17:00,1:2,1:2,1,1200,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29820,Metz,Monaco,Metz,Monaco,2026-05-03 13:00,2026-05-02,18:00,2026-05-02 17:00,1:2,1:2,1,1200,
+Datum,Ligue 1,2025/26,29724,Nantes,Lyon,Nantes,Lyon,2026-02-08 14:00,2026-02-07,20:05,2026-02-07 20:05,0:1,0:1,1,1075,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29724,Nantes,Lyon,Nantes,Lyon,2026-02-08 14:00,2026-02-07,20:05,2026-02-07 20:05,0:1,0:1,1,1075,
+Datum,Ligue 1,2025/26,29821,Nantes,Marseille,Nantes,Marseille,2026-05-03 13:00,2026-05-02,14:00,2026-05-02 13:00,3:0,3:0,1,1440,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29821,Nantes,Marseille,Nantes,Marseille,2026-05-03 13:00,2026-05-02,14:00,2026-05-02 13:00,3:0,3:0,1,1440,
+Anstoßzeit,Ligue 1,2025/26,29624,Nantes,Monaco,Nantes,Monaco,2025-10-29 19:05,2025-10-29,20:05,2025-10-29 20:05,3:5,3:5,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29840,Nantes,Toulouse,Nantes,Toulouse,2026-05-17 18:00,2026-05-17,20:00,2026-05-17 19:00,0:0,0:0,0,-60,
+Datum,Ligue 1,2025/26,29822,Nice,Lens,Nice,Lens,2026-05-03 13:00,2026-05-02,20:05,2026-05-02 19:05,1:1,1:1,1,1075,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29822,Nice,Lens,Nice,Lens,2026-05-03 13:00,2026-05-02,20:05,2026-05-02 19:05,1:1,1:1,1,1075,
+Anstoßzeit,Ligue 1,2025/26,29623,Nice,Lille,Nice,Lille,2025-10-29 17:00,2025-10-29,18:00,2025-10-29 18:00,2:0,2:0,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29622,Paris FC,Lyon,Paris FC,Lyon,2025-10-29 19:05,2025-10-29,20:05,2025-10-29 20:05,3:3,3:3,0,-60,
+Datum,Ligue 1,2025/26,29824,Paris Saint Germain,Lorient,Paris SG,Lorient,2026-05-03 13:00,2026-05-02,16:00,2026-05-02 15:00,2:2,2:2,1,1320,ungeklärt
+Anstoßzeit,Ligue 1,2025/26,29824,Paris Saint Germain,Lorient,Paris SG,Lorient,2026-05-03 13:00,2026-05-02,16:00,2026-05-02 15:00,2:2,2:2,1,1320,
+Anstoßzeit,Ligue 1,2025/26,29769,Paris Saint Germain,Nantes,Paris SG,Nantes,2026-04-22 18:00,2026-04-22,18:00,2026-04-22 17:00,3:0,3:0,0,60,
+Anstoßzeit,Ligue 1,2025/26,29618,Rennes,Nice,Rennes,Nice,2025-10-26 15:15,2025-10-26,16:15,2025-10-26 16:15,1:2,1:2,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29627,Strasbourg,Auxerre,Strasbourg,Auxerre,2025-10-29 19:05,2025-10-29,20:05,2025-10-29 20:05,3:0,3:0,0,-60,
+Anstoßzeit,Ligue 1,2025/26,29626,Toulouse,Rennes,Toulouse,Rennes,2025-10-29 19:05,2025-10-29,20:05,2025-10-29 20:05,2:2,2:2,0,-60,
+Datum,Serie A,2015/16,820,Fiorentina,Napoli,Fiorentina,Napoli,2016-03-01 00:00,2016-02-29,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2015/16,690,Napoli,Inter,Napoli,Inter,2015-12-01 00:00,2015-11-30,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2015/16,810,Napoli,AC Milan,Napoli,Milan,2016-02-23 00:00,2016-02-22,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2015/16,660,Palermo,Empoli,Palermo,Empoli,2015-11-03 00:00,2015-11-02,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2016/17,2745,Cagliari,Palermo,Cagliari,Palermo,2016-11-01 00:00,2016-10-31,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2016/17,2775,Inter,Fiorentina,Inter,Fiorentina,2016-11-29 00:00,2016-11-28,,,4:2,4:2,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2016/17,3085,Roma,AC Milan,Roma,Milan,2016-12-13 00:00,2016-12-12,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Tore,Serie A,2016/17,945,Sassuolo,Pescara,Sassuolo,Pescara,2016-08-28 22:45,2016-08-28,,,2:1,0:3,0,,Punkte im Parquet passen zu den Parquet-Toren
+Datum,Serie A,2016/17,3075,Udinese,Bologna,Udinese,Bologna,2016-12-06 00:00,2016-12-05,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,Serie A,2017/18,7715,Chievo,Juventus,Chievo,Juventus,2018-01-28 14:00,2018-01-27,,,0:2,0:2,1,,ungeklärt
+Datum,Serie A,2017/18,7709,Sassuolo,Atalanta,Sassuolo,Atalanta,2018-01-28 14:00,2018-01-27,,,0:3,0:3,1,,ungeklärt
+Anstoßzeit,Serie A,2019/20,13149,Atalanta,Lecce,Atalanta,Lecce,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,3:1,3:1,0,60,
+Anstoßzeit,Serie A,2019/20,13104,Atalanta,Torino,Atalanta,Torino,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,2:3,2:3,0,60,
+Anstoßzeit,Serie A,2019/20,13150,Bologna,Lazio,Bologna,Lazio,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,2:2,2:2,0,60,
+Anstoßzeit,Serie A,2019/20,13099,Bologna,SPAL 2013,Bologna,Spal,2019-08-30 19:45,2019-08-30,19:45,2019-08-30 18:45,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13159,Brescia,Fiorentina,Brescia,Fiorentina,2019-10-21 20:00,2019-10-21,19:45,2019-10-21 18:45,0:0,0:0,0,75,
+Anstoßzeit,Serie A,2019/20,13097,Cagliari,Brescia,Cagliari,Brescia,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,0:1,0:1,0,60,
+Anstoßzeit,Serie A,2019/20,13105,Cagliari,Inter,Cagliari,Inter,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,1:2,1:2,0,60,
+Anstoßzeit,Serie A,2019/20,13160,Cagliari,SPAL 2013,Cagliari,Spal,2019-10-20 14:00,2019-10-20,14:00,2019-10-20 13:00,2:0,2:0,0,60,
+Anstoßzeit,Serie A,2019/20,13090,Fiorentina,Napoli,Fiorentina,Napoli,2019-08-24 19:45,2019-08-24,19:45,2019-08-24 18:45,3:4,3:4,0,60,
+Anstoßzeit,Serie A,2019/20,13152,Fiorentina,Udinese,Fiorentina,Udinese,2019-10-06 11:30,2019-10-06,11:30,2019-10-06 10:30,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13172,Genoa,Brescia,Genoa,Brescia,2019-10-26 19:45,2019-10-26,19:45,2019-10-26 18:45,3:1,3:1,0,60,
+Anstoßzeit,Serie A,2019/20,13106,Genoa,Fiorentina,Genoa,Fiorentina,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,2:1,2:1,0,60,
+Anstoßzeit,Serie A,2019/20,13153,Genoa,AC Milan,Genoa,Milan,2019-10-05 19:45,2019-10-05,19:45,2019-10-05 18:45,1:2,1:2,0,60,
+Anstoßzeit,Serie A,2019/20,13155,Inter,Juventus,Inter,Juventus,2019-10-06 19:45,2019-10-06,19:45,2019-10-06 18:45,1:2,1:2,0,60,
+Anstoßzeit,Serie A,2019/20,13098,Inter,Lecce,Inter,Lecce,2019-08-26 19:45,2019-08-26,19:45,2019-08-26 18:45,4:0,4:0,0,60,
+Anstoßzeit,Serie A,2019/20,13174,Inter,Parma Calcio 1913,Inter,Parma,2019-10-26 17:00,2019-10-26,17:00,2019-10-26 16:00,2:2,2:2,0,60,
+Anstoßzeit,Serie A,2019/20,13161,Juventus,Bologna,Juventus,Bologna,2019-10-19 19:45,2019-10-19,19:45,2019-10-19 18:45,2:1,2:1,0,60,
+Anstoßzeit,Serie A,2019/20,13162,Lazio,Atalanta,Lazio,Atalanta,2019-10-19 14:00,2019-10-19,14:00,2019-10-19 13:00,3:3,3:3,0,60,
+Anstoßzeit,Serie A,2019/20,13102,Lazio,Roma,Lazio,Roma,2019-09-01 17:00,2019-09-01,17:00,2019-09-01 16:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2019/20,13212,Lecce,Cagliari,Lecce,Cagliari,2019-11-25 15:00,2019-11-25,14:00,2019-11-25 14:00,2:2,2:2,0,60,
+Anstoßzeit,Serie A,2019/20,13175,Lecce,Juventus,Lecce,Juventus,2019-10-26 14:00,2019-10-26,14:00,2019-10-26 13:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2019/20,13103,Lecce,Verona,Lecce,Verona,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,0:1,0:1,0,60,
+Anstoßzeit,Serie A,2019/20,13100,AC Milan,Brescia,Milan,Brescia,2019-08-31 17:00,2019-08-31,17:00,2019-08-31 16:00,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13163,AC Milan,Lecce,Milan,Lecce,2019-10-20 19:45,2019-10-20,19:45,2019-10-20 18:45,2:2,2:2,0,60,
+Anstoßzeit,Serie A,2019/20,13164,Napoli,Verona,Napoli,Verona,2019-10-19 17:00,2019-10-19,17:00,2019-10-19 16:00,2:0,2:0,0,60,
+Anstoßzeit,Serie A,2019/20,13165,Parma Calcio 1913,Genoa,Parma,Genoa,2019-10-20 17:00,2019-10-20,17:00,2019-10-20 16:00,5:1,5:1,0,60,
+Anstoßzeit,Serie A,2019/20,13089,Parma Calcio 1913,Juventus,Parma,Juventus,2019-08-24 17:00,2019-08-24,17:00,2019-08-24 16:00,0:1,0:1,0,60,
+Anstoßzeit,Serie A,2019/20,13345,Parma Calcio 1913,SPAL 2013,Parma,Spal,2020-03-08 12:45,2020-03-08,11:30,2020-03-08 11:30,0:1,0:1,0,75,
+Anstoßzeit,Serie A,2019/20,13156,Roma,Cagliari,Roma,Cagliari,2019-10-06 14:00,2019-10-06,14:00,2019-10-06 13:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2019/20,13093,Roma,Genoa,Roma,Genoa,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,3:3,3:3,0,60,
+Anstoßzeit,Serie A,2019/20,13094,Sampdoria,Lazio,Sampdoria,Lazio,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,0:3,0:3,0,60,
+Anstoßzeit,Serie A,2019/20,13166,Sampdoria,Roma,Sampdoria,Roma,2019-10-20 14:00,2019-10-20,14:00,2019-10-20 13:00,0:0,0:0,0,60,
+Anstoßzeit,Serie A,2019/20,13167,Sassuolo,Inter,Sassuolo,Inter,2019-10-20 11:30,2019-10-20,11:30,2019-10-20 10:30,3:4,3:4,0,60,
+Anstoßzeit,Serie A,2019/20,13107,Sassuolo,Sampdoria,Sassuolo,Sampdoria,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,4:1,4:1,0,60,
+Anstoßzeit,Serie A,2019/20,13095,SPAL 2013,Atalanta,Spal,Atalanta,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,2:3,2:3,0,60,
+Anstoßzeit,Serie A,2019/20,13157,SPAL 2013,Parma Calcio 1913,Spal,Parma,2019-10-05 14:00,2019-10-05,14:00,2019-10-05 13:00,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13158,Torino,Napoli,Torino,Napoli,2019-10-06 17:00,2019-10-06,17:00,2019-10-06 16:00,0:0,0:0,0,60,
+Anstoßzeit,Serie A,2019/20,13096,Torino,Sassuolo,Torino,Sassuolo,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,2:1,2:1,0,60,
+Anstoßzeit,Serie A,2019/20,13091,Udinese,AC Milan,Udinese,Milan,2019-08-25 17:00,2019-08-25,17:00,2019-08-25 16:00,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13108,Udinese,Parma Calcio 1913,Udinese,Parma,2019-09-01 19:45,2019-09-01,19:45,2019-09-01 18:45,1:3,1:3,0,60,
+Anstoßzeit,Serie A,2019/20,13168,Udinese,Torino,Udinese,Torino,2019-10-20 14:00,2019-10-20,14:00,2019-10-20 13:00,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2019/20,13092,Verona,Bologna,Verona,Bologna,2019-08-25 19:45,2019-08-25,19:45,2019-08-25 18:45,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2019/20,13154,Verona,Sampdoria,Verona,Sampdoria,2019-10-05 17:00,2019-10-05,17:00,2019-10-05 16:00,2:0,2:0,0,60,
+Anstoßzeit,Serie A,2019/20,13173,Verona,Sassuolo,Verona,Sassuolo,2019-10-25 19:45,2019-10-25,19:45,2019-10-25 18:45,0:1,0:1,0,60,
+Anstoßzeit,Serie A,2020/21,15448,Genoa,Torino,Genoa,Torino,2020-11-04 18:00,2020-11-04,16:00,2020-11-04 16:00,1:2,1:2,0,120,
+Anstoßzeit,Serie A,2020/21,15703,Inter,Sassuolo,Inter,Sassuolo,2021-04-07 18:45,2021-04-07,17:45,2021-04-07 16:45,2:1,2:1,0,120,
+Anstoßzeit,Serie A,2020/21,15455,Juventus,Napoli,Juventus,Napoli,2021-04-07 18:45,2021-04-07,17:45,2021-04-07 16:45,2:1,2:1,0,120,
+Anstoßzeit,Serie A,2020/21,15671,Lazio,Torino,Lazio,Torino,2021-05-18 20:30,2021-05-18,19:30,2021-05-18 18:30,0:0,0:0,0,120,
+Anstoßzeit,Serie A,2020/21,14128,Napoli,Genoa,Napoli,Genoa,2020-09-27 16:00,2020-09-27,14:00,2020-09-27 13:00,6:0,6:0,0,180,
+Anstoßzeit,Serie A,2020/21,15524,Udinese,Atalanta,Udinese,Atalanta,2021-01-20 16:00,2021-01-20,14:00,2021-01-20 14:00,1:1,1:1,0,120,
+Anstoßzeit,Serie A,2021/22,16946,Atalanta,Torino,Atalanta,Torino,2022-04-27 20:15,2022-04-27,19:15,2022-04-27 18:15,4:4,4:4,0,120,
+Anstoßzeit,Serie A,2021/22,16957,Empoli,Sassuolo,Empoli,Sassuolo,2022-01-09 13:30,2022-01-09,11:30,2022-01-09 11:30,1:5,1:5,0,120,
+Anstoßzeit,Serie A,2022/23,18897,Napoli,Salernitana,Napoli,Salernitana,2023-04-30 14:00,2023-04-30,14:00,2023-04-30 13:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2022/23,18711,Udinese,Lecce,Udinese,Lecce,2022-11-04 18:45,2022-11-04,19:45,2022-11-04 19:45,1:1,1:1,0,-60,
+Anstoßzeit,Serie A,2023/24,22596,Bologna,Salernitana,Bologna,Salernitana,2024-04-01 11:30,2024-04-01,11:30,2024-04-01 10:30,3:0,3:0,0,60,
+Datum,Serie A,2023/24,22676,Cagliari,Fiorentina,Cagliari,Fiorentina,2024-05-24 16:00,2024-05-23,19:45,2024-05-23 18:45,2:3,2:3,1,1275,ungeklärt
+Anstoßzeit,Serie A,2023/24,22676,Cagliari,Fiorentina,Cagliari,Fiorentina,2024-05-24 16:00,2024-05-23,19:45,2024-05-23 18:45,2:3,2:3,1,1275,
+Anstoßzeit,Serie A,2023/24,22595,Cagliari,Verona,Cagliari,Verona,2024-04-01 14:00,2024-04-01,14:00,2024-04-01 13:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2023/24,22666,Fiorentina,Napoli,Fiorentina,Napoli,2024-05-17 16:00,2024-05-17,19:45,2024-05-17 18:45,2:2,2:2,0,-165,
+Anstoßzeit,Serie A,2023/24,22424,Inter,Frosinone,Inter,Frosinone,2023-11-12 20:45,2023-11-12,19:45,2023-11-12 19:45,2:0,2:0,0,60,
+Anstoßzeit,Serie A,2023/24,22600,Lecce,Roma,Lecce,Roma,2024-04-01 17:00,2024-04-01,17:00,2024-04-01 16:00,0:0,0:0,0,60,
+Anstoßzeit,Serie A,2023/24,22671,Monza,Frosinone,Monza,Frosinone,2024-05-19 16:00,2024-05-19,14:00,2024-05-19 13:00,0:1,0:1,0,180,
+Anstoßzeit,Serie A,2023/24,22443,Monza,Juventus,Monza,Juventus,2023-12-01 18:45,2023-12-01,19:45,2023-12-01 19:45,1:2,1:2,0,-60,
+Anstoßzeit,Serie A,2023/24,22669,Sassuolo,Cagliari,Sassuolo,Cagliari,2024-05-19 16:00,2024-05-19,11:30,2024-05-19 10:30,0:2,0:2,0,330,
+Anstoßzeit,Serie A,2023/24,22597,Sassuolo,Udinese,Sassuolo,Udinese,2024-04-01 14:00,2024-04-01,14:00,2024-04-01 13:00,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2023/24,22670,Udinese,Empoli,Udinese,Empoli,2024-05-19 16:00,2024-05-19,14:00,2024-05-19 13:00,1:1,1:1,0,180,
+Datum,Serie A,2023/24,22621,Udinese,Roma,Udinese,Roma,2024-04-14 16:00,2024-04-25,19:00,2024-04-25 18:00,1:2,1:2,-11,-15960,ungeklärt
+Anstoßzeit,Serie A,2023/24,22621,Udinese,Roma,Udinese,Roma,2024-04-14 16:00,2024-04-25,19:00,2024-04-25 18:00,1:2,1:2,-11,-15960,
+Anstoßzeit,Serie A,2024/25,27658,Cagliari,Monza,Cagliari,Monza,2025-03-30 11:30,2025-03-30,11:30,2025-03-30 10:30,3:0,3:0,0,60,
+Anstoßzeit,Serie A,2024/25,27593,Cagliari,Parma Calcio 1913,Cagliari,Parma,2025-02-09 17:00,2025-02-09,14:00,2025-02-09 14:00,2:1,2:1,0,180,
+Anstoßzeit,Serie A,2024/25,27592,Como,Juventus,Como,Juventus,2025-02-07 17:00,2025-02-07,19:45,2025-02-07 19:45,1:2,1:2,0,-165,
+Anstoßzeit,Serie A,2024/25,27483,Empoli,Udinese,Empoli,Udinese,2024-11-25 17:00,2024-11-25,17:30,2024-11-25 17:30,1:1,1:1,0,-30,
+Anstoßzeit,Serie A,2024/25,27661,Fiorentina,Atalanta,Fiorentina,Atalanta,2025-03-30 14:00,2025-03-30,14:00,2025-03-30 13:00,1:0,1:0,0,60,
+Anstoßzeit,Serie A,2024/25,27497,Fiorentina,Inter,Fiorentina,Inter,2025-02-06 19:30,2025-02-06,17:00,2025-02-06 17:00,3:0,3:0,0,150,
+Datum,Serie A,2024/25,27724,Genoa,Atalanta,Genoa,Atalanta,2025-05-18 13:00,2025-05-17,19:45,2025-05-17 18:45,2:3,2:3,1,1095,ungeklärt
+Anstoßzeit,Serie A,2024/25,27724,Genoa,Atalanta,Genoa,Atalanta,2025-05-18 13:00,2025-05-17,19:45,2025-05-17 18:45,2:3,2:3,1,1095,
+Anstoßzeit,Serie A,2024/25,27472,Genoa,Como,Genoa,Como,2024-11-07 20:00,2024-11-07,19:45,2024-11-07 19:45,1:1,1:1,0,15,
+Anstoßzeit,Serie A,2024/25,27655,Inter,Udinese,Inter,Udinese,2025-03-30 17:00,2025-03-30,17:00,2025-03-30 16:00,2:1,2:1,0,60,
+Anstoßzeit,Serie A,2024/25,27601,Lazio,Monza,Lazio,Monza,2025-02-09 17:00,2025-02-09,14:00,2025-02-09 14:00,5:1,5:1,0,180,
+Anstoßzeit,Serie A,2024/25,27656,Lazio,Torino,Lazio,Torino,2025-03-31 19:45,2025-03-31,19:45,2025-03-31 18:45,1:1,1:1,0,60,
+Anstoßzeit,Serie A,2024/25,27654,Napoli,AC Milan,Napoli,Milan,2025-03-30 19:45,2025-03-30,19:45,2025-03-30 18:45,2:1,2:1,0,60,
+Anstoßzeit,Serie A,2024/25,27450,Torino,Como,Torino,Como,2024-10-25 18:30,2024-10-25,19:45,2024-10-25 18:45,1:0,1:0,0,-15,
+Anstoßzeit,Serie A,2024/25,27599,Torino,Genoa,Torino,Genoa,2025-02-08 17:00,2025-02-08,19:45,2025-02-08 19:45,1:1,1:1,0,-165,
+Anstoßzeit,Serie A,2024/25,27600,Venezia,Roma,Venezia,Roma,2025-02-09 17:00,2025-02-09,11:30,2025-02-09 11:30,0:1,0:1,0,330,
+Anstoßzeit,Serie A,2024/25,27595,Verona,Atalanta,Verona,Atalanta,2025-02-08 17:00,2025-02-08,14:00,2025-02-08 14:00,0:5,0:5,0,180,
+Anstoßzeit,Serie A,2024/25,27660,Verona,Parma Calcio 1913,Verona,Parma,2025-03-31 17:30,2025-03-31,17:30,2025-03-31 16:30,0:0,0:0,0,60,
+Anstoßzeit,Serie A,2025/26,29924,Atalanta,AC Milan,Atalanta,Milan,2025-10-28 18:45,2025-10-28,19:45,2025-10-28 19:45,1:1,1:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29925,Bologna,Torino,Bologna,Torino,2025-10-29 18:45,2025-10-29,19:45,2025-10-29 19:45,0:0,0:0,0,-60,
+Anstoßzeit,Serie A,2025/26,29926,Cagliari,Sassuolo,Cagliari,Sassuolo,2025-10-30 16:30,2025-10-30,17:30,2025-10-30 17:30,1:2,1:2,0,-60,
+Anstoßzeit,Serie A,2025/26,30206,Como,Parma Calcio 1913,Como,Parma,2026-05-17 10:30,2026-05-17,11:00,2026-05-17 10:00,1:0,1:0,0,30,
+Anstoßzeit,Serie A,2025/26,29927,Como,Verona,Como,Verona,2025-10-29 16:30,2025-10-29,17:30,2025-10-29 17:30,3:1,3:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29917,Fiorentina,Bologna,Fiorentina,Bologna,2025-10-26 16:00,2025-10-26,17:00,2025-10-26 17:00,2:2,2:2,0,-60,
+Anstoßzeit,Serie A,2025/26,29928,Genoa,Cremonese,Genoa,Cremonese,2025-10-29 18:45,2025-10-29,19:45,2025-10-29 19:45,0:2,0:2,0,-60,
+Anstoßzeit,Serie A,2025/26,30207,Genoa,AC Milan,Genoa,Milan,2026-05-17 10:30,2026-05-17,11:00,2026-05-17 10:00,1:2,1:2,0,30,
+Anstoßzeit,Serie A,2025/26,29929,Inter,Fiorentina,Inter,Fiorentina,2025-10-29 18:45,2025-10-29,19:45,2025-10-29 19:45,3:0,3:0,0,-60,
+Anstoßzeit,Serie A,2025/26,30209,Juventus,Fiorentina,Juventus,Fiorentina,2026-05-17 10:30,2026-05-17,11:00,2026-05-17 10:00,0:2,0:2,0,30,
+Anstoßzeit,Serie A,2025/26,29930,Juventus,Udinese,Juventus,Udinese,2025-10-29 16:30,2025-10-29,17:30,2025-10-29 17:30,3:1,3:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29918,Lazio,Juventus,Lazio,Juventus,2025-10-26 18:45,2025-10-26,19:45,2025-10-26 19:45,1:0,1:0,0,-60,
+Anstoßzeit,Serie A,2025/26,29931,Lecce,Napoli,Lecce,Napoli,2025-10-28 16:30,2025-10-28,17:30,2025-10-28 17:30,0:1,0:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29932,Pisa,Lazio,Pisa,Lazio,2025-10-30 18:45,2025-10-30,19:45,2025-10-30 19:45,0:0,0:0,0,-60,
+Anstoßzeit,Serie A,2025/26,30210,Pisa,Napoli,Pisa,Napoli,2026-05-17 10:30,2026-05-17,11:00,2026-05-17 10:00,0:3,0:3,0,30,
+Anstoßzeit,Serie A,2025/26,30211,Roma,Lazio,Roma,Lazio,2026-05-17 10:30,2026-05-17,11:00,2026-05-17 10:00,2:0,2:0,0,30,
+Anstoßzeit,Serie A,2025/26,29933,Roma,Parma Calcio 1913,Roma,Parma,2025-10-29 16:30,2025-10-29,17:30,2025-10-29 17:30,2:1,2:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29922,Sassuolo,Roma,Sassuolo,Roma,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,0:1,0:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29923,Torino,Genoa,Torino,Genoa,2025-10-26 10:30,2025-10-26,11:30,2025-10-26 11:30,2:1,2:1,0,-60,
+Anstoßzeit,Serie A,2025/26,29915,Verona,Cagliari,Verona,Cagliari,2025-10-26 13:00,2025-10-26,14:00,2025-10-26 14:00,2:2,2:2,0,-60,
+Datum,La Liga,2015/16,1659,Atletico Madrid,Real Sociedad,Ath Madrid,Sociedad,2016-03-02 00:00,2016-03-01,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1533,Real Betis,Celta Vigo,Betis,Celta,2015-12-06 01:05,2015-12-05,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1473,Real Betis,Espanyol,Betis,Espanol,2015-10-18 00:05,2015-10-17,,,1:3,1:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1448,Real Betis,Deportivo La Coruna,Betis,La Coruna,2015-09-25 00:05,2015-09-24,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1713,Real Betis,Levante,Betis,Levante,2016-04-10 00:05,2016-04-09,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1694,Real Betis,Malaga,Betis,Malaga,2016-03-20 01:05,2016-03-19,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1423,Real Betis,Real Sociedad,Betis,Sociedad,2015-09-13 00:00,2015-09-12,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1407,Real Betis,Villarreal,Betis,Villarreal,2015-08-24 00:30,2015-08-23,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1723,Celta Vigo,Real Betis,Celta,Betis,2016-04-17 00:05,2016-04-16,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1643,Celta Vigo,Eibar,Celta,Eibar,2016-02-21 01:05,2016-02-20,,,3:2,3:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1703,Celta Vigo,Deportivo La Coruna,Celta,La Coruna,2016-04-03 00:05,2016-04-02,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1524,Celta Vigo,Sporting Gijon,Celta,Sp Gijon,2015-11-29 01:05,2015-11-28,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1412,Celta Vigo,Rayo Vallecano,Celta,Vallecano,2015-08-30 00:00,2015-08-29,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1454,Eibar,Celta Vigo,Eibar,Celta,2015-09-27 00:05,2015-09-26,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1743,Eibar,Deportivo La Coruna,Eibar,La Coruna,2016-04-24 00:05,2016-04-23,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1417,Getafe,Granada,Getafe,Granada,2015-08-31 00:30,2015-08-30,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1753,Granada,Las Palmas,Granada,Las Palmas,2016-05-01 00:05,2016-04-30,,,3:2,3:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1441,Granada,Real Sociedad,Granada,Sociedad,2015-09-23 00:00,2015-09-22,,,0:3,0:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1632,Deportivo La Coruna,Real Betis,La Coruna,Betis,2016-02-14 01:05,2016-02-13,,,2:2,2:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1513,Deportivo La Coruna,Celta Vigo,La Coruna,Celta,2015-11-22 01:05,2015-11-21,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1552,Deportivo La Coruna,Eibar,La Coruna,Eibar,2015-12-20 01:05,2015-12-19,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1672,Deportivo La Coruna,Malaga,La Coruna,Malaga,2016-03-06 01:05,2016-03-05,,,3:3,3:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1532,Deportivo La Coruna,Sevilla,La Coruna,Sevilla,2015-12-06 01:00,2015-12-05,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1544,Las Palmas,Real Betis,Las Palmas,Betis,2015-12-13 01:05,2015-12-12,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1463,Las Palmas,Eibar,Las Palmas,Eibar,2015-10-04 00:00,2015-10-03,,,0:2,0:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1660,Las Palmas,Getafe,Las Palmas,Getafe,2016-03-02 01:00,2016-03-01,,,4:0,4:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1566,Las Palmas,Granada,Las Palmas,Granada,2015-12-31 00:00,2015-12-30,,,4:1,4:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1523,Las Palmas,Deportivo La Coruna,Las Palmas,La Coruna,2015-11-29 01:00,2015-11-28,,,0:2,0:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1418,Las Palmas,Levante,Las Palmas,Levante,2015-08-31 00:30,2015-08-30,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1447,Las Palmas,Sevilla,Las Palmas,Sevilla,2015-09-24 00:00,2015-09-23,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1406,Levante,Celta Vigo,Levante,Celta,2015-08-24 00:00,2015-08-23,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1665,Levante,Real Madrid,Levante,Real Madrid,2016-03-03 00:00,2016-03-02,,,1:3,1:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1582,Levante,Rayo Vallecano,Levante,Vallecano,2016-01-10 01:05,2016-01-09,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1504,Malaga,Real Betis,Malaga,Betis,2015-11-08 01:05,2015-11-07,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1570,Malaga,Celta Vigo,Malaga,Celta,2016-01-03 01:05,2016-01-02,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1483,Malaga,Deportivo La Coruna,Malaga,La Coruna,2015-10-25 00:05,2015-10-24,,,2:0,2:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1464,Malaga,Real Sociedad,Malaga,Sociedad,2015-10-04 00:05,2015-10-03,,,3:1,3:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1446,Malaga,Villarreal,Malaga,Villarreal,2015-09-24 00:00,2015-09-23,,,0:1,0:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1413,Real Madrid,Real Betis,Real Madrid,Betis,2015-08-30 00:30,2015-08-29,,,5:0,5:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1736,Real Madrid,Villarreal,Real Madrid,Villarreal,2016-04-21 00:00,2016-04-20,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1612,Real Sociedad,Real Betis,Sociedad,Betis,2016-01-31 01:05,2016-01-30,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1494,Real Sociedad,Celta Vigo,Sociedad,Celta,2015-11-01 01:05,2015-10-31,,,2:3,2:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1433,Real Sociedad,Espanyol,Sociedad,Espanol,2015-09-20 00:00,2015-09-19,,,2:3,2:3,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1591,Real Sociedad,Deportivo La Coruna,Sociedad,La Coruna,2016-01-17 01:05,2016-01-16,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1654,Real Sociedad,Malaga,Sociedad,Malaga,2016-02-28 01:05,2016-02-27,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1622,Sporting Gijon,Deportivo La Coruna,Sp Gijon,La Coruna,2016-02-07 01:05,2016-02-06,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1512,Valencia,Las Palmas,Valencia,Las Palmas,2015-11-22 01:00,2015-11-21,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1472,Valencia,Malaga,Valencia,Malaga,2015-10-18 00:00,2015-10-17,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1668,Rayo Vallecano,Barcelona,Vallecano,Barcelona,2016-03-04 00:00,2016-03-03,,,1:5,1:5,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1602,Rayo Vallecano,Celta Vigo,Vallecano,Celta,2016-01-24 01:05,2016-01-23,,,3:0,3:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1683,Rayo Vallecano,Eibar,Vallecano,Eibar,2016-03-13 01:05,2016-03-12,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2015/16,1403,Rayo Vallecano,Valencia,Vallecano,Valencia,2015-08-23 00:30,2015-08-22,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1786,Atletico Madrid,Alaves,Ath Madrid,Alaves,2016-08-22 00:15,2016-08-21,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1825,Barcelona,Atletico Madrid,Barcelona,Ath Madrid,2016-09-22 00:00,2016-09-21,,,1:1,1:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1790,Espanyol,Malaga,Espanol,Malaga,2016-08-27 00:00,2016-08-26,,,2:2,2:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1824,Granada,Athletic Club,Granada,Ath Bilbao,2016-09-22 00:00,2016-09-21,,,1:2,1:2,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1780,Deportivo La Coruna,Eibar,La Coruna,Eibar,2016-08-20 00:00,2016-08-19,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1794,Leganes,Atletico Madrid,Leganes,Ath Madrid,2016-08-28 00:15,2016-08-27,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1820,Sevilla,Real Betis,Sevilla,Betis,2016-09-21 00:00,2016-09-20,,,1:0,1:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1783,Sevilla,Espanyol,Sevilla,Espanol,2016-08-21 00:15,2016-08-20,,,6:4,6:4,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1823,Real Sociedad,Las Palmas,Sociedad,Las Palmas,2016-09-22 00:00,2016-09-21,,,4:1,4:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1828,Valencia,Alaves,Valencia,Alaves,2016-09-23 00:00,2016-09-22,,,2:1,2:1,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1788,Valencia,Las Palmas,Valencia,Las Palmas,2016-08-23 00:00,2016-08-22,,,2:4,2:4,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2016/17,1798,Villarreal,Sevilla,Villarreal,Sevilla,2016-08-29 00:15,2016-08-28,,,0:0,0:0,1,,erklärbar durch vermuteten Versatz
+Datum,La Liga,2017/18,7987,Barcelona,Sevilla,Barcelona,Sevilla,2017-11-05 03:45,2017-11-04,,,2:1,2:1,1,,ungeklärt
+Datum,La Liga,2017/18,7967,Celta Vigo,Atletico Madrid,Celta,Ath Madrid,2017-10-23 01:15,2017-10-22,,,0:1,0:1,1,,ungeklärt
+Datum,La Liga,2017/18,7915,Eibar,Leganes,Eibar,Leganes,2017-09-16 06:00,2017-09-15,,,1:0,1:0,1,,ungeklärt
+Anstoßzeit,La Liga,2019/20,12393,Alaves,Barcelona,Alaves,Barcelona,2020-07-19 19:00,2020-07-19,16:00,2020-07-19 15:00,0:5,0:5,0,240,
+Anstoßzeit,La Liga,2019/20,12103,Alaves,Celta Vigo,Alaves,Celta,2019-10-20 11:00,2019-10-20,11:00,2019-10-20 10:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12039,Alaves,Espanyol,Alaves,Espanol,2019-08-25 16:00,2019-08-25,16:00,2019-08-25 15:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2019/20,12029,Alaves,Levante,Alaves,Levante,2019-08-18 16:00,2019-08-18,16:00,2019-08-18 15:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12026,Athletic Club,Barcelona,Ath Bilbao,Barcelona,2019-08-16 20:00,2019-08-16,20:00,2019-08-16 19:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12333,Athletic Club,Mallorca,Ath Bilbao,Mallorca,2020-06-27 16:30,2020-06-27,13:00,2020-06-27 12:00,3:1,3:1,0,270,
+Anstoßzeit,La Liga,2019/20,12047,Athletic Club,Real Sociedad,Ath Bilbao,Sociedad,2019-08-30 21:00,2019-08-30,21:00,2019-08-30 20:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12104,Athletic Club,Real Valladolid,Ath Bilbao,Valladolid,2019-10-20 17:30,2019-10-20,17:30,2019-10-20 16:30,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12115,Atletico Madrid,Athletic Club,Ath Madrid,Ath Bilbao,2019-10-26 20:00,2019-10-26,20:00,2019-10-26 19:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12051,Atletico Madrid,Eibar,Ath Madrid,Eibar,2019-09-01 18:00,2019-09-01,18:00,2019-09-01 17:00,3:2,3:2,0,60,
+Anstoßzeit,La Liga,2019/20,12032,Atletico Madrid,Getafe,Ath Madrid,Getafe,2019-08-18 21:00,2019-08-18,21:00,2019-08-18 20:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12105,Atletico Madrid,Valencia,Ath Madrid,Valencia,2019-10-19 15:00,2019-10-19,15:00,2019-10-19 14:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12042,Barcelona,Real Betis,Barcelona,Betis,2019-08-25 20:00,2019-08-25,20:00,2019-08-25 19:00,5:2,5:2,0,60,
+Anstoßzeit,La Liga,2019/20,12093,Barcelona,Sevilla,Barcelona,Sevilla,2019-10-06 20:00,2019-10-06,20:00,2019-10-06 19:00,4:0,4:0,0,60,
+Anstoßzeit,La Liga,2019/20,12094,Real Betis,Eibar,Betis,Eibar,2019-10-04 20:00,2019-10-04,20:00,2019-10-04 19:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12031,Real Betis,Real Valladolid,Betis,Valladolid,2019-08-18 20:00,2019-08-18,20:00,2019-08-18 19:00,1:2,1:2,0,60,
+Anstoßzeit,La Liga,2019/20,12095,Celta Vigo,Athletic Club,Celta,Ath Bilbao,2019-10-06 13:00,2019-10-06,13:00,2019-10-06 12:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12023,Celta Vigo,Real Madrid,Celta,Real Madrid,2019-08-17 16:00,2019-08-17,16:00,2019-08-17 15:00,1:3,1:3,0,60,
+Anstoßzeit,La Liga,2019/20,12037,Celta Vigo,Valencia,Celta,Valencia,2019-08-24 20:00,2019-08-24,20:00,2019-08-24 19:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12106,Eibar,Barcelona,Eibar,Barcelona,2019-10-19 12:00,2019-10-19,12:00,2019-10-19 11:00,0:3,0:3,0,60,
+Anstoßzeit,La Liga,2019/20,12050,Espanyol,Granada,Espanol,Granada,2019-09-01 18:00,2019-09-01,18:00,2019-09-01 17:00,0:3,0:3,0,60,
+Anstoßzeit,La Liga,2019/20,12030,Espanyol,Sevilla,Espanol,Sevilla,2019-08-18 18:00,2019-08-18,18:00,2019-08-18 17:00,0:2,0:2,0,60,
+Anstoßzeit,La Liga,2019/20,12107,Espanyol,Villarreal,Espanol,Villarreal,2019-10-20 15:00,2019-10-20,15:00,2019-10-20 14:00,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2019/20,12044,Getafe,Alaves,Getafe,Alaves,2019-08-31 18:00,2019-08-31,18:00,2019-08-31 17:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12038,Getafe,Athletic Club,Getafe,Ath Bilbao,2019-08-24 20:00,2019-08-24,20:00,2019-08-24 19:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12108,Getafe,Leganes,Getafe,Leganes,2019-10-19 17:30,2019-10-19,17:30,2019-10-19 16:30,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12338,Granada,Eibar,Granada,Eibar,2020-06-28 18:30,2020-06-28,18:30,2020-06-28 17:30,1:2,1:2,0,60,
+Anstoßzeit,La Liga,2019/20,12109,Granada,Osasuna,Granada,Osasuna,2019-10-18 20:00,2019-10-18,20:00,2019-10-18 19:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12035,Granada,Sevilla,Granada,Sevilla,2019-08-23 19:00,2019-08-23,19:00,2019-08-23 18:00,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2019/20,12036,Leganes,Atletico Madrid,Leganes,Ath Madrid,2019-08-25 18:00,2019-08-25,18:00,2019-08-25 17:00,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2019/20,12096,Leganes,Levante,Leganes,Levante,2019-10-05 12:00,2019-10-05,12:00,2019-10-05 11:00,1:2,1:2,0,60,
+Anstoßzeit,La Liga,2019/20,12117,Leganes,Mallorca,Leganes,Mallorca,2019-10-26 15:00,2019-10-26,15:00,2019-10-26 14:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12027,Leganes,Osasuna,Leganes,Osasuna,2019-08-17 20:00,2019-08-17,20:00,2019-08-17 19:00,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2019/20,12339,Levante,Real Betis,Levante,Betis,2020-06-28 16:30,2020-06-28,13:00,2020-06-28 12:00,4:2,4:2,0,270,
+Anstoßzeit,La Liga,2019/20,12045,Levante,Real Valladolid,Levante,Valladolid,2019-08-31 18:00,2019-08-31,18:00,2019-08-31 17:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12041,Levante,Villarreal,Levante,Villarreal,2019-08-23 21:00,2019-08-23,21:00,2019-08-23 20:00,2:1,2:1,0,60,
+Anstoßzeit,La Liga,2019/20,12348,Mallorca,Celta Vigo,Mallorca,Celta,2020-06-30 23:00,2020-06-30,18:30,2020-06-30 17:30,5:1,5:1,0,330,
+Anstoßzeit,La Liga,2019/20,12025,Mallorca,Eibar,Mallorca,Eibar,2019-08-17 19:00,2019-08-17,19:00,2019-08-17 18:00,2:1,2:1,0,60,
+Anstoßzeit,La Liga,2019/20,12097,Mallorca,Espanyol,Mallorca,Espanol,2019-10-06 11:00,2019-10-06,11:00,2019-10-06 10:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12110,Mallorca,Real Madrid,Mallorca,Real Madrid,2019-10-19 20:00,2019-10-19,20:00,2019-10-19 19:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12040,Mallorca,Real Sociedad,Mallorca,Sociedad,2019-08-25 16:00,2019-08-25,16:00,2019-08-25 15:00,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2019/20,12043,Osasuna,Barcelona,Osasuna,Barcelona,2019-08-31 16:00,2019-08-31,16:00,2019-08-31 15:00,2:2,2:2,0,60,
+Anstoßzeit,La Liga,2019/20,12033,Osasuna,Eibar,Osasuna,Eibar,2019-08-24 16:00,2019-08-24,16:00,2019-08-24 15:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2019/20,12098,Osasuna,Villarreal,Osasuna,Villarreal,2019-10-05 20:00,2019-10-05,20:00,2019-10-05 19:00,2:1,2:1,0,60,
+Anstoßzeit,La Liga,2019/20,12099,Real Madrid,Granada,Real Madrid,Granada,2019-10-05 15:00,2019-10-05,15:00,2019-10-05 14:00,4:2,4:2,0,60,
+Anstoßzeit,La Liga,2019/20,12034,Real Madrid,Real Valladolid,Real Madrid,Valladolid,2019-08-24 18:00,2019-08-24,18:00,2019-08-24 17:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12046,Sevilla,Celta Vigo,Sevilla,Celta,2019-08-30 19:00,2019-08-30,19:00,2019-08-30 18:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12112,Sevilla,Levante,Sevilla,Levante,2019-10-20 20:00,2019-10-20,20:00,2019-10-20 19:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2019/20,12111,Real Sociedad,Real Betis,Sociedad,Betis,2019-10-20 13:00,2019-10-20,13:00,2019-10-20 12:00,3:1,3:1,0,60,
+Anstoßzeit,La Liga,2019/20,12100,Real Sociedad,Getafe,Sociedad,Getafe,2019-10-06 17:30,2019-10-06,17:30,2019-10-06 16:30,1:2,1:2,0,60,
+Anstoßzeit,La Liga,2019/20,12101,Valencia,Alaves,Valencia,Alaves,2019-10-05 17:30,2019-10-05,17:30,2019-10-05 16:30,2:1,2:1,0,60,
+Anstoßzeit,La Liga,2019/20,12049,Valencia,Mallorca,Valencia,Mallorca,2019-09-01 16:00,2019-09-01,16:00,2019-09-01 15:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12024,Valencia,Real Sociedad,Valencia,Sociedad,2019-08-17 18:00,2019-08-17,18:00,2019-08-17 17:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2019/20,12102,Real Valladolid,Atletico Madrid,Valladolid,Ath Madrid,2019-10-06 15:00,2019-10-06,15:00,2019-10-06 14:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2019/20,12122,Real Valladolid,Eibar,Valladolid,Eibar,2019-10-26 17:30,2019-10-26,17:30,2019-10-26 16:30,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2019/20,12121,Villarreal,Alaves,Villarreal,Alaves,2019-10-25 20:00,2019-10-25,20:00,2019-10-25 19:00,4:1,4:1,0,60,
+Anstoßzeit,La Liga,2019/20,12401,Villarreal,Eibar,Villarreal,Eibar,2020-07-19 19:00,2020-07-19,17:30,2020-07-19 16:30,4:0,4:0,0,150,
+Anstoßzeit,La Liga,2019/20,12028,Villarreal,Granada,Villarreal,Granada,2019-08-17 20:00,2019-08-17,20:00,2019-08-17 19:00,4:4,4:4,0,60,
+Anstoßzeit,La Liga,2019/20,12052,Villarreal,Real Madrid,Villarreal,Real Madrid,2019-09-01 20:00,2019-09-01,20:00,2019-09-01 19:00,2:2,2:2,0,60,
+Anstoßzeit,La Liga,2019/20,12331,Villarreal,Sevilla,Villarreal,Sevilla,2020-06-22 20:00,2020-06-22,18:30,2020-06-22 17:30,2:2,2:2,0,150,
+Anstoßzeit,La Liga,2019/20,12342,Villarreal,Valencia,Villarreal,Valencia,2020-06-28 16:30,2020-06-28,16:00,2020-06-28 15:00,2:0,2:0,0,90,
+Anstoßzeit,La Liga,2020/21,14846,Athletic Club,Sevilla,Ath Bilbao,Sevilla,2020-10-31 15:00,2020-10-31,15:15,2020-10-31 15:15,2:1,2:1,0,-15,
+Anstoßzeit,La Liga,2020/21,14948,Atletico Madrid,Athletic Club,Ath Madrid,Ath Bilbao,2021-03-10 20:00,2021-03-10,18:00,2021-03-10 18:00,2:1,2:1,0,120,
+Anstoßzeit,La Liga,2020/21,14928,Barcelona,Eibar,Barcelona,Eibar,2020-12-29 18:00,2020-12-29,18:15,2020-12-29 18:15,1:1,1:1,0,-15,
+Anstoßzeit,La Liga,2020/21,14141,Barcelona,Elche,Barcelona,Elche,2021-02-24 20:00,2021-02-24,18:00,2021-02-24 18:00,3:0,3:0,0,120,
+Anstoßzeit,La Liga,2020/21,14159,Cadiz,Sevilla,Cadiz,Sevilla,2020-09-27 19:00,2020-09-27,17:30,2020-09-27 16:30,1:3,1:3,0,150,
+Anstoßzeit,La Liga,2020/21,14999,Celta Vigo,Elche,Celta,Elche,2021-02-12 17:30,2021-02-12,20:00,2021-02-12 20:00,3:1,3:1,0,-150,
+Anstoßzeit,La Liga,2020/21,15097,Elche,Levante,Elche,Levante,2021-04-24 14:00,2021-04-24,13:00,2021-04-24 12:00,1:0,1:0,0,120,
+Anstoßzeit,La Liga,2020/21,15152,Levante,Cadiz,Levante,Cadiz,2021-05-21 15:00,2021-05-21,20:00,2021-05-21 19:00,2:2,2:2,0,-240,
+Anstoßzeit,La Liga,2020/21,14150,Sevilla,Elche,Sevilla,Elche,2021-03-17 20:00,2021-03-17,18:00,2021-03-17 18:00,2:0,2:0,0,120,
+Anstoßzeit,La Liga,2020/21,14935,Sevilla,Villarreal,Sevilla,Villarreal,2020-12-29 18:00,2020-12-29,16:00,2020-12-29 16:00,2:0,2:0,0,120,
+Anstoßzeit,La Liga,2021/22,17339,Real Betis,Alaves,Betis,Alaves,2022-01-18 20:00,2022-01-18,19:00,2022-01-18 19:00,4:0,4:0,0,60,
+Anstoßzeit,La Liga,2021/22,17343,Cadiz,Espanyol,Cadiz,Espanol,2022-01-18 18:00,2022-01-18,20:30,2022-01-18 20:30,2:2,2:2,0,-150,
+Anstoßzeit,La Liga,2021/22,17345,Elche,Villarreal,Elche,Villarreal,2022-01-16 18:00,2022-01-16,13:00,2022-01-16 13:00,1:0,1:0,0,300,
+Datum,La Liga,2021/22,17503,Espanyol,Valencia,Espanol,Valencia,2022-05-15 17:30,2022-05-14,17:30,2022-05-14 16:30,1:1,1:1,1,1500,ungeklärt
+Anstoßzeit,La Liga,2021/22,17503,Espanyol,Valencia,Espanol,Valencia,2022-05-15 17:30,2022-05-14,17:30,2022-05-14 16:30,1:1,1:1,1,1500,
+Anstoßzeit,La Liga,2021/22,17219,Granada,Atletico Madrid,Granada,Ath Madrid,2021-12-22 20:00,2021-12-22,18:00,2021-12-22 18:00,2:1,2:1,0,120,
+Anstoßzeit,La Liga,2021/22,17174,Sevilla,Barcelona,Sevilla,Barcelona,2021-12-21 22:30,2021-12-21,20:30,2021-12-21 20:30,1:1,1:1,0,120,
+Anstoßzeit,La Liga,2021/22,17175,Villarreal,Alaves,Villarreal,Alaves,2021-12-21 20:00,2021-12-21,18:00,2021-12-21 18:00,5:2,5:2,0,120,
+Anstoßzeit,La Liga,2022/23,19339,Real Betis,Valencia,Betis,Valencia,2023-06-04 18:00,2023-06-04,20:00,2023-06-04 19:00,1:1,1:1,0,-60,
+Anstoßzeit,La Liga,2022/23,19334,Celta Vigo,Barcelona,Celta,Barcelona,2023-06-04 18:00,2023-06-04,20:00,2023-06-04 19:00,2:1,2:1,0,-60,
+Anstoßzeit,La Liga,2022/23,19336,Elche,Cadiz,Elche,Cadiz,2023-06-04 18:00,2023-06-04,20:00,2023-06-04 19:00,1:1,1:1,0,-60,
+Anstoßzeit,La Liga,2022/23,19337,Espanyol,Almeria,Espanol,Almeria,2023-06-04 18:00,2023-06-04,20:00,2023-06-04 19:00,3:3,3:3,0,-60,
+Anstoßzeit,La Liga,2022/23,19090,Getafe,Cadiz,Getafe,Cadiz,2022-11-05 14:00,2022-11-05,13:00,2022-11-05 13:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2022/23,19181,Girona,Almeria,Girona,Almeria,2023-02-17 17:00,2023-02-17,20:00,2023-02-17 20:00,6:2,6:2,0,-180,
+Anstoßzeit,La Liga,2022/23,19224,Mallorca,Osasuna,Mallorca,Osasuna,2023-03-31 20:00,2023-03-31,20:00,2023-03-31 19:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2022/23,19340,Mallorca,Rayo Vallecano,Mallorca,Vallecano,2023-06-04 18:00,2023-06-04,17:30,2023-06-04 16:30,3:0,3:0,0,90,
+Anstoßzeit,La Liga,2022/23,19338,Osasuna,Girona,Osasuna,Girona,2023-06-04 18:00,2023-06-04,17:30,2023-06-04 16:30,2:1,2:1,0,90,
+Anstoßzeit,La Liga,2022/23,19332,Real Madrid,Athletic Club,Real Madrid,Ath Bilbao,2023-06-04 18:00,2023-06-04,17:30,2023-06-04 16:30,1:1,1:1,0,90,
+Anstoßzeit,La Liga,2022/23,19180,Real Sociedad,Celta Vigo,Sociedad,Celta,2023-02-18 10:00,2023-02-18,13:00,2023-02-18 13:00,1:1,1:1,0,-180,
+Anstoßzeit,La Liga,2022/23,19341,Real Sociedad,Sevilla,Sociedad,Sevilla,2023-06-04 18:00,2023-06-04,17:30,2023-06-04 16:30,2:1,2:1,0,90,
+Anstoßzeit,La Liga,2022/23,19335,Real Valladolid,Getafe,Valladolid,Getafe,2023-06-04 18:00,2023-06-04,20:00,2023-06-04 19:00,0:0,0:0,0,-60,
+Anstoßzeit,La Liga,2022/23,19333,Villarreal,Atletico Madrid,Villarreal,Ath Madrid,2023-06-04 18:00,2023-06-04,17:30,2023-06-04 16:30,2:2,2:2,0,90,
+Anstoßzeit,La Liga,2023/24,22980,Alaves,Real Sociedad,Alaves,Sociedad,2024-03-31 17:30,2024-03-31,17:30,2024-03-31 16:30,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2023/24,22716,Atletico Madrid,Sevilla,Ath Madrid,Sevilla,2023-12-23 14:15,2023-12-23,15:15,2023-12-23 15:15,1:0,1:0,0,-60,
+Anstoßzeit,La Liga,2023/24,22978,Celta Vigo,Rayo Vallecano,Celta,Vallecano,2024-03-31 13:00,2024-03-31,13:00,2024-03-31 12:00,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2023/24,22983,Girona,Real Betis,Girona,Betis,2024-03-31 15:15,2024-03-31,15:15,2024-03-31 14:15,3:2,3:2,0,60,
+Anstoßzeit,La Liga,2023/24,22700,Girona,Getafe,Girona,Getafe,2023-08-20 15:30,2023-08-20,18:00,2023-08-20 17:00,3:0,3:0,0,-90,
+Datum,La Liga,2023/24,22842,Granada,Athletic Club,Granada,Ath Bilbao,2023-12-12 15:15,2023-12-11,20:00,2023-12-11 20:00,1:1,1:1,1,1155,ungeklärt
+Anstoßzeit,La Liga,2023/24,22842,Granada,Athletic Club,Granada,Ath Bilbao,2023-12-12 15:15,2023-12-11,20:00,2023-12-11 20:00,1:1,1:1,1,1155,
+Anstoßzeit,La Liga,2023/24,22968,Las Palmas,Almeria,Las Palmas,Almeria,2024-03-17 16:15,2024-03-17,15:15,2024-03-17 15:15,0:1,0:1,0,60,
+Anstoßzeit,La Liga,2023/24,22799,Las Palmas,Atletico Madrid,Las Palmas,Ath Madrid,2023-11-03 19:00,2023-11-03,20:00,2023-11-03 20:00,2:1,2:1,0,-60,
+Anstoßzeit,La Liga,2023/24,22832,Las Palmas,Getafe,Las Palmas,Getafe,2023-12-01 19:00,2023-12-01,20:00,2023-12-01 20:00,2:0,2:0,0,-60,
+Anstoßzeit,La Liga,2023/24,22981,Real Madrid,Athletic Club,Real Madrid,Ath Bilbao,2024-03-31 20:00,2024-03-31,20:00,2024-03-31 19:00,2:0,2:0,0,60,
+Anstoßzeit,La Liga,2023/24,22686,Sevilla,Valencia,Sevilla,Valencia,2023-08-11 19:30,2023-08-11,21:00,2023-08-11 20:00,1:2,1:2,0,-30,
+Anstoßzeit,La Liga,2024/25,27269,Athletic Club,Osasuna,Ath Bilbao,Osasuna,2025-03-30 17:30,2025-03-30,17:30,2025-03-30 16:30,0:0,0:0,0,60,
+Anstoßzeit,La Liga,2024/25,27270,Barcelona,Girona,Barcelona,Girona,2025-03-30 15:15,2025-03-30,15:15,2025-03-30 14:15,4:1,4:1,0,60,
+Anstoßzeit,La Liga,2024/25,27271,Real Betis,Sevilla,Betis,Sevilla,2025-03-30 20:00,2025-03-30,20:00,2025-03-30 19:00,2:1,2:1,0,60,
+Anstoßzeit,La Liga,2024/25,27263,Celta Vigo,Las Palmas,Celta,Las Palmas,2025-03-31 20:00,2025-03-31,20:00,2025-03-31 19:00,1:1,1:1,0,60,
+Anstoßzeit,La Liga,2024/25,27264,Getafe,Villarreal,Getafe,Villarreal,2025-03-30 13:00,2025-03-30,13:00,2025-03-30 12:00,1:2,1:2,0,60,
+Anstoßzeit,La Liga,2024/25,27105,Leganes,Sevilla,Leganes,Sevilla,2024-11-09 21:00,2024-11-09,20:00,2024-11-09 20:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2024/25,27045,Mallorca,Real Sociedad,Mallorca,Sociedad,2024-09-17 19:00,2024-09-17,18:00,2024-09-17 17:00,1:0,1:0,0,120,
+Anstoßzeit,La Liga,2024/25,27302,Valencia,Espanyol,Valencia,Espanol,2025-04-22 19:00,2025-04-22,18:00,2025-04-22 17:00,1:1,1:1,0,120,
+Anstoßzeit,La Liga,2024/25,27267,Valencia,Mallorca,Valencia,Mallorca,2025-03-30 17:30,2025-03-30,17:30,2025-03-30 16:30,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2025/26,29478,Athletic Club,Osasuna,Ath Bilbao,Osasuna,2026-04-21 18:00,2026-04-21,18:00,2026-04-21 17:00,1:0,1:0,0,60,
+Anstoßzeit,La Liga,2025/26,29519,Barcelona,Real Betis,Barcelona,Betis,2026-05-17 17:00,2026-05-17,20:15,2026-05-17 19:15,3:1,3:1,0,-135,
+Anstoßzeit,La Liga,2025/26,29481,Mallorca,Valencia,Mallorca,Valencia,2026-04-21 18:00,2026-04-21,18:00,2026-04-21 17:00,1:1,1:1,0,60,
+Datum,La Liga,2025/26,29218,Valencia,Real Oviedo,Valencia,Oviedo,2025-09-29 19:00,2025-09-30,19:00,2025-09-30 18:00,1:2,1:2,-1,-1380,ungeklärt
+Anstoßzeit,La Liga,2025/26,29218,Valencia,Real Oviedo,Valencia,Oviedo,2025-09-29 19:00,2025-09-30,19:00,2025-09-30 18:00,1:2,1:2,-1,-1380,

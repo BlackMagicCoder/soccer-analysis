@@ -1,0 +1,686 @@
+game_id,liga,saison,heim,gast,datum_v1,datum_football_data,uhrzeit_football_data_uk,kickoff_quelle,grund
+5408,Bundesliga,2014/15,Wolfsburg,Mainz 05,2014-10-26 14:30,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5409,Bundesliga,2014/15,Borussia M.Gladbach,Bayern Munich,2014-10-26 16:30,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+1109,Bundesliga,2015/16,Borussia Dortmund,Augsburg,2015-10-25 18:30,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1110,Bundesliga,2015/16,Borussia M.Gladbach,Schalke 04,2015-10-25 20:30,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1318,Bundesliga,2015/16,Augsburg,Hamburger SV,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1319,Bundesliga,2015/16,Bayern Munich,Hannover 96,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1320,Bundesliga,2015/16,Werder Bremen,Eintracht Frankfurt,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1321,Bundesliga,2015/16,Borussia Dortmund,FC Cologne,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1322,Bundesliga,2015/16,Hoffenheim,Schalke 04,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1323,Bundesliga,2015/16,Bayer Leverkusen,Ingolstadt,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1324,Bundesliga,2015/16,Mainz 05,Hertha Berlin,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1325,Bundesliga,2015/16,Wolfsburg,VfB Stuttgart,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1326,Bundesliga,2015/16,Darmstadt,Borussia M.Gladbach,2016-05-14 17:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+3306,Bundesliga,2016/17,Hoffenheim,Hertha Berlin,2016-10-30 18:30,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3307,Bundesliga,2016/17,FC Cologne,Hamburger SV,2016-10-30 20:30,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3219,Bundesliga,2016/17,Eintracht Frankfurt,Mainz 05,2016-12-20 23:00,2016-12-20,,unsicher,Versatz der Woche nicht belegt
+3220,Bundesliga,2016/17,Borussia M.Gladbach,Wolfsburg,2016-12-20 23:00,2016-12-20,,unsicher,Versatz der Woche nicht belegt
+3221,Bundesliga,2016/17,Hamburger SV,Schalke 04,2016-12-20 23:00,2016-12-20,,unsicher,Versatz der Woche nicht belegt
+3222,Bundesliga,2016/17,Borussia Dortmund,Augsburg,2016-12-20 23:00,2016-12-20,,unsicher,Versatz der Woche nicht belegt
+3223,Bundesliga,2016/17,Ingolstadt,Freiburg,2016-12-21 23:00,2016-12-21,,unsicher,Versatz der Woche nicht belegt
+3224,Bundesliga,2016/17,Hoffenheim,Werder Bremen,2016-12-21 23:00,2016-12-21,,unsicher,Versatz der Woche nicht belegt
+3225,Bundesliga,2016/17,Hertha Berlin,Darmstadt,2016-12-21 23:00,2016-12-21,,unsicher,Versatz der Woche nicht belegt
+3226,Bundesliga,2016/17,FC Cologne,Bayer Leverkusen,2016-12-21 23:00,2016-12-21,,unsicher,Versatz der Woche nicht belegt
+3227,Bundesliga,2016/17,Bayern Munich,RasenBallsport Leipzig,2016-12-21 23:00,2016-12-21,,unsicher,Versatz der Woche nicht belegt
+8343,Bundesliga,2017/18,Werder Bremen,Augsburg,2017-10-29 14:30,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+8348,Bundesliga,2017/18,VfB Stuttgart,Freiburg,2017-10-29 17:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+10417,Bundesliga,2018/19,Nuernberg,Eintracht Frankfurt,2018-10-28 11:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10411,Bundesliga,2018/19,RasenBallsport Leipzig,Schalke 04,2018-10-28 13:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10412,Bundesliga,2018/19,Werder Bremen,Bayer Leverkusen,2018-10-28 16:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10577,Bundesliga,2018/19,Hannover 96,Schalke 04,2019-03-31 13:30,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10574,Bundesliga,2018/19,Eintracht Frankfurt,VfB Stuttgart,2019-03-31 16:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10634,Bundesliga,2018/19,Schalke 04,VfB Stuttgart,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10635,Bundesliga,2018/19,Bayern Munich,Eintracht Frankfurt,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10636,Bundesliga,2018/19,Freiburg,Nuernberg,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10637,Bundesliga,2018/19,Werder Bremen,RasenBallsport Leipzig,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10638,Bundesliga,2018/19,Hertha Berlin,Bayer Leverkusen,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10639,Bundesliga,2018/19,Borussia M.Gladbach,Borussia Dortmund,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10640,Bundesliga,2018/19,Fortuna Duesseldorf,Hannover 96,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10641,Bundesliga,2018/19,Wolfsburg,Augsburg,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10642,Bundesliga,2018/19,Mainz 05,Hoffenheim,2019-05-18 13:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+15310,Bundesliga,2020/21,VfB Stuttgart,Mainz 05,2021-01-29 18:30,2021-01-29,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+15315,Bundesliga,2020/21,Hertha Berlin,Bayern Munich,2021-02-05 19:30,2021-02-05,19:00,widerspruechlich,Understat und football-data weichen um 30 Minuten ab
+15319,Bundesliga,2020/21,Arminia Bielefeld,Werder Bremen,2021-03-10 19:30,2021-03-10,17:30,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15399,Bundesliga,2020/21,Mainz 05,Hertha Berlin,2021-05-03 18:00,2021-05-03,17:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+17751,Bundesliga,2021/22,Bochum,Borussia M.Gladbach,2022-03-18 17:30,2022-03-18,19:30,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+23156,Bundesliga,2023/24,RasenBallsport Leipzig,Freiburg,2023-11-12 19:30,2023-11-12,18:30,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+23181,Bundesliga,2023/24,Darmstadt,FC Cologne,2023-12-01 18:30,2023-12-01,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+23173,Bundesliga,2023/24,Bayern Munich,Union Berlin,2024-01-24 18:30,2024-01-24,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+27849,Bundesliga,2024/25,St. Pauli,Holstein Kiel,2024-11-30 14:30,2024-11-29,19:30,widerspruechlich,Datum weicht vom football-data-Datum ab
+27847,Bundesliga,2024/25,Mainz 05,Hoffenheim,2024-12-01 16:30,2024-12-01,14:30,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+27930,Bundesliga,2024/25,Holstein Kiel,Bochum,2025-02-09 13:30,2025-02-09,14:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+27974,Bundesliga,2024/25,Bochum,Eintracht Frankfurt,2025-03-16 15:30,2025-03-16,14:30,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+5780,La Liga,2014/15,Malaga,Rayo Vallecano,2014-10-26 11:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5781,La Liga,2014/15,Espanyol,Deportivo La Coruna,2014-10-26 16:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5782,La Liga,2014/15,Sevilla,Villarreal,2014-10-26 18:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5783,La Liga,2014/15,Getafe,Atletico Madrid,2014-10-26 20:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5642,La Liga,2014/15,Atletico Madrid,Levante,2015-01-03 15:00,2015-01-03,,unsicher,Versatz der Woche nicht belegt
+5643,La Liga,2014/15,Sevilla,Celta Vigo,2015-01-03 17:00,2015-01-03,,unsicher,Versatz der Woche nicht belegt
+5644,La Liga,2014/15,Elche,Villarreal,2015-01-03 19:00,2015-01-03,,unsicher,Versatz der Woche nicht belegt
+5645,La Liga,2014/15,Deportivo La Coruna,Athletic Club,2015-01-03 21:00,2015-01-03,,unsicher,Versatz der Woche nicht belegt
+5646,La Liga,2014/15,Malaga,Almeria,2015-01-03 21:00,2015-01-03,,unsicher,Versatz der Woche nicht belegt
+5647,La Liga,2014/15,Getafe,Rayo Vallecano,2015-01-04 11:00,2015-01-04,,unsicher,Versatz der Woche nicht belegt
+5648,La Liga,2014/15,Valencia,Real Madrid,2015-01-04 16:00,2015-01-04,,unsicher,Versatz der Woche nicht belegt
+5649,La Liga,2014/15,Espanyol,Eibar,2015-01-04 18:00,2015-01-04,,unsicher,Versatz der Woche nicht belegt
+5650,La Liga,2014/15,Real Sociedad,Barcelona,2015-01-04 20:00,2015-01-04,,unsicher,Versatz der Woche nicht belegt
+5600,La Liga,2014/15,Barcelona,Real Madrid,2015-03-22 23:00,2015-03-22,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+1417,La Liga,2015/16,Getafe,Granada,2015-08-31 00:30,2015-08-30,,unsicher,Versatz der Woche nicht belegt
+1418,La Liga,2015/16,Las Palmas,Levante,2015-08-31 00:30,2015-08-30,,unsicher,Versatz der Woche nicht belegt
+1484,La Liga,2015/16,Levante,Real Sociedad,2015-10-25 15:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1485,La Liga,2015/16,Las Palmas,Villarreal,2015-10-25 19:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1486,La Liga,2015/16,Barcelona,Eibar,2015-10-25 21:15,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1487,La Liga,2015/16,Atletico Madrid,Valencia,2015-10-25 23:30,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1558,La Liga,2015/16,Real Madrid,Real Sociedad,2015-12-30 19:00,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1559,La Liga,2015/16,Levante,Malaga,2015-12-30 19:00,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1560,La Liga,2015/16,Rayo Vallecano,Atletico Madrid,2015-12-30 21:15,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1561,La Liga,2015/16,Sevilla,Espanyol,2015-12-30 21:15,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1562,La Liga,2015/16,Eibar,Sporting Gijon,2015-12-30 21:30,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1563,La Liga,2015/16,Getafe,Deportivo La Coruna,2015-12-30 23:30,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1564,La Liga,2015/16,Barcelona,Real Betis,2015-12-30 23:30,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1565,La Liga,2015/16,Celta Vigo,Athletic Club,2015-12-30 23:30,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1566,La Liga,2015/16,Las Palmas,Granada,2015-12-31 00:00,2015-12-30,,unsicher,Versatz der Woche nicht belegt
+1567,La Liga,2015/16,Villarreal,Valencia,2015-12-31 19:00,2015-12-31,,unsicher,Versatz der Woche nicht belegt
+1568,La Liga,2015/16,Espanyol,Barcelona,2016-01-02 19:00,2016-01-02,,unsicher,Versatz der Woche nicht belegt
+1569,La Liga,2015/16,Atletico Madrid,Levante,2016-01-02 23:30,2016-01-02,,unsicher,Versatz der Woche nicht belegt
+1570,La Liga,2015/16,Malaga,Celta Vigo,2016-01-03 01:05,2016-01-02,,unsicher,Versatz der Woche nicht belegt
+1571,La Liga,2015/16,Rayo Vallecano,Real Sociedad,2016-01-03 15:00,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1572,La Liga,2015/16,Real Betis,Eibar,2016-01-03 19:00,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1573,La Liga,2015/16,Granada,Sevilla,2016-01-03 19:00,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1574,La Liga,2015/16,Athletic Club,Las Palmas,2016-01-03 21:15,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1575,La Liga,2015/16,Deportivo La Coruna,Villarreal,2016-01-03 21:15,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1576,La Liga,2015/16,Valencia,Real Madrid,2016-01-03 23:30,2016-01-03,,unsicher,Versatz der Woche nicht belegt
+1769,La Liga,2015/16,Valencia,Real Sociedad,2016-05-13 22:30,2016-05-13,,unsicher,Versatz der Woche nicht belegt
+1770,La Liga,2015/16,Deportivo La Coruna,Real Madrid,2016-05-14 19:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1771,La Liga,2015/16,Granada,Barcelona,2016-05-14 19:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1772,La Liga,2015/16,Athletic Club,Sevilla,2016-05-14 21:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1773,La Liga,2015/16,Atletico Madrid,Celta Vigo,2016-05-14 21:30,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+1774,La Liga,2015/16,Malaga,Las Palmas,2016-05-15 14:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+1775,La Liga,2015/16,Espanyol,Eibar,2016-05-15 21:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+1776,La Liga,2015/16,Real Betis,Getafe,2016-05-15 21:30,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+1777,La Liga,2015/16,Sporting Gijon,Villarreal,2016-05-15 21:30,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+1778,La Liga,2015/16,Rayo Vallecano,Levante,2016-05-15 21:30,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+1798,La Liga,2016/17,Villarreal,Sevilla,2016-08-29 00:15,2016-08-28,,unsicher,Versatz der Woche nicht belegt
+3313,La Liga,2016/17,Eibar,Villarreal,2016-10-30 15:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3314,La Liga,2016/17,Athletic Club,Osasuna,2016-10-30 19:15,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3315,La Liga,2016/17,Real Betis,Espanyol,2016-10-30 21:30,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3316,La Liga,2016/17,Las Palmas,Celta Vigo,2016-10-30 23:45,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3191,La Liga,2016/17,Athletic Club,Celta Vigo,2016-12-19 23:45,2016-12-19,,unsicher,Versatz der Woche nicht belegt
+3884,La Liga,2016/17,Espanyol,Deportivo La Coruna,2017-01-06 23:45,2017-01-06,,unsicher,Versatz der Woche nicht belegt
+3885,La Liga,2016/17,Real Madrid,Granada,2017-01-07 16:00,2017-01-07,,unsicher,Versatz der Woche nicht belegt
+3886,La Liga,2016/17,Eibar,Atletico Madrid,2017-01-07 19:15,2017-01-07,,unsicher,Versatz der Woche nicht belegt
+3887,La Liga,2016/17,Las Palmas,Sporting Gijon,2017-01-07 21:30,2017-01-07,,unsicher,Versatz der Woche nicht belegt
+3888,La Liga,2016/17,Real Sociedad,Sevilla,2017-01-07 23:45,2017-01-07,,unsicher,Versatz der Woche nicht belegt
+3889,La Liga,2016/17,Athletic Club,Alaves,2017-01-08 15:00,2017-01-08,,unsicher,Versatz der Woche nicht belegt
+3890,La Liga,2016/17,Real Betis,Leganes,2017-01-08 19:15,2017-01-08,,unsicher,Versatz der Woche nicht belegt
+3891,La Liga,2016/17,Celta Vigo,Malaga,2017-01-08 21:30,2017-01-08,,unsicher,Versatz der Woche nicht belegt
+3892,La Liga,2016/17,Villarreal,Barcelona,2017-01-08 23:45,2017-01-08,,unsicher,Versatz der Woche nicht belegt
+3923,La Liga,2016/17,Las Palmas,Valencia,2017-01-30 22:45,2017-01-30,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+3929,La Liga,2016/17,Granada,Las Palmas,2017-02-06 22:45,2017-02-06,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+7915,La Liga,2017/18,Eibar,Leganes,2017-09-16 06:00,2017-09-15,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+7967,La Liga,2017/18,Celta Vigo,Atletico Madrid,2017-10-23 01:15,2017-10-22,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+7971,La Liga,2017/18,Getafe,Real Sociedad,2017-10-29 11:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7973,La Liga,2017/18,Girona,Real Madrid,2017-10-29 15:15,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7972,La Liga,2017/18,Eibar,Levante,2017-10-29 17:30,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7976,La Liga,2017/18,Malaga,Celta Vigo,2017-10-29 19:45,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7987,La Liga,2017/18,Barcelona,Sevilla,2017-11-05 03:45,2017-11-04,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+8029,La Liga,2017/18,Malaga,Real Betis,2017-12-18 20:00,2017-12-18,,unsicher,Versatz der Woche nicht belegt
+8045,La Liga,2017/18,Levante,Leganes,2017-12-19 20:30,2017-12-19,,unsicher,Versatz der Woche nicht belegt
+8040,La Liga,2017/18,Getafe,Las Palmas,2017-12-20 18:30,2017-12-20,,unsicher,Versatz der Woche nicht belegt
+8044,La Liga,2017/18,Real Sociedad,Sevilla,2017-12-20 20:30,2017-12-20,,unsicher,Versatz der Woche nicht belegt
+8039,La Liga,2017/18,Eibar,Girona,2017-12-21 18:30,2017-12-21,,unsicher,Versatz der Woche nicht belegt
+8042,La Liga,2017/18,Alaves,Malaga,2017-12-21 20:30,2017-12-21,,unsicher,Versatz der Woche nicht belegt
+8043,La Liga,2017/18,Real Betis,Athletic Club,2017-12-22 18:30,2017-12-22,,unsicher,Versatz der Woche nicht belegt
+8041,La Liga,2017/18,Espanyol,Atletico Madrid,2017-12-22 20:30,2017-12-22,,unsicher,Versatz der Woche nicht belegt
+8046,La Liga,2017/18,Real Madrid,Barcelona,2017-12-23 12:00,2017-12-23,,unsicher,Versatz der Woche nicht belegt
+8048,La Liga,2017/18,Valencia,Villarreal,2017-12-23 15:15,2017-12-23,,unsicher,Versatz der Woche nicht belegt
+8047,La Liga,2017/18,Deportivo La Coruna,Celta Vigo,2017-12-23 17:30,2017-12-23,,unsicher,Versatz der Woche nicht belegt
+8050,La Liga,2017/18,Atletico Madrid,Getafe,2018-01-06 12:00,2018-01-06,,unsicher,Versatz der Woche nicht belegt
+8058,La Liga,2017/18,Valencia,Girona,2018-01-06 15:15,2018-01-06,,unsicher,Versatz der Woche nicht belegt
+8049,La Liga,2017/18,Las Palmas,Eibar,2018-01-06 17:30,2018-01-06,,unsicher,Versatz der Woche nicht belegt
+8053,La Liga,2017/18,Sevilla,Real Betis,2018-01-06 19:45,2018-01-06,,unsicher,Versatz der Woche nicht belegt
+8054,La Liga,2017/18,Leganes,Real Sociedad,2018-01-07 11:00,2018-01-07,,unsicher,Versatz der Woche nicht belegt
+8055,La Liga,2017/18,Barcelona,Levante,2018-01-07 15:15,2018-01-07,,unsicher,Versatz der Woche nicht belegt
+8052,La Liga,2017/18,Athletic Club,Alaves,2018-01-07 17:30,2018-01-07,,unsicher,Versatz der Woche nicht belegt
+8057,La Liga,2017/18,Villarreal,Deportivo La Coruna,2018-01-07 17:30,2018-01-07,,unsicher,Versatz der Woche nicht belegt
+8056,La Liga,2017/18,Celta Vigo,Real Madrid,2018-01-07 19:45,2018-01-07,,unsicher,Versatz der Woche nicht belegt
+8087,La Liga,2017/18,Deportivo La Coruna,Levante,2018-01-27 00:00,2018-01-27,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8084,La Liga,2017/18,Leganes,Espanyol,2018-01-28 00:00,2018-01-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8172,La Liga,2017/18,Girona,Levante,2018-03-31 00:00,2018-03-31,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8173,La Liga,2017/18,Las Palmas,Real Madrid,2018-03-31 00:00,2018-03-31,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8176,La Liga,2017/18,Athletic Club,Celta Vigo,2018-03-31 00:00,2018-03-31,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8177,La Liga,2017/18,Sevilla,Barcelona,2018-03-31 00:00,2018-03-31,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8222,La Liga,2017/18,Levante,Sevilla,2018-04-27 00:00,2018-04-27,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8220,La Liga,2017/18,Espanyol,Las Palmas,2018-04-28 00:00,2018-04-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8223,La Liga,2017/18,Real Sociedad,Athletic Club,2018-04-28 00:00,2018-04-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8226,La Liga,2017/18,Villarreal,Celta Vigo,2018-04-28 00:00,2018-04-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8228,La Liga,2017/18,Real Madrid,Leganes,2018-04-28 00:00,2018-04-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8224,La Liga,2017/18,Real Betis,Malaga,2018-04-30 00:00,2018-04-30,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8249,La Liga,2017/18,Las Palmas,Girona,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8251,La Liga,2017/18,Malaga,Getafe,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8253,La Liga,2017/18,Sevilla,Alaves,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8254,La Liga,2017/18,Leganes,Real Betis,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8256,La Liga,2017/18,Villarreal,Real Madrid,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8257,La Liga,2017/18,Celta Vigo,Levante,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+9976,La Liga,2018/19,Athletic Club,SD Huesca,2018-08-27 23:00,2018-08-27,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+9978,La Liga,2018/19,Eibar,Real Sociedad,2018-08-31 23:00,2018-08-31,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+9979,La Liga,2018/19,Villarreal,Girona,2018-08-31 23:00,2018-08-31,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+10050,La Liga,2018/19,Getafe,Real Betis,2018-10-28 10:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10047,La Liga,2018/19,Barcelona,Real Madrid,2018-10-28 14:15,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10055,La Liga,2018/19,Alaves,Villarreal,2018-10-28 16:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10048,La Liga,2018/19,Sevilla,SD Huesca,2018-10-28 18:45,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10126,La Liga,2018/19,Villarreal,Real Madrid,2019-01-03 20:30,2019-01-03,,unsicher,Versatz der Woche nicht belegt
+10128,La Liga,2018/19,Levante,Girona,2019-01-04 18:00,2019-01-04,,unsicher,Versatz der Woche nicht belegt
+10134,La Liga,2018/19,Espanyol,Leganes,2019-01-04 20:00,2019-01-04,,unsicher,Versatz der Woche nicht belegt
+10136,La Liga,2018/19,Real Valladolid,Rayo Vallecano,2019-01-05 12:00,2019-01-05,,unsicher,Versatz der Woche nicht belegt
+10127,La Liga,2018/19,Alaves,Valencia,2019-01-05 15:15,2019-01-05,,unsicher,Versatz der Woche nicht belegt
+10129,La Liga,2018/19,SD Huesca,Real Betis,2019-01-05 19:45,2019-01-05,,unsicher,Versatz der Woche nicht belegt
+10135,La Liga,2018/19,Eibar,Villarreal,2019-01-06 11:00,2019-01-06,,unsicher,Versatz der Woche nicht belegt
+10131,La Liga,2018/19,Sevilla,Atletico Madrid,2019-01-06 15:15,2019-01-06,,unsicher,Versatz der Woche nicht belegt
+10133,La Liga,2018/19,Real Madrid,Real Sociedad,2019-01-06 17:30,2019-01-06,,unsicher,Versatz der Woche nicht belegt
+10130,La Liga,2018/19,Getafe,Barcelona,2019-01-06 19:45,2019-01-06,,unsicher,Versatz der Woche nicht belegt
+10132,La Liga,2018/19,Celta Vigo,Athletic Club,2019-01-07 20:00,2019-01-07,,unsicher,Versatz der Woche nicht belegt
+10139,La Liga,2018/19,Rayo Vallecano,Celta Vigo,2019-01-11 20:00,2019-01-11,,unsicher,Versatz der Woche nicht belegt
+10141,La Liga,2018/19,Leganes,SD Huesca,2019-01-12 12:00,2019-01-12,,unsicher,Versatz der Woche nicht belegt
+10142,La Liga,2018/19,Valencia,Real Valladolid,2019-01-12 15:15,2019-01-12,,unsicher,Versatz der Woche nicht belegt
+10140,La Liga,2018/19,Girona,Alaves,2019-01-12 17:30,2019-01-12,,unsicher,Versatz der Woche nicht belegt
+10137,La Liga,2018/19,Villarreal,Getafe,2019-01-12 19:45,2019-01-12,,unsicher,Versatz der Woche nicht belegt
+10145,La Liga,2018/19,Atletico Madrid,Levante,2019-01-13 11:00,2019-01-13,,unsicher,Versatz der Woche nicht belegt
+10146,La Liga,2018/19,Athletic Club,Sevilla,2019-01-13 15:15,2019-01-13,,unsicher,Versatz der Woche nicht belegt
+10144,La Liga,2018/19,Barcelona,Eibar,2019-01-13 17:30,2019-01-13,,unsicher,Versatz der Woche nicht belegt
+10143,La Liga,2018/19,Real Betis,Real Madrid,2019-01-13 19:45,2019-01-13,,unsicher,Versatz der Woche nicht belegt
+10162,La Liga,2018/19,Valencia,Villarreal,2019-01-26 00:00,2019-01-26,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10165,La Liga,2018/19,Athletic Club,Real Betis,2019-01-27 00:00,2019-01-27,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10245,La Liga,2018/19,Levante,Eibar,2019-03-31 11:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10244,La Liga,2018/19,Rayo Vallecano,Real Betis,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10238,La Liga,2018/19,Sevilla,Valencia,2019-03-31 14:15,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10242,La Liga,2018/19,Real Valladolid,Real Sociedad,2019-03-31 16:30,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10246,La Liga,2018/19,Real Madrid,SD Huesca,2019-03-31 18:45,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10330,La Liga,2018/19,Levante,Atletico Madrid,2019-05-18 11:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10331,La Liga,2018/19,Sevilla,Athletic Club,2019-05-18 14:15,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10333,La Liga,2018/19,Getafe,Villarreal,2019-05-18 14:15,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10334,La Liga,2018/19,Espanyol,Real Sociedad,2019-05-18 14:15,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10336,La Liga,2018/19,Real Valladolid,Valencia,2019-05-18 14:15,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10327,La Liga,2018/19,Alaves,Girona,2019-05-18 18:45,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10332,La Liga,2018/19,SD Huesca,Leganes,2019-05-18 18:45,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10335,La Liga,2018/19,Celta Vigo,Rayo Vallecano,2019-05-18 18:45,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+10328,La Liga,2018/19,Real Madrid,Real Betis,2019-05-19 10:00,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+10329,La Liga,2018/19,Eibar,Barcelona,2019-05-19 14:15,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+12331,La Liga,2019/20,Villarreal,Sevilla,2020-06-22 20:00,2020-06-22,18:30,widerspruechlich,Understat und football-data weichen um 150 Minuten ab
+12333,La Liga,2019/20,Athletic Club,Mallorca,2020-06-27 16:30,2020-06-27,13:00,widerspruechlich,Understat und football-data weichen um 270 Minuten ab
+12339,La Liga,2019/20,Levante,Real Betis,2020-06-28 16:30,2020-06-28,13:00,widerspruechlich,Understat und football-data weichen um 270 Minuten ab
+12342,La Liga,2019/20,Villarreal,Valencia,2020-06-28 16:30,2020-06-28,16:00,widerspruechlich,Understat und football-data weichen um 90 Minuten ab
+12338,La Liga,2019/20,Granada,Eibar,2020-06-28 18:30,2020-06-28,18:30,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+12348,La Liga,2019/20,Mallorca,Celta Vigo,2020-06-30 23:00,2020-06-30,18:30,widerspruechlich,Understat und football-data weichen um 330 Minuten ab
+12393,La Liga,2019/20,Alaves,Barcelona,2020-07-19 19:00,2020-07-19,16:00,widerspruechlich,Understat und football-data weichen um 240 Minuten ab
+12401,La Liga,2019/20,Villarreal,Eibar,2020-07-19 19:00,2020-07-19,17:30,widerspruechlich,Understat und football-data weichen um 150 Minuten ab
+14159,La Liga,2020/21,Cadiz,Sevilla,2020-09-27 19:00,2020-09-27,17:30,widerspruechlich,Understat und football-data weichen um 150 Minuten ab
+14846,La Liga,2020/21,Athletic Club,Sevilla,2020-10-31 15:00,2020-10-31,15:15,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+14928,La Liga,2020/21,Barcelona,Eibar,2020-12-29 18:00,2020-12-29,18:15,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+14935,La Liga,2020/21,Sevilla,Villarreal,2020-12-29 18:00,2020-12-29,16:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14999,La Liga,2020/21,Celta Vigo,Elche,2021-02-12 17:30,2021-02-12,20:00,widerspruechlich,Understat und football-data weichen um -150 Minuten ab
+14141,La Liga,2020/21,Barcelona,Elche,2021-02-24 20:00,2021-02-24,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14948,La Liga,2020/21,Atletico Madrid,Athletic Club,2021-03-10 20:00,2021-03-10,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14150,La Liga,2020/21,Sevilla,Elche,2021-03-17 20:00,2021-03-17,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15097,La Liga,2020/21,Elche,Levante,2021-04-24 14:00,2021-04-24,13:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15152,La Liga,2020/21,Levante,Cadiz,2021-05-21 15:00,2021-05-21,20:00,widerspruechlich,Understat und football-data weichen um -240 Minuten ab
+17175,La Liga,2021/22,Villarreal,Alaves,2021-12-21 20:00,2021-12-21,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+17174,La Liga,2021/22,Sevilla,Barcelona,2021-12-21 22:30,2021-12-21,20:30,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+17219,La Liga,2021/22,Granada,Atletico Madrid,2021-12-22 20:00,2021-12-22,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+17345,La Liga,2021/22,Elche,Villarreal,2022-01-16 18:00,2022-01-16,13:00,widerspruechlich,Understat und football-data weichen um 300 Minuten ab
+17343,La Liga,2021/22,Cadiz,Espanyol,2022-01-18 18:00,2022-01-18,20:30,widerspruechlich,Understat und football-data weichen um -150 Minuten ab
+17339,La Liga,2021/22,Real Betis,Alaves,2022-01-18 20:00,2022-01-18,19:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+17503,La Liga,2021/22,Espanyol,Valencia,2022-05-15 17:30,2022-05-14,17:30,widerspruechlich,Datum weicht vom football-data-Datum ab
+19090,La Liga,2022/23,Getafe,Cadiz,2022-11-05 14:00,2022-11-05,13:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+19181,La Liga,2022/23,Girona,Almeria,2023-02-17 17:00,2023-02-17,20:00,widerspruechlich,Understat und football-data weichen um -180 Minuten ab
+19180,La Liga,2022/23,Real Sociedad,Celta Vigo,2023-02-18 10:00,2023-02-18,13:00,widerspruechlich,Understat und football-data weichen um -180 Minuten ab
+22686,La Liga,2023/24,Sevilla,Valencia,2023-08-11 19:30,2023-08-11,21:00,widerspruechlich,Understat und football-data weichen um -30 Minuten ab
+22700,La Liga,2023/24,Girona,Getafe,2023-08-20 15:30,2023-08-20,18:00,widerspruechlich,Understat und football-data weichen um -90 Minuten ab
+22832,La Liga,2023/24,Las Palmas,Getafe,2023-12-01 19:00,2023-12-01,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22842,La Liga,2023/24,Granada,Athletic Club,2023-12-12 15:15,2023-12-11,20:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+22716,La Liga,2023/24,Atletico Madrid,Sevilla,2023-12-23 14:15,2023-12-23,15:15,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22968,La Liga,2023/24,Las Palmas,Almeria,2024-03-17 16:15,2024-03-17,15:15,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+27045,La Liga,2024/25,Mallorca,Real Sociedad,2024-09-17 19:00,2024-09-17,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+27105,La Liga,2024/25,Leganes,Sevilla,2024-11-09 21:00,2024-11-09,20:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+27302,La Liga,2024/25,Valencia,Espanyol,2025-04-22 19:00,2025-04-22,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+29218,La Liga,2025/26,Valencia,Real Oviedo,2025-09-29 19:00,2025-09-30,19:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29478,La Liga,2025/26,Athletic Club,Osasuna,2026-04-21 18:00,2026-04-21,18:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+29481,La Liga,2025/26,Mallorca,Valencia,2026-04-21 18:00,2026-04-21,18:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+29519,La Liga,2025/26,Barcelona,Real Betis,2026-05-17 17:00,2026-05-17,20:15,widerspruechlich,Understat und football-data weichen um -135 Minuten ab
+6185,Ligue 1,2014/15,Reims,Paris Saint Germain,2014-08-08 19:30,2014-08-08,,unsicher,Versatz der Woche nicht belegt
+6186,Ligue 1,2014/15,SC Bastia,Marseille,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6187,Ligue 1,2014/15,Evian Thonon Gaillard,Caen,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6188,Ligue 1,2014/15,Guingamp,Saint-Etienne,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6189,Ligue 1,2014/15,Lille,Metz,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6190,Ligue 1,2014/15,Montpellier,Bordeaux,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6191,Ligue 1,2014/15,Nantes,Lens,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6192,Ligue 1,2014/15,Nice,Toulouse,2014-08-09 20:00,2014-08-09,,unsicher,Versatz der Woche nicht belegt
+6193,Ligue 1,2014/15,Lyon,Rennes,2014-08-10 16:00,2014-08-10,,unsicher,Versatz der Woche nicht belegt
+6194,Ligue 1,2014/15,Monaco,Lorient,2014-08-10 20:00,2014-08-10,,unsicher,Versatz der Woche nicht belegt
+6140,Ligue 1,2014/15,Rennes,Lille,2014-10-26 13:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+6141,Ligue 1,2014/15,Saint-Etienne,Metz,2014-10-26 16:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+6142,Ligue 1,2014/15,Guingamp,Nice,2014-10-26 16:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+6143,Ligue 1,2014/15,Lyon,Marseille,2014-10-26 20:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5865,Ligue 1,2014/15,Nice,Lens,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5866,Ligue 1,2014/15,SC Bastia,Caen,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5867,Ligue 1,2014/15,Evian Thonon Gaillard,Saint-Etienne,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5868,Ligue 1,2014/15,Guingamp,Toulouse,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5869,Ligue 1,2014/15,Lille,Marseille,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5870,Ligue 1,2014/15,Lyon,Bordeaux,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5871,Ligue 1,2014/15,Monaco,Metz,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5872,Ligue 1,2014/15,Montpellier,Paris Saint Germain,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5873,Ligue 1,2014/15,Nantes,Lorient,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5874,Ligue 1,2014/15,Reims,Rennes,2015-05-16 20:00,2015-05-16,,unsicher,Versatz der Woche nicht belegt
+5875,Ligue 1,2014/15,Bordeaux,Montpellier,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5876,Ligue 1,2014/15,Caen,Evian Thonon Gaillard,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5877,Ligue 1,2014/15,Lens,Nantes,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5878,Ligue 1,2014/15,Paris Saint Germain,Reims,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5879,Ligue 1,2014/15,Metz,Lille,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5880,Ligue 1,2014/15,Marseille,SC Bastia,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5881,Ligue 1,2014/15,Lorient,Monaco,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5882,Ligue 1,2014/15,Saint-Etienne,Guingamp,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5883,Ligue 1,2014/15,Toulouse,Nice,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+5884,Ligue 1,2014/15,Rennes,Lyon,2015-05-23 20:00,2015-05-23,,unsicher,Versatz der Woche nicht belegt
+1869,Ligue 1,2015/16,Lille,Paris Saint Germain,2015-08-07 22:30,2015-08-07,,unsicher,Versatz der Woche nicht belegt
+1870,Ligue 1,2015/16,SC Bastia,Rennes,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1871,Ligue 1,2015/16,Marseille,Caen,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1872,Ligue 1,2015/16,Montpellier,Angers,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1873,Ligue 1,2015/16,Nantes,Guingamp,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1874,Ligue 1,2015/16,Nice,Monaco,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1875,Ligue 1,2015/16,Troyes,GFC Ajaccio,2015-08-08 23:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+1876,Ligue 1,2015/16,Toulouse,Saint-Etienne,2015-08-09 19:00,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+1877,Ligue 1,2015/16,Bordeaux,Reims,2015-08-09 19:00,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+1878,Ligue 1,2015/16,Lyon,Lorient,2015-08-09 23:00,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+1974,Ligue 1,2015/16,Reims,Monaco,2015-10-25 17:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1975,Ligue 1,2015/16,Lille,Marseille,2015-10-25 20:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+1976,Ligue 1,2015/16,Bordeaux,Troyes,2015-10-25 20:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+2178,Ligue 1,2015/16,Paris Saint Germain,Monaco,2016-03-21 00:00,2016-03-20,,unsicher,Versatz der Woche nicht belegt
+2217,Ligue 1,2015/16,Lille,Angers,2016-04-27 20:30,2016-04-27,,unsicher,Versatz der Woche nicht belegt
+2218,Ligue 1,2015/16,Paris Saint Germain,Rennes,2016-04-29 22:30,2016-04-29,,unsicher,Versatz der Woche nicht belegt
+2219,Ligue 1,2015/16,Nantes,Nice,2016-04-30 16:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2220,Ligue 1,2015/16,Saint-Etienne,Toulouse,2016-04-30 19:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2221,Ligue 1,2015/16,Monaco,Guingamp,2016-04-30 21:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2222,Ligue 1,2015/16,Troyes,Bordeaux,2016-04-30 21:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2223,Ligue 1,2015/16,Reims,Montpellier,2016-04-30 21:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2224,Ligue 1,2015/16,Lorient,Lille,2016-04-30 21:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2225,Ligue 1,2015/16,Caen,SC Bastia,2016-04-30 21:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2226,Ligue 1,2015/16,Lyon,GFC Ajaccio,2016-04-30 23:00,2016-04-30,,unsicher,Versatz der Woche nicht belegt
+2227,Ligue 1,2015/16,Angers,Marseille,2016-05-01 19:00,2016-05-01,,unsicher,Versatz der Woche nicht belegt
+2228,Ligue 1,2015/16,Nice,Saint-Etienne,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2229,Ligue 1,2015/16,Marseille,Reims,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2230,Ligue 1,2015/16,Bordeaux,Lorient,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2231,Ligue 1,2015/16,Nantes,Caen,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2232,Ligue 1,2015/16,GFC Ajaccio,Paris Saint Germain,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2233,Ligue 1,2015/16,Lille,Guingamp,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2234,Ligue 1,2015/16,Montpellier,Rennes,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2235,Ligue 1,2015/16,Toulouse,Troyes,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2236,Ligue 1,2015/16,SC Bastia,Angers,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2237,Ligue 1,2015/16,Lyon,Monaco,2016-05-07 23:00,2016-05-07,,unsicher,Versatz der Woche nicht belegt
+2238,Ligue 1,2015/16,Bordeaux,Paris Saint Germain,2016-05-11 22:30,2016-05-11,,unsicher,Versatz der Woche nicht belegt
+2239,Ligue 1,2015/16,Monaco,Montpellier,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2240,Ligue 1,2015/16,Saint-Etienne,Lille,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2241,Ligue 1,2015/16,Guingamp,Nice,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2242,Ligue 1,2015/16,Troyes,Marseille,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2243,Ligue 1,2015/16,Lorient,GFC Ajaccio,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2244,Ligue 1,2015/16,Paris Saint Germain,Nantes,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2245,Ligue 1,2015/16,Caen,Bordeaux,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2246,Ligue 1,2015/16,Reims,Lyon,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2247,Ligue 1,2015/16,Rennes,SC Bastia,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+2248,Ligue 1,2015/16,Angers,Toulouse,2016-05-14 23:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+3325,Ligue 1,2016/17,Nice,Nantes,2016-10-30 18:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3326,Ligue 1,2016/17,Rennes,Metz,2016-10-30 20:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3327,Ligue 1,2016/17,Marseille,Bordeaux,2016-10-30 23:45,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+4150,Ligue 1,2016/17,Paris Saint Germain,Lille,2017-02-07 23:00,2017-02-07,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+4148,Ligue 1,2016/17,Marseille,Guingamp,2017-02-08 23:00,2017-02-08,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+4238,Ligue 1,2016/17,SC Bastia,Lyon,2017-04-16 00:00,2017-04-16,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+4221,Ligue 1,2016/17,Monaco,Saint-Etienne,2017-05-17 20:00,2017-05-17,,unsicher,Versatz der Woche nicht belegt
+4285,Ligue 1,2016/17,Nancy,Saint-Etienne,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4286,Ligue 1,2016/17,Lorient,Bordeaux,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4287,Ligue 1,2016/17,Lille,Nantes,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4288,Ligue 1,2016/17,Marseille,SC Bastia,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4289,Ligue 1,2016/17,Lyon,Nice,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4290,Ligue 1,2016/17,Paris Saint Germain,Caen,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4291,Ligue 1,2016/17,Toulouse,Dijon,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4292,Ligue 1,2016/17,Angers,Montpellier,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4293,Ligue 1,2016/17,Rennes,Monaco,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+4294,Ligue 1,2016/17,Guingamp,Metz,2017-05-20 20:00,2017-05-20,,unsicher,Versatz der Woche nicht belegt
+8565,Ligue 1,2017/18,Monaco,Toulouse,2017-08-04 19:45,2017-08-04,,unsicher,Versatz der Woche nicht belegt
+8566,Ligue 1,2017/18,Paris Saint Germain,Amiens,2017-08-05 16:15,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8567,Ligue 1,2017/18,Lyon,Strasbourg,2017-08-05 19:00,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8568,Ligue 1,2017/18,Metz,Guingamp,2017-08-05 19:00,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8569,Ligue 1,2017/18,Saint-Etienne,Nice,2017-08-05 19:00,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8570,Ligue 1,2017/18,Troyes,Rennes,2017-08-05 19:00,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8571,Ligue 1,2017/18,Montpellier,Caen,2017-08-05 19:00,2017-08-05,,unsicher,Versatz der Woche nicht belegt
+8572,Ligue 1,2017/18,Lille,Nantes,2017-08-06 14:00,2017-08-06,,unsicher,Versatz der Woche nicht belegt
+8573,Ligue 1,2017/18,Angers,Bordeaux,2017-08-06 16:00,2017-08-06,,unsicher,Versatz der Woche nicht belegt
+8574,Ligue 1,2017/18,Marseille,Dijon,2017-08-06 20:00,2017-08-06,,unsicher,Versatz der Woche nicht belegt
+8670,Ligue 1,2017/18,Lyon,Metz,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+8674,Ligue 1,2017/18,Toulouse,Saint-Etienne,2017-10-29 16:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+8669,Ligue 1,2017/18,Lille,Marseille,2017-10-29 20:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+8787,Ligue 1,2017/18,Dijon,Rennes,2018-01-26 00:00,2018-01-26,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8786,Ligue 1,2017/18,Bordeaux,Lyon,2018-01-28 00:00,2018-01-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8793,Ligue 1,2017/18,Lille,Strasbourg,2018-01-28 00:00,2018-01-28,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8866,Ligue 1,2017/18,Dijon,Marseille,2018-03-31 00:00,2018-03-31,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8886,Ligue 1,2017/18,Caen,Toulouse,2018-04-14 18:00,2018-04-25,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+8898,Ligue 1,2017/18,Nantes,Rennes,2018-04-20 00:00,2018-04-20,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8902,Ligue 1,2017/18,Dijon,Lyon,2018-04-20 00:00,2018-04-20,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8895,Ligue 1,2017/18,Nice,Montpellier,2018-04-22 00:00,2018-04-22,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8896,Ligue 1,2017/18,Saint-Etienne,Troyes,2018-04-22 00:00,2018-04-22,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8903,Ligue 1,2017/18,Bordeaux,Paris Saint Germain,2018-04-22 00:00,2018-04-22,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8911,Ligue 1,2017/18,Montpellier,Saint-Etienne,2018-04-27 00:00,2018-04-27,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8906,Ligue 1,2017/18,Angers,Marseille,2018-04-29 00:00,2018-04-29,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8912,Ligue 1,2017/18,Paris Saint Germain,Guingamp,2018-04-29 00:00,2018-04-29,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8913,Ligue 1,2017/18,Rennes,Toulouse,2018-04-29 00:00,2018-04-29,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+8925,Ligue 1,2017/18,Amiens,Metz,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8926,Ligue 1,2017/18,Angers,Nantes,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8927,Ligue 1,2017/18,Bordeaux,Toulouse,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8928,Ligue 1,2017/18,Guingamp,Marseille,2018-05-12 20:00,2018-05-11,,unsicher,Versatz der Woche nicht belegt
+8929,Ligue 1,2017/18,Lille,Dijon,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8930,Ligue 1,2017/18,Strasbourg,Lyon,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8931,Ligue 1,2017/18,Paris Saint Germain,Rennes,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8932,Ligue 1,2017/18,Nice,Caen,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8933,Ligue 1,2017/18,Monaco,Saint-Etienne,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+8934,Ligue 1,2017/18,Montpellier,Troyes,2018-05-12 20:00,2018-05-12,,unsicher,Versatz der Woche nicht belegt
+10673,Ligue 1,2018/19,Lyon,Nice,2018-08-31 21:45,2018-08-31,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+10750,Ligue 1,2018/19,Rennes,Reims,2018-10-28 13:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10745,Ligue 1,2018/19,Bordeaux,Nice,2018-10-28 15:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10752,Ligue 1,2018/19,Marseille,Paris Saint Germain,2018-10-28 19:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+10820,Ligue 1,2018/19,Nice,Saint-Etienne,2018-12-16 00:00,2018-12-16,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10814,Ligue 1,2018/19,Caen,Toulouse,2018-12-18 00:00,2018-12-18,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10824,Ligue 1,2018/19,Bordeaux,Amiens,2018-12-23 00:00,2018-12-23,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10862,Ligue 1,2018/19,Toulouse,Angers,2019-01-27 00:00,2019-01-27,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10861,Ligue 1,2018/19,Nantes,Saint-Etienne,2019-01-30 00:00,2019-01-30,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+10934,Ligue 1,2018/19,Dijon,Nice,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10935,Ligue 1,2018/19,Amiens,Bordeaux,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10938,Ligue 1,2018/19,Monaco,Caen,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10939,Ligue 1,2018/19,Nantes,Lille,2019-03-31 15:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+10941,Ligue 1,2018/19,Toulouse,Paris Saint Germain,2019-03-31 19:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+11003,Ligue 1,2018/19,Bordeaux,Reims,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11004,Ligue 1,2018/19,Guingamp,Nimes,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11005,Ligue 1,2018/19,Lille,Angers,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11006,Ligue 1,2018/19,Lyon,Caen,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11007,Ligue 1,2018/19,Monaco,Amiens,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11008,Ligue 1,2018/19,Montpellier,Nantes,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11009,Ligue 1,2018/19,Paris Saint Germain,Dijon,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11010,Ligue 1,2018/19,Saint-Etienne,Nice,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11011,Ligue 1,2018/19,Strasbourg,Rennes,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11012,Ligue 1,2018/19,Toulouse,Marseille,2019-05-18 19:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+11013,Ligue 1,2018/19,Amiens,Guingamp,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11014,Ligue 1,2018/19,Angers,Saint-Etienne,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11015,Ligue 1,2018/19,Caen,Bordeaux,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11016,Ligue 1,2018/19,Dijon,Toulouse,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11017,Ligue 1,2018/19,Marseille,Montpellier,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11018,Ligue 1,2018/19,Nantes,Strasbourg,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11019,Ligue 1,2018/19,Nice,Monaco,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11020,Ligue 1,2018/19,Nimes,Lyon,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11021,Ligue 1,2018/19,Reims,Paris Saint Germain,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+11022,Ligue 1,2018/19,Rennes,Lille,2019-05-24 19:05,2019-05-24,,unsicher,Versatz der Woche nicht belegt
+12855,Ligue 1,2019/20,Marseille,Brest,2019-11-29 19:00,2019-11-29,19:45,widerspruechlich,Understat und football-data weichen um -45 Minuten ab
+12849,Ligue 1,2019/20,Strasbourg,Lyon,2019-11-30 17:00,2019-11-30,16:30,widerspruechlich,Understat und football-data weichen um 30 Minuten ab
+12915,Ligue 1,2019/20,Nice,Rennes,2020-01-24 19:00,2020-01-24,19:45,widerspruechlich,Understat und football-data weichen um -45 Minuten ab
+12919,Ligue 1,2019/20,Rennes,Nantes,2020-01-31 18:00,2020-01-31,19:45,widerspruechlich,Understat und football-data weichen um -105 Minuten ab
+12931,Ligue 1,2019/20,Saint-Etienne,Marseille,2020-02-05 20:15,2020-02-05,20:00,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+12940,Ligue 1,2019/20,Paris Saint Germain,Lyon,2020-02-09 20:05,2020-02-09,20:00,widerspruechlich,Understat und football-data weichen um 5 Minuten ab
+12978,Ligue 1,2019/20,Nantes,Lille,2020-03-01 13:00,2020-03-01,14:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+12972,Ligue 1,2019/20,Bordeaux,Nice,2020-03-01 15:05,2020-03-01,16:00,widerspruechlich,Understat und football-data weichen um -55 Minuten ab
+13989,Ligue 1,2020/21,Lens,Paris Saint Germain,2020-09-10 21:00,2020-09-10,20:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15834,Ligue 1,2020/21,Lens,Nantes,2020-11-25 12:00,2020-11-25,18:00,widerspruechlich,Understat und football-data weichen um -360 Minuten ab
+15845,Ligue 1,2020/21,Marseille,Lens,2021-01-20 22:00,2021-01-20,20:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15961,Ligue 1,2020/21,Nimes,Lorient,2021-02-24 20:00,2021-02-24,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15971,Ligue 1,2020/21,Marseille,Rennes,2021-03-10 20:00,2021-03-10,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+16054,Ligue 1,2020/21,Saint-Etienne,Monaco,2021-03-19 16:05,2021-03-19,20:00,widerspruechlich,Understat und football-data weichen um -235 Minuten ab
+16046,Ligue 1,2020/21,Nice,Marseille,2021-03-20 20:00,2021-03-20,16:00,widerspruechlich,Understat und football-data weichen um 240 Minuten ab
+16050,Ligue 1,2020/21,Lille,Nimes,2021-03-21 16:00,2021-03-21,16:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+16080,Ligue 1,2020/21,Angers,Rennes,2021-04-17 11:00,2021-04-17,11:45,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+17851,Ligue 1,2021/22,Nice,Marseille,2021-10-27 21:00,2021-10-27,20:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+18003,Ligue 1,2021/22,Clermont Foot,Strasbourg,2022-01-19 20:00,2022-01-19,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+18013,Ligue 1,2021/22,Montpellier,Troyes,2022-01-19 20:00,2022-01-19,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+18020,Ligue 1,2021/22,Lille,Lorient,2022-01-19 20:00,2022-01-19,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+17955,Ligue 1,2021/22,Lyon,Marseille,2022-02-02 21:00,2022-02-01,20:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+18076,Ligue 1,2021/22,Strasbourg,Nice,2022-02-26 13:00,2022-02-26,16:00,widerspruechlich,Understat und football-data weichen um -180 Minuten ab
+18119,Ligue 1,2021/22,Saint-Etienne,Marseille,2022-04-03 19:00,2022-04-03,14:00,widerspruechlich,Understat und football-data weichen um 360 Minuten ab
+19661,Ligue 1,2022/23,Lorient,Lyon,2022-09-07 19:00,2022-09-07,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+19963,Ligue 1,2022/23,Montpellier,Rennes,2023-04-23 15:00,2023-04-23,16:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+19970,Ligue 1,2022/23,Lille,Ajaccio,2023-04-29 14:00,2023-04-29,16:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+19973,Ligue 1,2022/23,Strasbourg,Lyon,2023-04-30 19:00,2023-04-28,20:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+20018,Ligue 1,2022/23,Ajaccio,Marseille,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20019,Ligue 1,2022/23,Auxerre,Lens,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20020,Ligue 1,2022/23,Monaco,Toulouse,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20021,Ligue 1,2022/23,Nantes,Angers,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20022,Ligue 1,2022/23,Lorient,Strasbourg,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20023,Ligue 1,2022/23,Nice,Lyon,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20024,Ligue 1,2022/23,Paris Saint Germain,Clermont Foot,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20025,Ligue 1,2022/23,Brest,Rennes,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20026,Ligue 1,2022/23,Reims,Montpellier,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+20027,Ligue 1,2022/23,Troyes,Lille,2023-06-03 17:00,2023-06-03,20:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+23372,Ligue 1,2023/24,Marseille,Reims,2023-08-12 18:00,2023-08-12,16:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+23377,Ligue 1,2023/24,Nice,Lille,2023-08-12 18:00,2023-08-11,20:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+23378,Ligue 1,2023/24,Brest,Lens,2023-08-12 18:00,2023-08-13,12:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+23379,Ligue 1,2023/24,Paris Saint Germain,Lorient,2023-08-12 18:00,2023-08-12,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+23384,Ligue 1,2023/24,Lyon,Montpellier,2023-08-19 15:00,2023-08-19,18:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+23474,Ligue 1,2023/24,Lens,Marseille,2023-11-12 20:45,2023-11-12,19:45,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+23441,Ligue 1,2023/24,Montpellier,Clermont Foot,2023-11-29 17:00,2023-11-29,18:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+23492,Ligue 1,2023/24,Reims,Strasbourg,2023-12-01 19:00,2023-12-01,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+23453,Ligue 1,2023/24,Marseille,Lyon,2023-12-06 19:00,2023-12-06,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+23591,Ligue 1,2023/24,Lille,Rennes,2024-03-10 16:00,2024-03-10,16:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+28075,Ligue 1,2024/25,Saint-Etienne,Lille,2024-09-13 18:30,2024-09-13,19:45,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+28194,Ligue 1,2024/25,Auxerre,Lille,2025-01-10 20:00,2025-01-10,20:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+28200,Ligue 1,2024/25,Rennes,Marseille,2025-01-11 20:00,2025-01-11,20:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+28229,Ligue 1,2024/25,Nantes,Brest,2025-02-07 16:00,2025-02-07,18:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+28231,Ligue 1,2024/25,Lille,Le Havre,2025-02-08 16:00,2025-02-08,18:00,widerspruechlich,Understat und football-data weichen um -120 Minuten ab
+29579,Ligue 1,2025/26,Marseille,Paris Saint Germain,2025-09-22 18:45,2025-09-22,22:00,widerspruechlich,Understat und football-data weichen um -135 Minuten ab
+29720,Ligue 1,2025/26,Brest,Lorient,2026-02-08 14:00,2026-02-07,18:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29722,Ligue 1,2025/26,Lens,Rennes,2026-02-08 14:00,2026-02-07,16:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29723,Ligue 1,2025/26,Metz,Lille,2026-02-08 14:00,2026-02-06,19:45,widerspruechlich,Datum weicht vom football-data-Datum ab
+29724,Ligue 1,2025/26,Nantes,Lyon,2026-02-08 14:00,2026-02-07,20:05,widerspruechlich,Datum weicht vom football-data-Datum ab
+29769,Ligue 1,2025/26,Paris Saint Germain,Nantes,2026-04-22 18:00,2026-04-22,18:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+29820,Ligue 1,2025/26,Metz,Monaco,2026-05-03 13:00,2026-05-02,18:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29821,Ligue 1,2025/26,Nantes,Marseille,2026-05-03 13:00,2026-05-02,14:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29822,Ligue 1,2025/26,Nice,Lens,2026-05-03 13:00,2026-05-02,20:05,widerspruechlich,Datum weicht vom football-data-Datum ab
+29824,Ligue 1,2025/26,Paris Saint Germain,Lorient,2026-05-03 13:00,2026-05-02,16:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+29840,Ligue 1,2025/26,Nantes,Toulouse,2026-05-17 18:00,2026-05-17,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+4715,Premier League,2014/15,Tottenham,Newcastle United,2014-10-26 13:30,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+4716,Premier League,2014/15,Burnley,Everton,2014-10-26 13:30,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+4717,Premier League,2014/15,Manchester United,Chelsea,2014-10-26 16:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+81,Premier League,2015/16,Manchester United,Tottenham,2015-08-08 15:45,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+82,Premier League,2015/16,Bournemouth,Aston Villa,2015-08-08 18:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+83,Premier League,2015/16,Everton,Watford,2015-08-08 18:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+84,Premier League,2015/16,Leicester,Sunderland,2015-08-08 18:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+85,Premier League,2015/16,Norwich,Crystal Palace,2015-08-08 18:00,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+86,Premier League,2015/16,Chelsea,Swansea,2015-08-08 20:30,2015-08-08,,unsicher,Versatz der Woche nicht belegt
+87,Premier League,2015/16,Newcastle United,Southampton,2015-08-09 16:30,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+88,Premier League,2015/16,Arsenal,West Ham,2015-08-09 16:30,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+89,Premier League,2015/16,Stoke,Liverpool,2015-08-09 19:00,2015-08-09,,unsicher,Versatz der Woche nicht belegt
+177,Premier League,2015/16,Sunderland,Newcastle United,2015-10-25 16:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+178,Premier League,2015/16,Bournemouth,Tottenham,2015-10-25 18:05,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+179,Premier League,2015/16,Manchester United,Manchester City,2015-10-25 18:05,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+180,Premier League,2015/16,Liverpool,Southampton,2015-10-25 20:15,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+373,Premier League,2015/16,Leicester,Newcastle United,2016-03-14 00:00,2016-03-14,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+447,Premier League,2015/16,West Ham,Manchester United,2016-05-10 23:30,2016-05-10,,unsicher,Versatz der Woche nicht belegt
+448,Premier League,2015/16,Norwich,Watford,2016-05-11 22:45,2016-05-11,,unsicher,Versatz der Woche nicht belegt
+449,Premier League,2015/16,Sunderland,Everton,2016-05-11 22:45,2016-05-11,,unsicher,Versatz der Woche nicht belegt
+450,Premier League,2015/16,Liverpool,Chelsea,2016-05-11 23:00,2016-05-11,,unsicher,Versatz der Woche nicht belegt
+451,Premier League,2015/16,Arsenal,Aston Villa,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+452,Premier League,2015/16,Chelsea,Leicester,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+453,Premier League,2015/16,Everton,Norwich,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+454,Premier League,2015/16,Newcastle United,Tottenham,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+455,Premier League,2015/16,Southampton,Crystal Palace,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+456,Premier League,2015/16,Stoke,West Ham,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+457,Premier League,2015/16,Swansea,Manchester City,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+458,Premier League,2015/16,Watford,Sunderland,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+459,Premier League,2015/16,West Bromwich Albion,Liverpool,2016-05-15 18:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+460,Premier League,2015/16,Manchester United,Bournemouth,2016-05-17 23:00,2016-05-17,,unsicher,Versatz der Woche nicht belegt
+2684,Premier League,2016/17,Everton,West Ham,2016-10-30 17:30,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+2685,Premier League,2016/17,Southampton,Chelsea,2016-10-30 20:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3328,Premier League,2016/17,Watford,Tottenham,2017-01-01 13:30,2017-01-01,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+7211,Premier League,2017/18,Brighton,Southampton,2017-10-29 13:30,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7214,Premier League,2017/18,Leicester,Everton,2017-10-29 16:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7397,Premier League,2017/18,Crystal Palace,Tottenham,2018-02-25 00:00,2018-02-25,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+7468,Premier League,2017/18,West Bromwich Albion,Liverpool,2018-04-21 00:00,2018-04-21,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+9294,Premier League,2018/19,Crystal Palace,Arsenal,2018-10-28 12:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9295,Premier League,2018/19,Burnley,Chelsea,2018-10-28 12:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9287,Premier League,2018/19,Manchester United,Everton,2018-10-28 15:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9514,Premier League,2018/19,Cardiff,Chelsea,2019-03-31 13:05,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9510,Premier League,2018/19,Liverpool,Tottenham,2019-03-31 15:30,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+14114,Premier League,2020/21,Fulham,Aston Villa,2020-09-28 17:00,2020-09-28,17:45,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+14115,Premier League,2020/21,Liverpool,Arsenal,2020-09-28 19:15,2020-09-28,20:00,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+14088,Premier League,2020/21,Burnley,Manchester United,2021-01-12 22:15,2021-01-12,20:15,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14589,Premier League,2020/21,Tottenham,Fulham,2021-01-13 20:00,2021-01-13,20:15,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+14089,Premier League,2020/21,Manchester City,Aston Villa,2021-01-20 20:00,2021-01-20,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14676,Premier League,2020/21,Aston Villa,Leicester,2021-02-21 14:00,2021-02-21,14:05,widerspruechlich,Understat und football-data weichen um -5 Minuten ab
+14608,Premier League,2020/21,Leeds,Southampton,2021-02-23 20:00,2021-02-23,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14722,Premier League,2020/21,Tottenham,Southampton,2021-04-21 19:00,2021-04-21,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+14753,Premier League,2020/21,Southampton,Crystal Palace,2021-05-11 21:00,2021-05-11,20:15,widerspruechlich,Understat und football-data weichen um 105 Minuten ab
+14616,Premier League,2020/21,Aston Villa,Everton,2021-05-13 21:00,2021-05-13,18:00,widerspruechlich,Understat und football-data weichen um 240 Minuten ab
+16550,Premier League,2021/22,Newcastle United,Manchester City,2021-12-19 14:15,2021-12-19,14:00,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+16551,Premier League,2021/22,Southampton,Brentford,2022-01-11 21:45,2022-01-11,19:45,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+16554,Premier League,2021/22,West Ham,Norwich,2022-01-12 21:45,2022-01-12,19:45,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+16607,Premier League,2021/22,Brighton,Chelsea,2022-01-18 09:45,2022-01-18,20:00,widerspruechlich,Understat und football-data weichen um -615 Minuten ab
+18323,Premier League,2022/23,Chelsea,Manchester United,2022-10-22 15:30,2022-10-22,17:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+18262,Premier League,2022/23,Fulham,Chelsea,2023-01-12 19:00,2023-01-12,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+18270,Premier League,2022/23,Crystal Palace,Manchester United,2023-01-18 15:30,2023-01-18,20:00,widerspruechlich,Understat und football-data weichen um -270 Minuten ab
+18267,Premier League,2022/23,Manchester City,Tottenham,2023-01-19 19:00,2023-01-19,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+18279,Premier League,2022/23,Manchester United,Leeds,2023-02-08 19:00,2023-02-08,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+18312,Premier League,2022/23,Arsenal,Manchester City,2023-02-15 18:30,2023-02-15,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+18269,Premier League,2022/23,Arsenal,Everton,2023-03-01 20:00,2023-03-01,19:45,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+22088,Premier League,2023/24,Liverpool,Newcastle United,2024-01-01 19:00,2024-01-01,20:00,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22093,Premier League,2023/24,West Ham,Brighton,2024-01-02 18:30,2024-01-02,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22074,Premier League,2023/24,Manchester City,Brentford,2024-02-20 18:30,2024-02-20,19:30,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22151,Premier League,2023/24,Liverpool,Luton,2024-02-21 15:00,2024-02-21,19:30,widerspruechlich,Understat und football-data weichen um -270 Minuten ab
+22213,Premier League,2023/24,Tottenham,Nottingham Forest,2024-04-07 19:00,2024-04-07,18:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+26884,Premier League,2024/25,Aston Villa,Liverpool,2025-02-19 15:00,2025-02-19,19:30,widerspruechlich,Understat und football-data weichen um -270 Minuten ab
+28975,Premier League,2025/26,Fulham,Liverpool,2026-01-04 15:00,2026-01-04,15:15,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+5092,Serie A,2014/15,Udinese,Atalanta,2014-10-26 14:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5093,Serie A,2014/15,Juventus,Palermo,2014-10-26 14:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5094,Serie A,2014/15,Chievo,Genoa,2014-10-26 14:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5095,Serie A,2014/15,Napoli,Verona,2014-10-26 17:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5096,Serie A,2014/15,Lazio,Torino,2014-10-26 17:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5097,Serie A,2014/15,Cesena,Inter,2014-10-26 17:00,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+5098,Serie A,2014/15,AC Milan,Fiorentina,2014-10-26 19:45,2014-10-26,,unsicher,Versatz der Woche nicht belegt
+4818,Serie A,2014/15,Lazio,Roma,2015-05-25 17:00,2015-05-25,,unsicher,Versatz der Woche nicht belegt
+4819,Serie A,2014/15,Verona,Juventus,2015-05-30 17:00,2015-05-30,,unsicher,Versatz der Woche nicht belegt
+4820,Serie A,2014/15,Atalanta,AC Milan,2015-05-30 19:45,2015-05-30,,unsicher,Versatz der Woche nicht belegt
+4821,Serie A,2014/15,Cagliari,Udinese,2015-05-31 17:00,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4822,Serie A,2014/15,Sampdoria,Parma,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4823,Serie A,2014/15,Roma,Palermo,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4824,Serie A,2014/15,Napoli,Lazio,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4825,Serie A,2014/15,Sassuolo,Genoa,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4826,Serie A,2014/15,Inter,Empoli,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4827,Serie A,2014/15,Torino,Cesena,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+4828,Serie A,2014/15,Fiorentina,Chievo,2015-05-31 19:45,2015-05-31,,unsicher,Versatz der Woche nicht belegt
+634,Serie A,2015/16,Sampdoria,Verona,2015-10-25 15:30,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+635,Serie A,2015/16,Udinese,Frosinone,2015-10-25 18:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+636,Serie A,2015/16,AC Milan,Sassuolo,2015-10-25 18:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+637,Serie A,2015/16,Juventus,Atalanta,2015-10-25 18:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+638,Serie A,2015/16,Lazio,Torino,2015-10-25 21:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+639,Serie A,2015/16,Fiorentina,Roma,2015-10-25 21:00,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+640,Serie A,2015/16,Chievo,Napoli,2015-10-25 23:45,2015-10-25,,unsicher,Versatz der Woche nicht belegt
+921,Serie A,2015/16,Juventus,Sampdoria,2016-05-14 19:00,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+922,Serie A,2015/16,Sassuolo,Inter,2016-05-14 22:45,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+923,Serie A,2015/16,AC Milan,Roma,2016-05-14 22:45,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+924,Serie A,2015/16,Napoli,Frosinone,2016-05-14 22:45,2016-05-14,,unsicher,Versatz der Woche nicht belegt
+925,Serie A,2015/16,Empoli,Torino,2016-05-15 20:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+926,Serie A,2015/16,Genoa,Atalanta,2016-05-15 20:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+927,Serie A,2015/16,Chievo,Bologna,2016-05-15 20:00,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+928,Serie A,2015/16,Udinese,Carpi,2016-05-15 22:45,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+929,Serie A,2015/16,Lazio,Fiorentina,2016-05-15 22:45,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+930,Serie A,2015/16,Palermo,Verona,2016-05-15 22:45,2016-05-15,,unsicher,Versatz der Woche nicht belegt
+3292,Serie A,2016/17,Atalanta,Genoa,2016-10-30 15:30,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3293,Serie A,2016/17,Lazio,Sassuolo,2016-10-30 18:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3294,Serie A,2016/17,AC Milan,Pescara,2016-10-30 18:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3295,Serie A,2016/17,Crotone,Chievo,2016-10-30 18:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3296,Serie A,2016/17,Empoli,Roma,2016-10-30 18:00,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3297,Serie A,2016/17,Sampdoria,Inter,2016-10-30 23:45,2016-10-30,,unsicher,Versatz der Woche nicht belegt
+3523,Serie A,2016/17,Pescara,Fiorentina,2017-02-01 22:45,2017-02-01,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+3569,Serie A,2016/17,Roma,Fiorentina,2017-02-07 22:45,2017-02-07,,unsicher,korrigierte Ortszeit außerhalb 11:00–23:30
+3708,Serie A,2016/17,Pescara,Palermo,2017-05-22 19:45,2017-05-22,,unsicher,Versatz der Woche nicht belegt
+3712,Serie A,2016/17,Atalanta,Chievo,2017-05-27 17:00,2017-05-27,,unsicher,Versatz der Woche nicht belegt
+3715,Serie A,2016/17,Bologna,Juventus,2017-05-27 17:00,2017-05-27,,unsicher,Versatz der Woche nicht belegt
+3717,Serie A,2016/17,Cagliari,AC Milan,2017-05-28 14:00,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3714,Serie A,2016/17,Roma,Genoa,2017-05-28 17:00,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3718,Serie A,2016/17,Sampdoria,Napoli,2017-05-28 17:00,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3713,Serie A,2016/17,Palermo,Empoli,2017-05-28 19:45,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3716,Serie A,2016/17,Crotone,Lazio,2017-05-28 19:45,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3719,Serie A,2016/17,Fiorentina,Pescara,2017-05-28 19:45,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3720,Serie A,2016/17,Torino,Sassuolo,2017-05-28 19:45,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+3721,Serie A,2016/17,Inter,Udinese,2017-05-28 19:45,2017-05-28,,unsicher,Versatz der Woche nicht belegt
+7599,Serie A,2017/18,Benevento,Lazio,2017-10-29 11:30,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7600,Serie A,2017/18,Crotone,Fiorentina,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7603,Serie A,2017/18,Napoli,Sassuolo,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7605,Serie A,2017/18,Sampdoria,Chievo,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7606,Serie A,2017/18,SPAL 2013,Genoa,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7608,Serie A,2017/18,Udinese,Atalanta,2017-10-29 14:00,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7607,Serie A,2017/18,Torino,Cagliari,2017-10-29 19:45,2017-10-29,,unsicher,Versatz der Woche nicht belegt
+7709,Serie A,2017/18,Sassuolo,Atalanta,2018-01-28 14:00,2018-01-27,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+7715,Serie A,2017/18,Chievo,Juventus,2018-01-28 14:00,2018-01-27,,widerspruechlich,korrigiertes Datum weicht vom football-data-Datum ab
+7874,Serie A,2017/18,Juventus,Verona,2018-05-19 00:00,2018-05-19,,fehlend,"Uhrzeit 0:00 am Spieltag laut football-data (Platzhalter, keine Anstoßzeit)"
+9673,Serie A,2018/19,Sassuolo,Bologna,2018-10-28 10:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9668,Serie A,2018/19,Cagliari,Chievo,2018-10-28 13:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9670,Serie A,2018/19,Genoa,Udinese,2018-10-28 13:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9674,Serie A,2018/19,SPAL 2013,Frosinone,2018-10-28 13:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9672,Serie A,2018/19,AC Milan,Sampdoria,2018-10-28 16:00,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9676,Serie A,2018/19,Napoli,Roma,2018-10-28 18:30,2018-10-28,,unsicher,Versatz der Woche nicht belegt
+9863,Serie A,2018/19,Parma Calcio 1913,Atalanta,2019-03-31 11:30,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9859,Serie A,2018/19,Fiorentina,Torino,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9860,Serie A,2018/19,Frosinone,SPAL 2013,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9866,Serie A,2018/19,Roma,Napoli,2019-03-31 13:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9857,Serie A,2018/19,Bologna,Sassuolo,2019-03-31 16:00,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9861,Serie A,2018/19,Inter,Lazio,2019-03-31 18:30,2019-03-31,,unsicher,Versatz der Woche nicht belegt
+9931,Serie A,2018/19,Bologna,Parma Calcio 1913,2019-05-13 18:00,2019-05-13,,unsicher,Versatz der Woche nicht belegt
+9935,Serie A,2018/19,Inter,Chievo,2019-05-13 20:00,2019-05-13,,unsicher,Versatz der Woche nicht belegt
+9945,Serie A,2018/19,Udinese,SPAL 2013,2019-05-18 13:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+9939,Serie A,2018/19,Genoa,Cagliari,2019-05-18 16:00,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+9944,Serie A,2018/19,Sassuolo,Roma,2019-05-18 18:30,2019-05-18,,unsicher,Versatz der Woche nicht belegt
+9937,Serie A,2018/19,Chievo,Sampdoria,2019-05-19 10:30,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9938,Serie A,2018/19,Empoli,Torino,2019-05-19 13:00,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9943,Serie A,2018/19,Parma Calcio 1913,Fiorentina,2019-05-19 13:00,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9942,Serie A,2018/19,AC Milan,Frosinone,2019-05-19 16:00,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9940,Serie A,2018/19,Juventus,Atalanta,2019-05-19 18:30,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9946,Serie A,2018/19,Napoli,Inter,2019-05-19 18:30,2019-05-19,,unsicher,Versatz der Woche nicht belegt
+9941,Serie A,2018/19,Lazio,Bologna,2019-05-20 18:30,2019-05-20,,unsicher,Versatz der Woche nicht belegt
+9948,Serie A,2018/19,Bologna,Napoli,2019-05-25 13:00,2019-05-25,,unsicher,Versatz der Woche nicht belegt
+9951,Serie A,2018/19,Frosinone,Chievo,2019-05-25 13:00,2019-05-25,,unsicher,Versatz der Woche nicht belegt
+9956,Serie A,2018/19,Torino,Lazio,2019-05-26 13:00,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9947,Serie A,2018/19,Atalanta,Sassuolo,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9949,Serie A,2018/19,Cagliari,Udinese,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9950,Serie A,2018/19,Fiorentina,Genoa,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9952,Serie A,2018/19,Inter,Empoli,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9953,Serie A,2018/19,Roma,Parma Calcio 1913,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9954,Serie A,2018/19,Sampdoria,Juventus,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+9955,Serie A,2018/19,SPAL 2013,AC Milan,2019-05-26 18:30,2019-05-26,,unsicher,Versatz der Woche nicht belegt
+13159,Serie A,2019/20,Brescia,Fiorentina,2019-10-21 20:00,2019-10-21,19:45,widerspruechlich,Understat und football-data weichen um 75 Minuten ab
+13212,Serie A,2019/20,Lecce,Cagliari,2019-11-25 15:00,2019-11-25,14:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+13345,Serie A,2019/20,Parma Calcio 1913,SPAL 2013,2020-03-08 12:45,2020-03-08,11:30,widerspruechlich,Understat und football-data weichen um 75 Minuten ab
+14128,Serie A,2020/21,Napoli,Genoa,2020-09-27 16:00,2020-09-27,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+15448,Serie A,2020/21,Genoa,Torino,2020-11-04 18:00,2020-11-04,16:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15524,Serie A,2020/21,Udinese,Atalanta,2021-01-20 16:00,2021-01-20,14:00,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15455,Serie A,2020/21,Juventus,Napoli,2021-04-07 18:45,2021-04-07,17:45,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15703,Serie A,2020/21,Inter,Sassuolo,2021-04-07 18:45,2021-04-07,17:45,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+15671,Serie A,2020/21,Lazio,Torino,2021-05-18 20:30,2021-05-18,19:30,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+16957,Serie A,2021/22,Empoli,Sassuolo,2022-01-09 13:30,2022-01-09,11:30,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+16946,Serie A,2021/22,Atalanta,Torino,2022-04-27 20:15,2022-04-27,19:15,widerspruechlich,Understat und football-data weichen um 120 Minuten ab
+18897,Serie A,2022/23,Napoli,Salernitana,2023-04-30 14:00,2023-04-30,14:00,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+22424,Serie A,2023/24,Inter,Frosinone,2023-11-12 20:45,2023-11-12,19:45,widerspruechlich,Understat und football-data weichen um 60 Minuten ab
+22443,Serie A,2023/24,Monza,Juventus,2023-12-01 18:45,2023-12-01,19:45,widerspruechlich,Understat und football-data weichen um -60 Minuten ab
+22621,Serie A,2023/24,Udinese,Roma,2024-04-14 16:00,2024-04-25,19:00,widerspruechlich,Datum weicht vom football-data-Datum ab
+22666,Serie A,2023/24,Fiorentina,Napoli,2024-05-17 16:00,2024-05-17,19:45,widerspruechlich,Understat und football-data weichen um -165 Minuten ab
+22669,Serie A,2023/24,Sassuolo,Cagliari,2024-05-19 16:00,2024-05-19,11:30,widerspruechlich,Understat und football-data weichen um 330 Minuten ab
+22670,Serie A,2023/24,Udinese,Empoli,2024-05-19 16:00,2024-05-19,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+22671,Serie A,2023/24,Monza,Frosinone,2024-05-19 16:00,2024-05-19,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+22676,Serie A,2023/24,Cagliari,Fiorentina,2024-05-24 16:00,2024-05-23,19:45,widerspruechlich,Datum weicht vom football-data-Datum ab
+27450,Serie A,2024/25,Torino,Como,2024-10-25 18:30,2024-10-25,19:45,widerspruechlich,Understat und football-data weichen um -15 Minuten ab
+27472,Serie A,2024/25,Genoa,Como,2024-11-07 20:00,2024-11-07,19:45,widerspruechlich,Understat und football-data weichen um 15 Minuten ab
+27483,Serie A,2024/25,Empoli,Udinese,2024-11-25 17:00,2024-11-25,17:30,widerspruechlich,Understat und football-data weichen um -30 Minuten ab
+27497,Serie A,2024/25,Fiorentina,Inter,2025-02-06 19:30,2025-02-06,17:00,widerspruechlich,Understat und football-data weichen um 150 Minuten ab
+27592,Serie A,2024/25,Como,Juventus,2025-02-07 17:00,2025-02-07,19:45,widerspruechlich,Understat und football-data weichen um -165 Minuten ab
+27595,Serie A,2024/25,Verona,Atalanta,2025-02-08 17:00,2025-02-08,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+27599,Serie A,2024/25,Torino,Genoa,2025-02-08 17:00,2025-02-08,19:45,widerspruechlich,Understat und football-data weichen um -165 Minuten ab
+27593,Serie A,2024/25,Cagliari,Parma Calcio 1913,2025-02-09 17:00,2025-02-09,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+27600,Serie A,2024/25,Venezia,Roma,2025-02-09 17:00,2025-02-09,11:30,widerspruechlich,Understat und football-data weichen um 330 Minuten ab
+27601,Serie A,2024/25,Lazio,Monza,2025-02-09 17:00,2025-02-09,14:00,widerspruechlich,Understat und football-data weichen um 180 Minuten ab
+27724,Serie A,2024/25,Genoa,Atalanta,2025-05-18 13:00,2025-05-17,19:45,widerspruechlich,Datum weicht vom football-data-Datum ab
+30206,Serie A,2025/26,Como,Parma Calcio 1913,2026-05-17 10:30,2026-05-17,11:00,widerspruechlich,"Gruppe: Understat-Zeit auf üblichem Termin, football-data-Zeit nicht"
+30207,Serie A,2025/26,Genoa,AC Milan,2026-05-17 10:30,2026-05-17,11:00,widerspruechlich,"Gruppe: Understat-Zeit auf üblichem Termin, football-data-Zeit nicht"
+30209,Serie A,2025/26,Juventus,Fiorentina,2026-05-17 10:30,2026-05-17,11:00,widerspruechlich,"Gruppe: Understat-Zeit auf üblichem Termin, football-data-Zeit nicht"
+30210,Serie A,2025/26,Pisa,Napoli,2026-05-17 10:30,2026-05-17,11:00,widerspruechlich,"Gruppe: Understat-Zeit auf üblichem Termin, football-data-Zeit nicht"
+30211,Serie A,2025/26,Roma,Lazio,2026-05-17 10:30,2026-05-17,11:00,widerspruechlich,"Gruppe: Understat-Zeit auf üblichem Termin, football-data-Zeit nicht"

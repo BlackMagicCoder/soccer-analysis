@@ -60,7 +60,9 @@ def test_payloads(client):
     assert payload["n"] == 800
     assert payload["teams"] == sorted(payload["teams"])
     cols = payload["columns"]
-    assert len(cols) == 26
+    assert len(cols) == 33
+    assert payload["datenstand"] == "v1"
+    assert set(cols["kickoff_class"]) == {None} and set(cols["w_temp_v2"]) == {None}
     assert all(len(v) == 800 for v in cols.values())
     assert None in cols["home_ppda"] and None in cols["w_temp_diff_away"]
     assert all(len(d) == 16 for d in cols["date"])

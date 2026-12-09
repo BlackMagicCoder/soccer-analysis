@@ -23,9 +23,12 @@ Object.assign(columns, {
   home_goals: [2, 1, 0, 3],
   away_goals: [0, 1, 1, 2],
   w_temp: [null, 10, 20, 30],
+  kickoff_utc: ["2014-08-01T14:00", null, "2016-08-01T13:00", "2016-09-01T13:00"],
+  kickoff_class: ["versatz-korrigiert", "fehlend", "bestaetigt", "football-data"],
 });
 const response: MatchesResponse = {
   data_version: 1,
+  datenstand: "v2",
   n: 4,
   teams: ["A", "B"],
   columns,
@@ -35,8 +38,28 @@ const f = {
   seasonFrom: 2014,
   seasonTo: 2016,
   ghost: "include" as const,
+  weather: "all" as const,
 };
 describe("dataset", () => {
+  it("decodes kickoff in UTC and its class without inventing missing times", () => {
+    const d = decodeMatches(response);
+    expect(d.datenstand).toBe("v2");
+    expect(d.columns.kickoff[0]).toBe(Date.UTC(2014, 7, 1, 14));
+    expect(d.columns.kickoff[1]).toBeNaN();
+    expect([...d.columns.kclass]).toEqual([3, 6, 1, 2]);
+  });
+  it("selects the weather basis: all or only kickoffs established per match", () => {
+    const d = decodeMatches(response);
+    expect([...selectRows(d, f)]).toEqual([0, 1, 2, 3]);
+    expect([...selectRows(d, { ...f, weather: "verified" })]).toEqual([2, 3]);
+  });
+  it("treats a v1 response as unclassified, not as missing kickoff", () => {
+    const { kickoff_utc: _a, kickoff_class: _b, ...v1 } = columns;
+    const d = decodeMatches({ ...response, datenstand: "v1", columns: v1 as MatchesResponse["columns"] });
+    expect(d.datenstand).toBe("v1");
+    expect([...d.columns.kclass]).toEqual([0, 0, 0, 0]);
+    expect([...selectRows(d, { ...f, weather: "verified" })]).toEqual([]);
+  });
   it("decodes types, nulls and dates", () => {
     const d = decodeMatches(response);
     expect(d.columns.w_temp).toBeInstanceOf(Float64Array);

@@ -1,10 +1,11 @@
 import type { Filter, MetaResponse } from "../api/types";
-export type { Filter, GhostMode } from "../api/types";
+export type { Filter, GhostMode, WeatherMode } from "../api/types";
 export const defaults = (m: MetaResponse): Filter => ({
   leagues: m.leagues.map((l) => l.id).sort((a, b) => a - b),
   seasonFrom: Math.min(...m.seasons),
   seasonTo: Math.max(...m.seasons),
   ghost: "include",
+  weather: "all",
 });
 export function parseFilter(search: string, m: MetaResponse): Filter {
   const p = new URLSearchParams(search),
@@ -34,6 +35,7 @@ export function parseFilter(search: string, m: MetaResponse): Filter {
         : p.get("geister") === "nur"
           ? "only"
           : "include",
+    weather: p.get("wetter") === "belegt" ? "verified" : "all",
   };
 }
 export function serializeFilter(f: Filter, m: MetaResponse): string {
@@ -45,10 +47,11 @@ export function serializeFilter(f: Filter, m: MetaResponse): string {
   if (f.seasonTo !== d.seasonTo) p.set("bis", String(f.seasonTo));
   if (f.ghost !== "include")
     p.set("geister", f.ghost === "only" ? "nur" : "ohne");
+  if (f.weather === "verified") p.set("wetter", "belegt");
   return p.size ? "?" + p.toString().replace(/%2C/g, ",") : "";
 }
 export const filterKey = (f: Filter) =>
-  `${[...f.leagues].sort((a, b) => a - b).join(",")}|${f.seasonFrom}|${f.seasonTo}|${f.ghost}`;
+  `${[...f.leagues].sort((a, b) => a - b).join(",")}|${f.seasonFrom}|${f.seasonTo}|${f.ghost}|${f.weather}`;
 export const toModelsQuery = (f: Filter) =>
   "?" +
   new URLSearchParams({
@@ -60,13 +63,23 @@ export const toModelsQuery = (f: Filter) =>
 let meta: MetaResponse;
 let current: Filter;
 let useGhost = true;
+let useWeather = true;
+/** Seiten ohne eigenen Geister- oder Wetterschalter ignorieren den Wert, lassen ihn aber in der URL stehen. */
+function neutralize(f: Filter) {
+  if (!useGhost) f.ghost = "include";
+  if (!useWeather) f.weather = "all";
+  return f;
+}
+function ownKeys() {
+  return FILTER_KEYS.filter((k) => (k !== "geister" || useGhost) && (k !== "wetter" || useWeather));
+}
 function writeFilters() {
   const query = new URLSearchParams(serializeFilter(current, meta));
-  if (!useGhost) query.delete("geister");
-  writeQuery(query.toString(), useGhost ? FILTER_KEYS : FILTER_KEYS.filter(k => k !== "geister"));
+  for (const k of FILTER_KEYS) if (!ownKeys().includes(k)) query.delete(k);
+  writeQuery(query.toString(), ownKeys());
 }
 const listeners = new Set<(f: Filter) => void>();
-const FILTER_KEYS = ["l", "von", "bis", "geister"];
+const FILTER_KEYS = ["l", "von", "bis", "geister", "wetter"];
 /** Writes the filter into the URL while keeping other parameters (e.g. the cross-filter selection). */
 export function writeQuery(own: string, ownKeys: string[]) {
   const next = new URLSearchParams(own.replace(/^\?/, ""));
@@ -76,11 +89,11 @@ export function writeQuery(own: string, ownKeys: string[]) {
   const q = next.toString().replace(/%2C/g, ",").replace(/%7C/g, "|");
   history.replaceState(null, "", location.pathname + (q ? "?" + q : "") + location.hash);
 }
-export function initializeFilters(m: MetaResponse, options: {ghost?: boolean} = {}) {
+export function initializeFilters(m: MetaResponse, options: {ghost?: boolean; weather?: boolean} = {}) {
   meta = m;
   useGhost = options.ghost !== false;
-  current = parseFilter(location.search, m);
-  if (!useGhost) current.ghost = "include";
+  useWeather = options.weather !== false;
+  current = neutralize(parseFilter(location.search, m));
   writeFilters();
 }
 export function getFilter(): Filter {
@@ -89,8 +102,7 @@ export function getFilter(): Filter {
 export function setFilter(patch: Partial<Filter>) {
   const next = { ...current, ...patch };
   if (!next.leagues.length) next.leagues = defaults(meta).leagues;
-  current = parseFilter(serializeFilter(next, meta), meta);
-  if (!useGhost) current.ghost = "include";
+  current = neutralize(parseFilter(serializeFilter(next, meta), meta));
   writeFilters();
   listeners.forEach((l) => l(getFilter()));
 }
@@ -101,8 +113,7 @@ export function subscribe(listener: (f: Filter) => void) {
 if (typeof window !== "undefined")
   window.addEventListener("popstate", () => {
     if (meta) {
-      current = parseFilter(location.search, meta);
-      if (!useGhost) current.ghost = "include";
+      current = neutralize(parseFilter(location.search, meta));
       listeners.forEach((l) => l(getFilter()));
     }
   });

@@ -6,8 +6,8 @@ import {
   setFilter,
   subscribe,
 } from "../state/filters";
-import { seasonLabel } from "./format";
-export function filterbar(meta: MetaResponse, options: {ghost?: boolean} = {}) {
+import { number, seasonLabel } from "./format";
+export function filterbar(meta: MetaResponse, options: {ghost?: boolean; weather?: boolean} = {}) {
   const bar = document.createElement("div");
   bar.className = "filterbar";
   bar.setAttribute("aria-label", "Daten filtern");
@@ -85,6 +85,28 @@ export function filterbar(meta: MetaResponse, options: {ghost?: boolean} = {}) {
     ghostButtons.set(value, b);
     segments.append(b);
   }
+  // Wetterbasis: Zahlen kommen aus der API (/api/meta), nicht aus dem Frontend.
+  const weather = document.createElement("fieldset");
+  weather.innerHTML = "<legend>Wetterbasis</legend>";
+  const weatherSegments = document.createElement("div");
+  weatherSegments.className = "controls";
+  const counts = meta.weather_counts;
+  const weatherButtons = new Map<Filter["weather"], HTMLButtonElement>();
+  for (const [value, label] of [
+    ["all", `alle Spiele mit Wetter${counts ? ` (${number(counts.all)})` : ""}`],
+    ["verified", `nur je Spiel belegte Uhrzeit${counts ? ` (${number(counts.verified)})` : ""}`],
+  ] as const) {
+    const b = button(label, () => setFilter({ weather: value }));
+    b.disabled = !counts;
+    weatherButtons.set(value, b);
+    weatherSegments.append(b);
+  }
+  const weatherHint = document.createElement("p");
+  weatherHint.className = "pane-hint";
+  weatherHint.textContent = counts
+    ? "„Alle“ umfasst auch abgeleitete Anstoßzeiten (2014/15–2018/19, nicht je Spiel geprüft). Spiele ohne belegbare Uhrzeit haben nie Wetter."
+    : "Datenstand v2 ist nicht geladen; die Herkunft der Anstoßzeit ist unbekannt.";
+  weather.append(weatherSegments, weatherHint);
   const reset = button("Zurücksetzen", () => setFilter(defaults(meta)));
   const count = document.createElement("output");
   count.className = "filter-count";
@@ -92,6 +114,7 @@ export function filterbar(meta: MetaResponse, options: {ghost?: boolean} = {}) {
   count.textContent = "Spiele werden geladen …";
   bar.append(leagues, seasons);
   if (options.ghost !== false) bar.append(ghosts);
+  if (options.weather) bar.append(weather);
   bar.append(reset, count);
   const update = (f: Filter) => {
     buttons.forEach((b, id) =>
@@ -103,6 +126,9 @@ export function filterbar(meta: MetaResponse, options: {ghost?: boolean} = {}) {
     );
     ghostButtons.forEach((b, key) =>
       b.setAttribute("aria-pressed", String(key === f.ghost)),
+    );
+    weatherButtons.forEach((b, key) =>
+      b.setAttribute("aria-pressed", String(key === f.weather)),
     );
     from.value = String(f.seasonFrom);
     to.value = String(f.seasonTo);

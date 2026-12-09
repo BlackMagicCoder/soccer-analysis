@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => ({
     rollupOptions: {
       input: [
         "index.html",
-        "spieldaten.html", "stadien.html", "wetter.html", "verknuepft.html",
+        "spieldaten.html", "stadien.html", "wetter.html", "datenqualitaet.html", "verknuepft.html",
         "daten.html",
         "wetter-geo.html",
         "zeitverlauf.html",

@@ -19,3 +19,6 @@ node_modules/
 web/dist/
 
 .idea/
+
+# Lokale Arbeitsunterlagen (Notizen, Backlog, Logs)
+/Lokal/

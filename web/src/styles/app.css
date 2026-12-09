@@ -483,6 +483,8 @@
 }
 
 .workspace.without-pane { grid-template-columns: minmax(0, 1fr); }
+.pagetabs { scrollbar-width: none; }
+.pagetabs::-webkit-scrollbar { display: none; }
 .tab-group { font-size: 10px; padding: 0 8px; align-self: center; white-space: nowrap; text-transform: none; }
 .source-flow { display: flex; align-items: center; gap: 12px; }
 .flow-sources { display: grid; gap: 8px; flex: 1; }

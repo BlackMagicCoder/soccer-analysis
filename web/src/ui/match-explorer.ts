@@ -6,6 +6,7 @@ import { sortRows, type SortDir } from "../data/explore";
 import { getSelection, setSelection } from "../state/selection";
 import { dataStatus } from "../ui/data-status";
 import { seasonLabel } from "../ui/format";
+import { classInfo, classOf, kickoffTime, tierInfo } from "../data/kickoff";
 import { el, type Ctx } from "../ui/layout";
 import { download, renderTable, tile } from "../ui/tile";
 import { wikidata } from "../views/common";
@@ -22,10 +23,11 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
   const d = ctx.dataset;
   const c = pure ? {...d.columns} : d.columns;
   if (pure) {
-    for (const key of ["travel_km","strdiff","w_temp","w_wind","w_precip_2h","w_temp_diff_away"] as const) c[key] = new Float64Array(d.n).fill(NaN);
-    for (const key of ["is_derby","ghost"] as const) c[key] = new Uint8Array(d.n).fill(255);
+    for (const key of ["travel_km","strdiff","w_temp","w_wind","w_precip_2h","w_temp_diff_away","w_temp_v2","w_wind_v2","w_precip_2h_v2","w_temp_diff_away_v2"] as const) c[key] = new Float64Array(d.n).fill(NaN);
+    for (const key of ["is_derby","ghost","goals_mismatch"] as const) c[key] = new Uint8Array(d.n).fill(255);
   }
-  const kickoff = (i: number) => new Date(c.date[i]).toISOString().slice(0, 16).replace("T", " ");
+  const understatTime = (i: number) => new Date(c.date[i]).toISOString().slice(0, 16).replace("T", " ");
+  const kickoff = (i: number) => (c.kclass[i] ? kickoffTime(c.kickoff[i]) : "Anstoßzeit nicht eingeordnet (Datenstand v2 fehlt)");
   const columns = options.columns ?? matchColumns(ctx);
   const visible = new Set(columns.filter((col) => col.initial).map((col) => col.key));
   let sortKey = "date", sortDir: SortDir = -1, page = 0, pageSize = 25, query = "";
@@ -61,7 +63,7 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
   toolbar.append(search, colsMenu, sizeLabel, exportBtn, info);
   const wrap = el("div", "table-wrap explorer-table");
   const pager = el("div", "pager");
-  if (!pure) table.body.append(el("p", "muted", "U = Understat · W = Wikidata · OM = Open-Meteo · B = berechnet"));
+  table.body.append(el("p", "muted", (pure ? "" : "U = Understat · W = Wikidata · OM = Open-Meteo (Wetter v2) · B = berechnet · ") + "A = Anstoßzeit in UTC laut Datenstand v2: belegt (je Spiel durch football-data.co.uk), abgeleitet (Versatz je Liga und Woche, nicht je Spiel geprüft) oder ohne Uhrzeit, dann ohne Wetter."));
   table.body.append(toolbar, wrap, pager);
 
   search.addEventListener("input", () => { query = search.value.trim().toLowerCase(); page = 0; refresh(); });
@@ -98,7 +100,7 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
         sortKey = col.key;
         refresh();
       });
-      if (!pure) { const origin = ["w_temp","w_wind","w_precip_2h"].includes(col.key) ? ["OM","Open-Meteo"] : ["travel_km","is_derby","ghost","strdiff","w_temp_diff_away"].includes(col.key) ? ["B","berechnet"] : ["venue","city","lat","lon","wikidata"].includes(col.key) ? ["W","Wikidata"] : ["U","Understat"]; const badge = el("small", "", ` ${origin[0]}`); badge.title = origin[1]; b.append(badge); }
+      if (!pure || col.key.startsWith("kickoff")) { const origin = col.key.startsWith("kickoff") ? ["A","Anstoßzeit laut Datenstand v2"] : ["w_temp","w_wind","w_precip_2h","w_temp_v2","w_wind_v2","w_precip_2h_v2"].includes(col.key) ? ["OM","Open-Meteo"] : ["travel_km","is_derby","ghost","strdiff","w_temp_diff_away","w_temp_diff_away_v2"].includes(col.key) ? ["B","berechnet"] : ["venue","city","lat","lon","wikidata"].includes(col.key) ? ["W","Wikidata"] : ["U","Understat"]; const badge = el("small", "", ` ${origin[0]}`); badge.title = origin[1]; b.append(badge); }
       th.append(b);
       head.append(th);
     }
@@ -151,13 +153,14 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
   function openDetail(i: number) {
     lastFocus = document.activeElement as HTMLElement;
     const home = d.teams[c.home_team[i]], away = d.teams[c.away_team[i]];
+    const klass = classOf(c.kclass[i]);
     const head = el("div", "drawer-head");
     const h = el("h2", "", `${home} ${c.home_goals[i]} : ${c.away_goals[i]} ${away}`);
     const close = el("button", "", "Schließen");
     close.type = "button";
     close.addEventListener("click", closeDetail);
     head.append(h, close);
-    const sub = el("p", "drawer-sub", `${ctx.leagueName(c.league[i])} · Saison ${seasonLabel(c.season[i])} · ${kickoff(i)} UTC`);
+    const sub = el("p", "drawer-sub", `${ctx.leagueName(c.league[i])} · Saison ${seasonLabel(c.season[i])} · Anstoß ${kickoff(i)}`);
     const group = (title: string, badge: string, rows: [string, string | Node][]) => {
       const g = el("section", "detail-group");
       const gh = el("h3", "", title);
@@ -196,23 +199,33 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
       sub,
       group("Spiel", "Understat", [
         ["Spiel-ID", understat],
-        ["Tore", `${c.home_goals[i]} : ${c.away_goals[i]}`],
+        ["Tore", `${c.home_goals[i]} : ${c.away_goals[i]}` + (c.goals_mismatch[i] === 1 ? " (football-data.co.uk nennt ein anderes Ergebnis; vermutlich nachträglich gewertet, nicht gegen eine Primärquelle geprüft – siehe Datenqualität)" : "")],
         ["Punkte", `${c.home_points[i]} : ${c.away_points[i]}`],
         ["xG", `${pair(c.home_xg)} : ${pair(c.away_xg)}`],
         ["xPTS", `${pair(c.home_xpts)} : ${pair(c.away_xpts)}`],
         ["PPDA", `${pair(c.home_ppda)} : ${pair(c.away_ppda)}`],
         ["Deep Completions", `${pair(c.home_deep, 0)} : ${pair(c.away_deep, 0)}`],
       ]),
+      group("Anstoßzeit", "berechnet", [
+        ["Anstoß (UTC)", kickoff(i)],
+        ["Herkunft", klass ? `${tierInfo[classInfo[klass].tier].label} – ${classInfo[klass].label}` : tierInfo.offen.label],
+        ["Erläuterung", klass ? classInfo[klass].text : "Ohne Datenstand v2 ist die Uhrzeit nicht eingeordnet."],
+        ["Laut Understat", understatTime(i) + " (Zeitzone je Saison verschieden)"],
+      ]),
       group("Spielorte", "Wikidata", [["Heimstadion", place(home)], ["Heimatstadion Gast", place(away)]]),
-      group("Wetter am Spielort", "Open-Meteo", [
-        ["Temperatur", f(c.w_temp, 1, " °C")],
-        ["Wind", f(c.w_wind, 1, " km/h")],
-        ["Niederschlag (2 h)", f(c.w_precip_2h, 1, " mm")],
+      group("Wetter am Spielort", "Open-Meteo", Number.isFinite(c.kickoff[i]) ? [
+        ["Temperatur", f(c.w_temp_v2, 1, " °C")],
+        ["Wind", f(c.w_wind_v2, 1, " km/h")],
+        ["Niederschlag (2 h)", f(c.w_precip_2h_v2, 1, " mm")],
+        ["Zum Vergleich v1", `${f(c.w_temp, 1, " °C")} · ${f(c.w_wind, 1, " km/h")} · ${f(c.w_precip_2h, 1, " mm")} (alte Uhrzeit, nicht maßgeblich)`],
+      ] : [
+        ["Wetter", klass ? "kein Wert: ohne belegbare Uhrzeit wird kein Wetter zugeordnet" : "nicht eingeordnet (Datenstand v2 fehlt)"],
+        ["Zum Vergleich v1", `${f(c.w_temp, 1, " °C")} · ${f(c.w_wind, 1, " km/h")} · ${f(c.w_precip_2h, 1, " mm")} (zu einer nicht belegten Uhrzeit, nicht verwendet)`],
       ]),
       group("Abgeleitet", "berechnet", [
         ["Reisedistanz", f(c.travel_km, 0, " km") + " Luftlinie"],
         ["Derby (< 30 km)", c.is_derby[i] === 255 ? "—" : c.is_derby[i] ? "ja" : "nein"],
-        ["Temperaturdifferenz", f(c.w_temp_diff_away, 1, " °C") + " (Herkunft im Startbestand ungeklärt)"],
+        ["Temperaturdifferenz", f(c.w_temp_diff_away_v2, 1, " °C") + " (v2: Heimstadion minus Heimatstadion des Gastes, gleiche UTC-Stunde)"],
         ["Geisterspielzeitraum", c.ghost[i] ? "ja" : "nein"],
         ["Teamstärke-Differenz", f(c.strdiff, 2)],
       ]),
@@ -293,9 +306,10 @@ export default function explorer(ctx: Ctx, options: {source?: "understat" | "ver
 
     const n = rows.length;
     const catalogRows = fields.filter(fi => !pure || options.columns?.some(c=>c.key===fi.field)).map((fi) => {
-      const col = (c as Record<string, ArrayLike<number>>)[fi.field];
+      const col = fi.field === "kickoff_utc" ? c.kickoff : fi.field === "kickoff_class" ? null : (c as Record<string, ArrayLike<number>>)[fi.field];
       let missing = 0;
-      if (col) for (const i of rows) { const v = col[i]; if (v === 255 && (fi.field === "is_derby" || fi.field === "ghost")) missing++; else if (Number.isNaN(v)) missing++; }
+      if (fi.field === "kickoff_class") for (const i of rows) { if (!c.kclass[i]) missing++; }
+      if (col) for (const i of rows) { const v = col[i]; if (v === 255 && (fi.field === "is_derby" || fi.field === "ghost" || fi.field === "goals_mismatch")) missing++; else if (Number.isNaN(v)) missing++; }
       return [fi.field, fi.description, fi.unit, fi.origin, n ? Number(((missing / n) * 100).toFixed(1)) : null] as (string | number | null)[];
     });
     const data = { headers: ["Feld", "Bedeutung", "Einheit", "Herkunft", "Fehlend %"], rows: catalogRows };
