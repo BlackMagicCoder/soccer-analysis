@@ -91,12 +91,48 @@ export function mountChart(el: HTMLElement): ECharts {
 }
 
 let registered = false;
-/** Natural-Earth-Ländergrenzen (world-atlas, gemeinfrei), lokal gebündelt – kein externer Kartendienst. */
+/** Kartenausschnitt [West, Süd, Ost, Nord] in Grad. */
+const EUROPE = [-28, 28, 48, 73];
+type Ring = number[][];
+type Geometry = { type: "Polygon"; coordinates: Ring[] } | { type: "MultiPolygon"; coordinates: Ring[][] };
+/**
+ * Natural-Earth-Ländergrenzen (world-atlas, gemeinfrei), lokal gebündelt – kein externer Kartendienst.
+ * Die Weltkarte wird auf Europa zugeschnitten: Flächen außerhalb des Ausschnitts entfallen, hinausragende
+ * werden am Rand gekappt. Sonst ziehen Flächen über die Datumsgrenze (Russland, Fidschi) Streifen durchs Bild.
+ */
 export function ensureEuropeMap() {
   if (registered) return;
   const topo = world as unknown as Parameters<typeof feature>[0] & { objects: { countries: never } };
-  const geo = feature(topo, topo.objects.countries) as unknown as { features: { properties: { name: string } }[] };
-  echarts.registerMap("europe", geo as never);
+  const geo = feature(topo, topo.objects.countries) as unknown as { features: { geometry: Geometry | null }[] };
+  const [west, south, east, north] = EUROPE;
+  // Ringe über die Datumsgrenze springen von +180° auf −180°; die Längen werden erst fortlaufend gemacht.
+  const unwrap = (ring: Ring) => {
+    let shift = 0;
+    return ring.map(([x, y], i) => {
+      if (i) { const d = x - ring[i - 1][0]; if (d > 180) shift -= 360; else if (d < -180) shift += 360; }
+      return [x + shift, y];
+    });
+  };
+  // Sutherland-Hodgman: Ring nacheinander an den vier Kanten des Ausschnitts abschneiden.
+  const edges: [0 | 1, number, 1 | -1][] = [[0, west, 1], [0, east, -1], [1, south, 1], [1, north, -1]];
+  const clipRing = (ring: Ring) => edges.reduce((points, [axis, limit, sign]) => {
+    const keep = (p: number[]) => (p[axis] - limit) * sign >= 0;
+    return points.flatMap((p, i) => {
+      const q = points[(i + points.length - 1) % points.length];
+      if (keep(p) === keep(q)) return keep(p) ? [p] : [];
+      const t = (limit - q[axis]) / (p[axis] - q[axis]);
+      const cut = [q[0] + t * (p[0] - q[0]), q[1] + t * (p[1] - q[1])];
+      return keep(p) ? [cut, p] : [cut];
+    });
+  }, unwrap(ring));
+  const clip = (polygon: Ring[]) => polygon.map(clipRing).filter(ring => ring.length >= 3).map(ring => [...ring, ring[0]]);
+  const features = geo.features.flatMap(f => {
+    if (!f.geometry) return [];
+    const polygons = (f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates)
+      .filter(polygon => clipRing(polygon[0]).length >= 3).map(clip);
+    return polygons.length ? [{ ...f, geometry: { type: "MultiPolygon", coordinates: polygons } }] : [];
+  });
+  echarts.registerMap("europe", { type: "FeatureCollection", features } as never);
   registered = true;
 }
 

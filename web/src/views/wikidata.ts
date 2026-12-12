@@ -20,7 +20,7 @@ export default function wikidata(ctx: Ctx) {
                 data: {
                     index: number;
                 };
-            }).data; const r = rows[s.index]; return `${r.team}\n${r.venue}, ${r.city}\n${r.lat}, ${r.lon}\n${r.wikidata ?? "Keine Wikidata-ID"}`; } }, geo: { map: "europe", roam: true, center: [3.5, 46.5], zoom: 6, scaleLimit: { min: 2, max: 40 }, itemStyle: { areaColor: "#e4e8dd", borderColor: "#aeb7a8" } }, series: [{ type: "scatter", coordinateSystem: "geo", symbolSize: 8, itemStyle: { color: "#8a3b33" }, data: rows.flatMap((s, i) => Number.isFinite(s.lat) && Number.isFinite(s.lon) ? [{ name: s.team, value: [s.lon, s.lat], index: i }] : []) }] }));
+            }).data; const r = rows[s.index]; return `${r.team}\n${r.venue}, ${r.city}\n${r.lat}, ${r.lon}\n${r.wikidata ?? "Keine Wikidata-ID"}`; } }, geo: { map: "europe", roam: true, center: [4, 46.5], zoom: 2, scaleLimit: { min: 1, max: 40 }, itemStyle: { areaColor: "#e4e8dd", borderColor: "#aeb7a8" } }, series: [{ type: "scatter", coordinateSystem: "geo", symbolSize: 8, itemStyle: { color: "#8a3b33" }, data: rows.flatMap((s, i) => Number.isFinite(s.lat) && Number.isFinite(s.lon) ? [{ name: s.team, value: [s.lon, s.lat], index: i }] : []) }] }));
     map.chart!.on("click", p => table.select(p.name));
     map.setTable(() => ({ headers: ["Team", "Stadion", "Breite", "Länge"], rows: rows.map(s => [s.team, s.venue, s.lat, s.lon]) }));
     const shared = tile({ title: "Gemeinsam genutzte Stadien", span: "third", source: "wikidata", describe: { field: "team, venue, wikidata", view: "Tabelle" } });
