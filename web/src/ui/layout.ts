@@ -15,13 +15,13 @@ import { clearSelection, getSelection, initializeSelection, setSelection, subscr
 import { filterbar } from "./filterbar";
 import { date, number } from "./format";
 
-export const pages = [["index", "Übersicht"], ["spieldaten", "Spieldaten"], ["stadien", "Stadien"], ["wetter", "Wetter"], ["datenqualitaet", "Datenqualität"], ["verknuepft", "Verknüpfte Daten"], ["fragen", "Fragen"], ["zusammenfassung", "Zusammenfassung"]] as const;
+export const pages = [["index", "Übersicht"], ["spieldaten", "Spieldaten"], ["stadien", "Stadien"], ["wetter", "Wetter"], ["datenqualitaet", "Datenqualität"], ["verknuepft", "Verknüpfte Daten"], ["fragen", "Fragen"], ["zusammenfassung", "Zusammenfassung"], ["auswertung", "Auswertung Zeit"]] as const;
 // Die Auswertungsseiten bleiben gebaut und per Adresse erreichbar, erscheinen aber nicht in der Navigation,
 // bis die Gruppe sie freigibt. Der statische Export (scripts/export_static.py) lässt sie ganz weg.
 export const hiddenPages: ReadonlySet<string> = new Set(["verknuepft", "fragen", "zusammenfassung"]);
-const intros: Record<string,string> = {index:"Die drei Datenquellen und ihre Inhalte.",spieldaten:"Spielstatistiken aus Understat.",stadien:"Stadion-Stammdaten aus Wikidata.",wetter:"Wetterabfragen nach Ort und belegter Anstoßzeit (Datenstand v2).",datenqualitaet:"Was geprüft wurde, womit, mit welchem Ergebnis und mit welchen Grenzen.",verknuepft:"Verknüpfte Quellen und berechnete Felder.",fragen:"Zwölf Fragen für die spätere Auswertung.",zusammenfassung:"Stand der Datenbasis und Auswertung.",charts:"Technische Diagramm-Bausteine."};
+const intros: Record<string,string> = {index:"Die drei Datenquellen und ihre Inhalte.",spieldaten:"Spielstatistiken aus Understat.",stadien:"Stadion-Stammdaten aus Wikidata.",wetter:"Wetterabfragen nach Ort und belegter Anstoßzeit (Datenstand v2).",datenqualitaet:"Was geprüft wurde, womit, mit welchem Ergebnis und mit welchen Grenzen.",verknuepft:"Verknüpfte Quellen und berechnete Felder.",fragen:"Zwölf Fragen für die spätere Auswertung.",zusammenfassung:"Stand der Datenbasis und Auswertung.",auswertung:"Vier Fragen dazu, wie sich der Fußball über zwölf Saisons verändert hat.",charts:"Technische Diagramm-Bausteine."};
 export const pageConfig: Record<string, {data: "sources" | "understat" | "wikidata" | "weather" | "linked" | "quality" | "none"; filters: boolean; ghost?: boolean; weather?: boolean; badge?: string; badgeClass?: string}> = {
- index:{data:"sources",filters:false},spieldaten:{data:"understat",filters:true,ghost:false,badge:"Quelle: Understat",badgeClass:"understat"},stadien:{data:"wikidata",filters:false,badge:"Quelle: Wikidata",badgeClass:"wikidata"},wetter:{data:"weather",filters:true,ghost:false,weather:true,badge:"Quelle: Open-Meteo",badgeClass:"openmeteo"},datenqualitaet:{data:"quality",filters:false,badge:"Gegenprüfung: football-data.co.uk, Open-Meteo",badgeClass:"berechnet"},verknuepft:{data:"linked",filters:true,weather:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"},fragen:{data:"none",filters:false},zusammenfassung:{data:"none",filters:false},charts:{data:"linked",filters:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"}
+ index:{data:"sources",filters:false},spieldaten:{data:"understat",filters:true,ghost:false,badge:"Quelle: Understat",badgeClass:"understat"},stadien:{data:"wikidata",filters:false,badge:"Quelle: Wikidata",badgeClass:"wikidata"},wetter:{data:"weather",filters:true,ghost:false,weather:true,badge:"Quelle: Open-Meteo",badgeClass:"openmeteo"},datenqualitaet:{data:"quality",filters:false,badge:"Gegenprüfung: football-data.co.uk, Open-Meteo",badgeClass:"berechnet"},verknuepft:{data:"linked",filters:true,weather:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"},fragen:{data:"none",filters:false},zusammenfassung:{data:"none",filters:false},auswertung:{data:"none",filters:false,badge:"Quellen: Understat, football-data.co.uk",badgeClass:"berechnet"},charts:{data:"linked",filters:true,badge:"Verknüpft aus mehreren Quellen",badgeClass:"berechnet"}
 };
 
 export interface Ctx {
@@ -50,6 +50,7 @@ const views: Record<string, () => Promise<{ default: View }>> = {
   verknuepft: () => import("../views/linked"),
   fragen: () => import("../views/questions"),
   zusammenfassung: () => import("../views/summary"),
+  auswertung: () => import("../views/auswertung"),
   charts: () => import("../views/workshop"),
 };
 

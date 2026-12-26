@@ -6,6 +6,7 @@ import {
   GeoComponent,
   GridComponent,
   LegendComponent,
+  MarkAreaComponent,
   MarkLineComponent,
   TooltipComponent,
 } from "echarts/components";
@@ -13,7 +14,7 @@ import { CanvasRenderer } from "echarts/renderers";
 import { feature } from "topojson-client";
 import world from "world-atlas/countries-110m.json";
 
-echarts.use([BarChart, LineChart, ScatterChart, AriaComponent, DataZoomComponent, GeoComponent, GridComponent, LegendComponent, MarkLineComponent, TooltipComponent, CanvasRenderer]);
+echarts.use([BarChart, LineChart, ScatterChart, AriaComponent, DataZoomComponent, GeoComponent, GridComponent, LegendComponent, MarkAreaComponent, MarkLineComponent, TooltipComponent, CanvasRenderer]);
 
 export type ECharts = echarts.ECharts;
 export type Option = echarts.EChartsCoreOption;

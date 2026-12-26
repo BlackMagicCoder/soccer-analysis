@@ -1,0 +1,1223 @@
+{
+ "n": 21589,
+ "blocks": [
+  {
+   "label": "14/15",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 44.96,
+   "awayWin": 29.08,
+   "xgDiff": 0.3746,
+   "yellowHome": 1.939,
+   "yellowAway": 2.214,
+   "yellowDiff": 0.2729,
+   "yellowCi": 0.07688
+  },
+  {
+   "label": "15/16",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 44.36,
+   "awayWin": 29.74,
+   "xgDiff": 0.3453,
+   "yellowHome": 1.956,
+   "yellowAway": 2.216,
+   "yellowDiff": 0.2601,
+   "yellowCi": 0.07772
+  },
+  {
+   "label": "16/17",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 48.69,
+   "awayWin": 28.26,
+   "xgDiff": 0.3668,
+   "yellowHome": 1.887,
+   "yellowAway": 2.138,
+   "yellowDiff": 0.2515,
+   "yellowCi": 0.07746
+  },
+  {
+   "label": "17/18",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 45.35,
+   "awayWin": 30.18,
+   "xgDiff": 0.3755,
+   "yellowHome": 1.821,
+   "yellowAway": 2.068,
+   "yellowDiff": 0.2464,
+   "yellowCi": 0.07913
+  },
+  {
+   "label": "18/19",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 44.74,
+   "awayWin": 29.41,
+   "xgDiff": 0.354,
+   "yellowHome": 1.891,
+   "yellowAway": 2.164,
+   "yellowDiff": 0.2733,
+   "yellowCi": 0.07824
+  },
+  {
+   "label": "19/20 mit Fans",
+   "ghost": false,
+   "n": 1317,
+   "homeWin": 44.95,
+   "awayWin": 30.45,
+   "xgDiff": 0.3153,
+   "yellowHome": 2.065,
+   "yellowAway": 2.344,
+   "yellowDiff": 0.2787,
+   "yellowCi": 0.09412
+  },
+  {
+   "label": "19/20 ohne Fans",
+   "ghost": true,
+   "n": 408,
+   "homeWin": 41.42,
+   "awayWin": 35.05,
+   "xgDiff": 0.1387,
+   "yellowHome": 2.093,
+   "yellowAway": 1.922,
+   "yellowDiff": -0.1716,
+   "yellowCi": 0.1578
+  },
+  {
+   "label": "20/21",
+   "ghost": true,
+   "n": 1826,
+   "homeWin": 39.87,
+   "awayWin": 34.67,
+   "xgDiff": 0.1723,
+   "yellowHome": 1.899,
+   "yellowAway": 1.956,
+   "yellowDiff": 0.05641,
+   "yellowCi": 0.07788
+  },
+  {
+   "label": "21/22",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 42.77,
+   "awayWin": 31.38,
+   "xgDiff": 0.284,
+   "yellowHome": 1.956,
+   "yellowAway": 2.211,
+   "yellowDiff": 0.2558,
+   "yellowCi": 0.07916
+  },
+  {
+   "label": "22/23",
+   "ghost": false,
+   "n": 1826,
+   "homeWin": 45.73,
+   "awayWin": 30.01,
+   "xgDiff": 0.3423,
+   "yellowHome": 1.922,
+   "yellowAway": 2.206,
+   "yellowDiff": 0.2842,
+   "yellowCi": 0.08268
+  },
+  {
+   "label": "23/24",
+   "ghost": false,
+   "n": 1752,
+   "homeWin": 43.09,
+   "awayWin": 30.48,
+   "xgDiff": 0.4172,
+   "yellowHome": 1.994,
+   "yellowAway": 2.285,
+   "yellowDiff": 0.2905,
+   "yellowCi": 0.08454
+  },
+  {
+   "label": "24/25",
+   "ghost": false,
+   "n": 1752,
+   "homeWin": 42.01,
+   "awayWin": 32.99,
+   "xgDiff": 0.2773,
+   "yellowHome": 1.887,
+   "yellowAway": 2.121,
+   "yellowDiff": 0.2336,
+   "yellowCi": 0.08282
+  },
+  {
+   "label": "25/26",
+   "ghost": false,
+   "n": 1752,
+   "homeWin": 44.01,
+   "awayWin": 30.54,
+   "xgDiff": 0.3784,
+   "yellowHome": 1.8,
+   "yellowAway": 2.091,
+   "yellowDiff": 0.2911,
+   "yellowCi": 0.08179
+  }
+ ],
+ "phases": {
+  "nach": {
+   "n": 8908,
+   "homeWin": 43.53,
+   "awayWin": 31.07,
+   "pointsDiff": 0.3738,
+   "xgDiff": 0.3394,
+   "yellowHome": 1.912,
+   "yellowAway": 2.183,
+   "yellowDiff": 0.271
+  },
+  "ohne": {
+   "n": 2234,
+   "homeWin": 40.15,
+   "awayWin": 34.74,
+   "pointsDiff": 0.1625,
+   "xgDiff": 0.1662,
+   "yellowHome": 1.935,
+   "yellowAway": 1.949,
+   "yellowDiff": 0.01477
+  },
+  "vor": {
+   "n": 10447,
+   "homeWin": 45.53,
+   "awayWin": 29.47,
+   "pointsDiff": 0.4819,
+   "xgDiff": 0.3572,
+   "yellowHome": 1.92,
+   "yellowAway": 2.183,
+   "yellowDiff": 0.2631
+  }
+ },
+ "effects": {
+  "homeWin": {
+   "nach": {
+    "b": 3.325,
+    "lo": 1.167,
+    "hi": 5.483,
+    "p": 0.002526
+   },
+   "vor": {
+    "b": 5.311,
+    "lo": 3.169,
+    "hi": 7.452,
+    "p": 1.168e-06
+   }
+  },
+  "yellowDiff": {
+   "nach": {
+    "b": 0.256,
+    "lo": 0.1659,
+    "hi": 0.3461,
+    "p": 2.549e-08
+   },
+   "vor": {
+    "b": 0.2476,
+    "lo": 0.1598,
+    "hi": 0.3355,
+    "p": 3.326e-08
+   }
+  },
+  "xgDiff": {
+   "nach": {
+    "b": 0.1713,
+    "lo": 0.1319,
+    "hi": 0.2107,
+    "p": 1.458e-17
+   },
+   "vor": {
+    "b": 0.1886,
+    "lo": 0.1501,
+    "hi": 0.2272,
+    "p": 8.412e-22
+   }
+  },
+  "homeWinAfterVsBefore": {
+   "b": -1.986,
+   "lo": -3.327,
+   "hi": -0.6445,
+   "p": 0.00371
+  },
+  "homeWinStrict": {
+   "nach": {
+    "b": 1.624,
+    "lo": -1.195,
+    "hi": 4.444,
+    "p": 0.2589
+   },
+   "vor": {
+    "b": 3.61,
+    "lo": 0.8021,
+    "hi": 6.418,
+    "p": 0.01174
+   }
+  },
+  "yellowDiffStrict": {
+   "nach": {
+    "b": 0.3052,
+    "lo": 0.2003,
+    "hi": 0.4101,
+    "p": 1.188e-08
+   },
+   "vor": {
+    "b": 0.2968,
+    "lo": 0.1943,
+    "hi": 0.3993,
+    "p": 1.37e-08
+   }
+  },
+  "yellowDiffControlled": {
+   "nach": {
+    "b": 0.1809,
+    "lo": 0.09826,
+    "hi": 0.2635,
+    "p": 1.776e-05
+   },
+   "vor": {
+    "b": 0.1573,
+    "lo": 0.0763,
+    "hi": 0.2383,
+    "p": 0.0001411
+   }
+  }
+ },
+ "strict": {
+  "n": 1281,
+  "homeWin": 41.84,
+  "yellowDiff": -0.03357
+ },
+ "leagues": [
+  {
+   "season": "14/15",
+   "league": 1,
+   "ppda": 9.755,
+   "xg": 2.543,
+   "goals": 2.566,
+   "shots": 25.91,
+   "fouls": 22.69
+  },
+  {
+   "season": "14/15",
+   "league": 2,
+   "ppda": 8.846,
+   "xg": 2.583,
+   "goals": 2.695,
+   "shots": 26.34,
+   "fouls": 30.33
+  },
+  {
+   "season": "14/15",
+   "league": 3,
+   "ppda": 8.127,
+   "xg": 2.624,
+   "goals": 2.755,
+   "shots": 26.02,
+   "fouls": 30.54
+  },
+  {
+   "season": "14/15",
+   "league": 4,
+   "ppda": 7.787,
+   "xg": 2.619,
+   "goals": 2.655,
+   "shots": 23.76,
+   "fouls": 28.44
+  },
+  {
+   "season": "14/15",
+   "league": 5,
+   "ppda": 8.653,
+   "xg": 2.376,
+   "goals": 2.492,
+   "shots": 22.82,
+   "fouls": 27.53
+  },
+  {
+   "season": "15/16",
+   "league": 1,
+   "ppda": 9.353,
+   "xg": 2.582,
+   "goals": 2.7,
+   "shots": 25.71,
+   "fouls": 21.52
+  },
+  {
+   "season": "15/16",
+   "league": 2,
+   "ppda": 8.352,
+   "xg": 2.517,
+   "goals": 2.576,
+   "shots": 25.8,
+   "fouls": 30.39
+  },
+  {
+   "season": "15/16",
+   "league": 3,
+   "ppda": 8.411,
+   "xg": 2.824,
+   "goals": 2.83,
+   "shots": 25.63,
+   "fouls": 29.05
+  },
+  {
+   "season": "15/16",
+   "league": 4,
+   "ppda": 7.941,
+   "xg": 2.762,
+   "goals": 2.745,
+   "shots": 23.76,
+   "fouls": 27.2
+  },
+  {
+   "season": "15/16",
+   "league": 5,
+   "ppda": 9.205,
+   "xg": 2.404,
+   "goals": 2.526,
+   "shots": 23.03,
+   "fouls": 26.71
+  },
+  {
+   "season": "16/17",
+   "league": 1,
+   "ppda": 9.931,
+   "xg": 2.588,
+   "goals": 2.8,
+   "shots": 25.5,
+   "fouls": 22.72
+  },
+  {
+   "season": "16/17",
+   "league": 2,
+   "ppda": 9.768,
+   "xg": 2.755,
+   "goals": 2.955,
+   "shots": 26.49,
+   "fouls": 27.93
+  },
+  {
+   "season": "16/17",
+   "league": 3,
+   "ppda": 8.541,
+   "xg": 2.754,
+   "goals": 2.866,
+   "shots": 24.9,
+   "fouls": 28.62
+  },
+  {
+   "season": "16/17",
+   "league": 4,
+   "ppda": 8.604,
+   "xg": 2.506,
+   "goals": 2.942,
+   "shots": 23.96,
+   "fouls": 27.89
+  },
+  {
+   "season": "16/17",
+   "league": 5,
+   "ppda": 9.889,
+   "xg": 2.54,
+   "goals": 2.616,
+   "shots": 24.03,
+   "fouls": 25.04
+  },
+  {
+   "season": "17/18",
+   "league": 1,
+   "ppda": 10.5,
+   "xg": 2.61,
+   "goals": 2.679,
+   "shots": 24.45,
+   "fouls": 20.7
+  },
+  {
+   "season": "17/18",
+   "league": 2,
+   "ppda": 10.55,
+   "xg": 2.565,
+   "goals": 2.676,
+   "shots": 25.58,
+   "fouls": 25.55
+  },
+  {
+   "season": "17/18",
+   "league": 3,
+   "ppda": 9.83,
+   "xg": 2.672,
+   "goals": 2.794,
+   "shots": 25.19,
+   "fouls": 26.72
+  },
+  {
+   "season": "17/18",
+   "league": 4,
+   "ppda": 9.067,
+   "xg": 2.751,
+   "goals": 2.695,
+   "shots": 24.0,
+   "fouls": 27.69
+  },
+  {
+   "season": "17/18",
+   "league": 5,
+   "ppda": 10.11,
+   "xg": 2.564,
+   "goals": 2.718,
+   "shots": 24.82,
+   "fouls": 26.14
+  },
+  {
+   "season": "18/19",
+   "league": 1,
+   "ppda": 11.21,
+   "xg": 2.856,
+   "goals": 2.821,
+   "shots": 25.28,
+   "fouls": 20.46
+  },
+  {
+   "season": "18/19",
+   "league": 2,
+   "ppda": 10.53,
+   "xg": 2.748,
+   "goals": 2.682,
+   "shots": 20.42,
+   "fouls": 26.1
+  },
+  {
+   "season": "18/19",
+   "league": 3,
+   "ppda": 11.16,
+   "xg": 3.185,
+   "goals": 3.18,
+   "shots": 26.85,
+   "fouls": 22.38
+  },
+  {
+   "season": "18/19",
+   "league": 4,
+   "ppda": 9.425,
+   "xg": 2.778,
+   "goals": 2.587,
+   "shots": 24.31,
+   "fouls": 27.08
+  },
+  {
+   "season": "18/19",
+   "league": 5,
+   "ppda": 10.25,
+   "xg": 2.551,
+   "goals": 2.558,
+   "shots": 24.67,
+   "fouls": 26.36
+  },
+  {
+   "season": "19/20",
+   "league": 1,
+   "ppda": 10.61,
+   "xg": 2.851,
+   "goals": 2.721,
+   "shots": 24.72,
+   "fouls": 21.47
+  },
+  {
+   "season": "19/20",
+   "league": 2,
+   "ppda": 10.38,
+   "xg": 2.991,
+   "goals": 3.037,
+   "shots": 21.15,
+   "fouls": 27.55
+  },
+  {
+   "season": "19/20",
+   "league": 3,
+   "ppda": 10.84,
+   "xg": 3.128,
+   "goals": 3.209,
+   "shots": 26.53,
+   "fouls": 23.37
+  },
+  {
+   "season": "19/20",
+   "league": 4,
+   "ppda": 9.272,
+   "xg": 2.56,
+   "goals": 2.479,
+   "shots": 22.6,
+   "fouls": 27.45
+  },
+  {
+   "season": "19/20",
+   "league": 5,
+   "ppda": 10.76,
+   "xg": 2.48,
+   "goals": 2.523,
+   "shots": 24.33,
+   "fouls": 26.0
+  },
+  {
+   "season": "20/21",
+   "league": 1,
+   "ppda": 11.62,
+   "xg": 2.735,
+   "goals": 2.695,
+   "shots": 24.18,
+   "fouls": 21.77
+  },
+  {
+   "season": "20/21",
+   "league": 2,
+   "ppda": 10.8,
+   "xg": 2.995,
+   "goals": 3.053,
+   "shots": 21.9,
+   "fouls": 27.5
+  },
+  {
+   "season": "20/21",
+   "league": 3,
+   "ppda": 11.29,
+   "xg": 2.86,
+   "goals": 3.033,
+   "shots": 24.65,
+   "fouls": 24.69
+  },
+  {
+   "season": "20/21",
+   "league": 4,
+   "ppda": 9.872,
+   "xg": 2.504,
+   "goals": 2.508,
+   "shots": 21.35,
+   "fouls": 26.49
+  },
+  {
+   "season": "20/21",
+   "league": 5,
+   "ppda": 11.43,
+   "xg": 2.658,
+   "goals": 2.761,
+   "shots": 23.42,
+   "fouls": 25.62
+  },
+  {
+   "season": "21/22",
+   "league": 1,
+   "ppda": 11.17,
+   "xg": 2.839,
+   "goals": 2.818,
+   "shots": 25.58,
+   "fouls": 20.21
+  },
+  {
+   "season": "21/22",
+   "league": 2,
+   "ppda": 10.21,
+   "xg": 2.875,
+   "goals": 2.866,
+   "shots": 25.88,
+   "fouls": 26.56
+  },
+  {
+   "season": "21/22",
+   "league": 3,
+   "ppda": 10.87,
+   "xg": 3.12,
+   "goals": 3.118,
+   "shots": 25.72,
+   "fouls": 23.77
+  },
+  {
+   "season": "21/22",
+   "league": 4,
+   "ppda": 9.672,
+   "xg": 2.631,
+   "goals": 2.503,
+   "shots": 23.55,
+   "fouls": 26.44
+  },
+  {
+   "season": "21/22",
+   "league": 5,
+   "ppda": 11.87,
+   "xg": 2.718,
+   "goals": 2.808,
+   "shots": 23.99,
+   "fouls": 23.32
+  },
+  {
+   "season": "22/23",
+   "league": 1,
+   "ppda": 11.52,
+   "xg": 2.965,
+   "goals": 2.853,
+   "shots": 25.26,
+   "fouls": 21.53
+  },
+  {
+   "season": "22/23",
+   "league": 2,
+   "ppda": 11.47,
+   "xg": 2.655,
+   "goals": 2.563,
+   "shots": 25.38,
+   "fouls": 24.58
+  },
+  {
+   "season": "22/23",
+   "league": 3,
+   "ppda": 11.09,
+   "xg": 3.027,
+   "goals": 3.173,
+   "shots": 25.29,
+   "fouls": 23.65
+  },
+  {
+   "season": "22/23",
+   "league": 4,
+   "ppda": 10.11,
+   "xg": 2.774,
+   "goals": 2.513,
+   "shots": 24.62,
+   "fouls": 25.89
+  },
+  {
+   "season": "22/23",
+   "league": 5,
+   "ppda": 10.89,
+   "xg": 2.944,
+   "goals": 2.808,
+   "shots": 24.52,
+   "fouls": 24.8
+  },
+  {
+   "season": "23/24",
+   "league": 1,
+   "ppda": 11.57,
+   "xg": 3.381,
+   "goals": 3.279,
+   "shots": 27.58,
+   "fouls": 22.09
+  },
+  {
+   "season": "23/24",
+   "league": 2,
+   "ppda": 12.1,
+   "xg": 2.752,
+   "goals": 2.611,
+   "shots": 25.54,
+   "fouls": 24.06
+  },
+  {
+   "season": "23/24",
+   "league": 3,
+   "ppda": 12.86,
+   "xg": 3.336,
+   "goals": 3.219,
+   "shots": 27.18,
+   "fouls": 22.42
+  },
+  {
+   "season": "23/24",
+   "league": 4,
+   "ppda": 10.76,
+   "xg": 2.875,
+   "goals": 2.645,
+   "shots": 24.46,
+   "fouls": 25.86
+  },
+  {
+   "season": "23/24",
+   "league": 5,
+   "ppda": 11.44,
+   "xg": 2.964,
+   "goals": 2.699,
+   "shots": 25.53,
+   "fouls": 24.93
+  },
+  {
+   "season": "24/25",
+   "league": 1,
+   "ppda": 11.45,
+   "xg": 3.202,
+   "goals": 2.934,
+   "shots": 25.92,
+   "fouls": 22.07
+  },
+  {
+   "season": "24/25",
+   "league": 2,
+   "ppda": 11.78,
+   "xg": 2.723,
+   "goals": 2.561,
+   "shots": 24.06,
+   "fouls": 25.0
+  },
+  {
+   "season": "24/25",
+   "league": 3,
+   "ppda": 12.94,
+   "xg": 3.261,
+   "goals": 3.134,
+   "shots": 25.8,
+   "fouls": 21.42
+  },
+  {
+   "season": "24/25",
+   "league": 4,
+   "ppda": 11.09,
+   "xg": 2.85,
+   "goals": 2.618,
+   "shots": 23.69,
+   "fouls": 24.73
+  },
+  {
+   "season": "24/25",
+   "league": 5,
+   "ppda": 11.26,
+   "xg": 3.297,
+   "goals": 2.977,
+   "shots": 24.69,
+   "fouls": 24.02
+  },
+  {
+   "season": "25/26",
+   "league": 1,
+   "ppda": 11.23,
+   "xg": 3.059,
+   "goals": 2.75,
+   "shots": 25.0,
+   "fouls": 21.64
+  },
+  {
+   "season": "25/26",
+   "league": 2,
+   "ppda": 11.58,
+   "xg": 2.791,
+   "goals": 2.426,
+   "shots": 24.66,
+   "fouls": 25.35
+  },
+  {
+   "season": "25/26",
+   "league": 3,
+   "ppda": 12.84,
+   "xg": 3.405,
+   "goals": 3.235,
+   "shots": 26.51,
+   "fouls": 20.85
+  },
+  {
+   "season": "25/26",
+   "league": 4,
+   "ppda": 10.78,
+   "xg": 3.002,
+   "goals": 2.695,
+   "shots": 24.98,
+   "fouls": 25.16
+  },
+  {
+   "season": "25/26",
+   "league": 5,
+   "ppda": 11.53,
+   "xg": 3.029,
+   "goals": 2.82,
+   "shots": 24.85,
+   "fouls": 24.1
+  }
+ ],
+ "totals": [
+  {
+   "season": "14/15",
+   "ppda": 8.577,
+   "xg": 2.546,
+   "goals": 2.628,
+   "shots": 24.93,
+   "fouls": 27.8
+  },
+  {
+   "season": "15/16",
+   "ppda": 8.676,
+   "xg": 2.609,
+   "goals": 2.669,
+   "shots": 24.75,
+   "fouls": 26.89
+  },
+  {
+   "season": "16/17",
+   "ppda": 9.365,
+   "xg": 2.624,
+   "goals": 2.835,
+   "shots": 24.98,
+   "fouls": 26.35
+  },
+  {
+   "season": "17/18",
+   "ppda": 10.0,
+   "xg": 2.631,
+   "goals": 2.709,
+   "shots": 24.79,
+   "fouls": 25.31
+  },
+  {
+   "season": "18/19",
+   "ppda": 10.44,
+   "xg": 2.809,
+   "goals": 2.749,
+   "shots": 24.2,
+   "fouls": 24.56
+  },
+  {
+   "season": "19/20",
+   "ppda": 10.28,
+   "xg": 2.807,
+   "goals": 2.792,
+   "shots": 23.73,
+   "fouls": 25.2
+  },
+  {
+   "season": "20/21",
+   "ppda": 10.96,
+   "xg": 2.746,
+   "goals": 2.801,
+   "shots": 23.04,
+   "fouls": 25.24
+  },
+  {
+   "season": "21/22",
+   "ppda": 10.74,
+   "xg": 2.825,
+   "goals": 2.811,
+   "shots": 24.91,
+   "fouls": 24.07
+  },
+  {
+   "season": "22/23",
+   "ppda": 11.02,
+   "xg": 2.866,
+   "goals": 2.766,
+   "shots": 25.0,
+   "fouls": 24.11
+  },
+  {
+   "season": "23/24",
+   "ppda": 11.72,
+   "xg": 3.054,
+   "goals": 2.885,
+   "shots": 26.04,
+   "fouls": 23.89
+  },
+  {
+   "season": "24/25",
+   "ppda": 11.64,
+   "xg": 3.049,
+   "goals": 2.827,
+   "shots": 24.8,
+   "fouls": 23.51
+  },
+  {
+   "season": "25/26",
+   "ppda": 11.5,
+   "xg": 3.044,
+   "goals": 2.765,
+   "shots": 25.16,
+   "fouls": 23.5
+  }
+ ],
+ "course": [
+  {
+   "label": "Aug",
+   "n": 1338,
+   "goals": 2.692,
+   "ci": 0.09209,
+   "xg": 2.742,
+   "homeWin": 42.45
+  },
+  {
+   "label": "Sep",
+   "n": 1820,
+   "goals": 2.767,
+   "ci": 0.07839,
+   "xg": 2.771,
+   "homeWin": 43.41
+  },
+  {
+   "label": "Okt",
+   "n": 1830,
+   "goals": 2.807,
+   "ci": 0.07656,
+   "xg": 2.802,
+   "homeWin": 45.57
+  },
+  {
+   "label": "Nov",
+   "n": 1605,
+   "goals": 2.741,
+   "ci": 0.0799,
+   "xg": 2.779,
+   "homeWin": 46.29
+  },
+  {
+   "label": "Dez",
+   "n": 1912,
+   "goals": 2.696,
+   "ci": 0.07403,
+   "xg": 2.785,
+   "homeWin": 44.82
+  },
+  {
+   "label": "Jan",
+   "n": 1768,
+   "goals": 2.757,
+   "ci": 0.0776,
+   "xg": 2.799,
+   "homeWin": 42.19
+  },
+  {
+   "label": "Feb",
+   "n": 2000,
+   "goals": 2.687,
+   "ci": 0.07199,
+   "xg": 2.756,
+   "homeWin": 44.9
+  },
+  {
+   "label": "Mär",
+   "n": 1664,
+   "goals": 2.683,
+   "ci": 0.08112,
+   "xg": 2.782,
+   "homeWin": 44.41
+  },
+  {
+   "label": "Apr",
+   "n": 2320,
+   "goals": 2.792,
+   "ci": 0.06853,
+   "xg": 2.81,
+   "homeWin": 45.04
+  },
+  {
+   "label": "Mai (Rest)",
+   "n": 1293,
+   "goals": 2.88,
+   "ci": 0.09195,
+   "xg": 2.92,
+   "homeWin": 45.17
+  },
+  {
+   "label": "Letzter Spieltag",
+   "n": 488,
+   "goals": 3.285,
+   "ci": 0.158,
+   "xg": 3.165,
+   "homeWin": 48.98
+  }
+ ],
+ "significance": {
+  "ghost": {
+   "homeWin": {
+    "with": 44.61,
+    "without": 40.15,
+    "b": -4.462,
+    "lo": -6.531,
+    "hi": -2.305,
+    "p": 0.02868,
+    "placeboMin": -3.677,
+    "placeboMax": 4.824
+   },
+   "xgDiff": {
+    "with": 0.349,
+    "without": 0.1662,
+    "b": -0.1828,
+    "lo": -0.2332,
+    "hi": -0.1326,
+    "p": 0.002538,
+    "placeboMin": -0.0931,
+    "placeboMax": 0.07927
+   },
+   "yellowDiff": {
+    "with": 0.2667,
+    "without": 0.01477,
+    "b": -0.252,
+    "lo": -0.3274,
+    "hi": -0.1772,
+    "p": 8.973e-07,
+    "placeboMin": -0.06523,
+    "placeboMax": 0.0795
+   }
+  },
+  "lastDay": {
+   "b": 0.5341,
+   "lo": 0.3436,
+   "hi": 0.7245,
+   "p": 0.0001338
+  },
+  "trends": {
+   "ppda": {
+    "b": 0.2869,
+    "lo": 0.2253,
+    "hi": 0.3485,
+    "p": 1.133e-06
+   },
+   "xg": {
+    "b": 0.04758,
+    "lo": 0.03724,
+    "hi": 0.05791,
+    "p": 1.261e-06
+   },
+   "goals": {
+    "b": 0.01315,
+    "lo": 0.002353,
+    "hi": 0.02394,
+    "p": 0.02179
+   },
+   "shots": {
+    "b": 0.0448,
+    "lo": -0.099,
+    "hi": 0.1886,
+    "p": 0.5034
+   }
+  },
+  "restart": {
+   "n": 408,
+   "homeWin": 41.42,
+   "ci": 4.786
+  },
+  "leagues": [
+   {
+    "league": 1,
+    "homeWin": 0.02542,
+    "yellowDiff": 0.003699
+   },
+   {
+    "league": 2,
+    "homeWin": 0.8161,
+    "yellowDiff": 4.786e-05
+   },
+   {
+    "league": 3,
+    "homeWin": 0.05569,
+    "yellowDiff": 0.0165
+   },
+   {
+    "league": 4,
+    "homeWin": 0.04406,
+    "yellowDiff": 0.02215
+   },
+   {
+    "league": 5,
+    "homeWin": 0.004753,
+    "yellowDiff": 0.00168
+   }
+  ]
+ },
+ "lastDay": {
+  "n": 488,
+  "goals": 3.285,
+  "rest": 2.749,
+  "xg": 3.165,
+  "xgRest": 2.793,
+  "b": 0.5305,
+  "lo": 0.3723,
+  "hi": 0.6886,
+  "p": 4.856e-11,
+  "perSeason": [
+   {
+    "season": "14/15",
+    "last": 3.653,
+    "rest": 2.599
+   },
+   {
+    "season": "15/16",
+    "last": 3.306,
+    "rest": 2.652
+   },
+   {
+    "season": "16/17",
+    "last": 3.653,
+    "rest": 2.812
+   },
+   {
+    "season": "17/18",
+    "last": 3.122,
+    "rest": 2.698
+   },
+   {
+    "season": "18/19",
+    "last": 3.306,
+    "rest": 2.733
+   },
+   {
+    "season": "19/20",
+    "last": 3.231,
+    "rest": 2.782
+   },
+   {
+    "season": "20/21",
+    "last": 2.776,
+    "rest": 2.801
+   },
+   {
+    "season": "21/22",
+    "last": 3.184,
+    "rest": 2.8
+   },
+   {
+    "season": "22/23",
+    "last": 3.041,
+    "rest": 2.759
+   },
+   {
+    "season": "23/24",
+    "last": 3.469,
+    "rest": 2.868
+   },
+   {
+    "season": "24/25",
+    "last": 3.146,
+    "rest": 2.818
+   },
+   {
+    "season": "25/26",
+    "last": 2.958,
+    "rest": 2.759
+   }
+  ],
+  "perLeague": [
+   {
+    "league": 1,
+    "last": 3.25,
+    "rest": 2.808,
+    "n": 100
+   },
+   {
+    "league": 2,
+    "last": 3.307,
+    "rest": 2.643,
+    "n": 101
+   },
+   {
+    "league": 3,
+    "last": 3.689,
+    "rest": 3.01,
+    "n": 90
+   },
+   {
+    "league": 4,
+    "last": 3.08,
+    "rest": 2.648,
+    "n": 100
+   },
+   {
+    "league": 5,
+    "last": 3.134,
+    "rest": 2.682,
+    "n": 97
+   }
+  ]
+ }
+}

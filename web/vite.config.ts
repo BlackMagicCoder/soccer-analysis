@@ -20,6 +20,7 @@ export default defineConfig(({ mode }) => ({
         "zeitverlauf.html",
         "fragen.html",
         "zusammenfassung.html",
+        "auswertung.html",
         "charts.html",
       ],
       output: { manualChunks: { echarts: ["echarts/core", "echarts/charts", "echarts/components", "echarts/renderers"] } },

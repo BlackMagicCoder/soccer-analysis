@@ -341,6 +341,32 @@
     @apply overflow-hidden;
   }
 
+  /* ---------- Auswertung ---------- */
+  .finding {
+    @apply grid gap-1 text-[13px];
+  }
+  .finding-answer {
+    @apply text-[15px];
+  }
+  .finding-summary {
+    @apply max-w-none border-l-[3px] border-pitch-600 bg-pitch-100 px-3 py-2 text-[14px];
+  }
+  .finding-note {
+    @apply col-span-12 text-xs text-muted;
+  }
+  .motion-controls {
+    @apply flex flex-wrap items-center gap-2;
+  }
+  .motion-controls input {
+    @apply min-w-32 flex-1 accent-pitch-600;
+  }
+  .motion-controls button[aria-pressed="true"] {
+    @apply border-pitch-700 from-pitch-100 to-pitch-100 font-medium;
+  }
+  .motion-season {
+    @apply w-14 font-mono text-lg;
+  }
+
   /* ---------- Kennzahlen ---------- */
   .kpis {
     @apply col-span-12 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6;
